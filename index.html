@@ -500,6 +500,9 @@ select.field{appearance:auto}
 #app.hh .worlds{grid-template-columns:repeat(3,1fr)}
 }
 .cl-ctx{max-width:860px}
+#app.cw{max-width:none;padding-left:clamp(12px,2.5vw,40px);padding-right:clamp(12px,2.5vw,40px)}
+.room.roomc{max-width:min(100%,calc((100vh - 205px) * 1.5));width:100%}
+#app.cw .shopgrid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
 #app.full{max-width:none;padding:10px 14px 14px}
 .simbar{display:flex;gap:10px;align-items:center;margin-bottom:8px}
 .simfull{display:grid;grid-template-columns:1fr;gap:14px}
@@ -981,7 +984,7 @@ function vCuarto(){
   };
   return '<div class="stack"><div class="row"><button class="btn small ghost" data-act="home">‹ Inicio</button><span class="grow"></span><span class="coinct" style="font-size:14px">'+COIN+S.coins+'</span></div>'+
    '<h2 style="font-size:15px">TU CUARTO</h2><p class="src">Compra muebles con tus monedas y ponlos en el cuarto. Toca al gatito. '+cnt+' muebles puestos.</p>'+
-   '<div class="room">'+roomSvg()+'</div>'+
+   '<div class="room roomc">'+roomSvg()+'</div>'+
    '<div class="chips">'+FTABS.map(t => '<button class="chip '+(tab === t[0] ? 'on' : '')+'" data-act="tab" data-v="'+t[0]+'">'+t[1]+'</button>').join('')+'</div>'+
    '<div class="shopgrid">'+its.map(card).join('')+'</div></div>';
 }
@@ -3014,7 +3017,7 @@ function render(){
   if(V.name === 'play' && V.timed) runTimer();
   if(V.name === 'tarjeta') cardInit();
   if(V.name === 'clin') clCalc();
-  { const ap = document.getElementById('app'); ap.classList.toggle('hh', V.name === 'home'); ap.classList.toggle('hw', V.name === 'home' || (V.name === 'clin' && !V.scn)); ap.classList.toggle('full', V.name === 'clin' && !!V.scn); }
+  { const ap = document.getElementById('app'); ap.classList.toggle('hh', V.name === 'home'); ap.classList.toggle('hw', V.name === 'home' || (V.name === 'clin' && !V.scn)); ap.classList.toggle('full', V.name === 'clin' && !!V.scn); ap.classList.toggle('cw', V.name === 'cuarto'); }
   document.getElementById('app').classList.toggle('wide', V.name === 'mapa' && !S.set.maplist && isWide());
   closeSheet(); if(V.name === 'mapa') mapInit(); applySky(); roomInit(); musSync();
   if(V.name === 'result' && !V.dead && V.answeredN && V.ok/V.answeredN >= 0.8) setTimeout(() => { confetti(40); burstAt(document.querySelector('.catbox svg'), 'ok'); }, 300);
