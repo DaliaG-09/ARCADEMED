@@ -1358,7 +1358,6 @@ const ACH = [
  {id:'cuarto5', n:'Decoradora', d:'Pon 5 muebles en tu cuarto', g:'CASA', c:'#0e8b79', r:50, f:() => Object.keys(S.room || {}).length >= 5},
  {id:'tesoro5', n:'Exploradora', d:'Encuentra 5 tesoros escondidos en el mapa', g:'MAPA', c:'#c85f00', r:50, f:() => Object.keys(S.found || {}).length >= 5},
  {id:'recall20', n:'Memoria activa', d:'Escribe tu respuesta de memoria en 20 tarjetas', g:'RECUERDO', c:'#e0398b', r:50, f:() => (S.cnt.recall || 0) >= 20},
- {id:'reto1', n:'Contrarreloj', d:'Termina un reto contrarreloj con vidas', g:'20s', c:'#e02a1f', r:50, f:() => S.cnt.reto >= 1},
  {id:'chest5', n:'Cazatesoros', d:'Abre 5 cofres', g:'x5', c:'#b8651f', r:50, f:() => S.cnt.chests >= 5}
 ];
 function medalSvg(c, g, sz, lock){
@@ -1675,14 +1674,9 @@ function vHome(){
     questsHtml()+
     '<div><p class="label">MODOS <span class="press">&gt; PRESS START</span></p><div class="actions">'+
       '<button class="btn act gold" data-act="plan"><b>PLAN AL '+esc(examNow().n.toUpperCase())+'</b><span>'+(function(){ const d = daysTo(examNow().f); return d > 0 ? 'Faltan '+d+(d === 1 ? ' día' : ' días')+'. Qué hacer hoy, tema por tema' : d === 0 ? 'Es hoy. Repaso final' : 'Plan y hojas de repaso'; })()+'</span></button>'+
+      '<button class="btn act gold" data-act="sim" data-m="final"><b>SIMULACRO DEL FINAL</b><span>Como el Parcial 2: 15 preguntas, 11 de marcar y 4 de desarrollo, de los 5 cursos</span></button>'+
       '<button class="btn act gold" data-act="ekg"><b>LABORATORIO DE EKG</b><span>10 trazados para leer: 7 dibujados al azar y 3 reales de tus PPT</span></button>'+
-      '<button class="btn act gold" data-act="quick"><b>RONDA RÁPIDA</b><span>10 preguntas: casi todas de opción múltiple y 2 de respuesta corta, con vidas</span></button>'+
-      '<button class="btn act" data-act="setup" data-area="all"><b>RONDA A MEDIDA</b><span>Elige área, tema y cantidad</span></button>'+
-      '<button class="btn act" data-act="reto"><b>RETO CONTRARRELOJ</b><span>12 preguntas de opción múltiple, 20 segundos cada una, 3 vidas y bonus por rapidez</span></button>'+
-      '<button class="btn act gold" data-act="sim" data-m="final"><b>SIMULACRO ESTILO FINAL</b><span>Como el Parcial 2: 15 preguntas, 11 de marcar y 4 de desarrollo (gases, cálculo de sodio, caso y criterios) · los 5 cursos</span></button>'+
-      '<button class="btn act gold" data-act="sim" data-m="parcial"><b>SIMULACRO ESTILO PARCIAL 1</b><span>15 preguntas, 20 puntos: 12 de marcar y 3 escritas</span></button>'+
-      '<button class="btn act gold" data-act="sim" data-m="examen"><b>SIMULACRO ESTILO CONTINUA 6</b><span>11 preguntas, 20 puntos: 9 casos escritos y 2 de marcar</span></button>'+
-      '<div class="row" style="gap:8px"><button class="btn small grow" data-act="sim" data-m="om">Solo marcar</button><button class="btn small grow" data-act="sim" data-m="rc">Solo escribir</button></div>'+
+      '<button class="btn act" data-act="setup" data-area="all"><b>RONDA A MEDIDA</b><span>Elige curso, tema, cantidad y si quieres de marcar o escribir</span></button>'+
       '<button class="btn act" data-act="falladas" '+(nFall ? '' : 'disabled')+'><b>REPASAR FALLADAS</b><span>'+nFall+' por dominar (necesitas 2 aciertos seguidos)</span></button>'+
       '<button class="btn act" data-act="cards"><b>FLASHCARDS</b><span>'+(function(){ const d = todayDeck(); return d.rev.length+' por repasar y '+d.nw.length+' nuevas hoy · repetición espaciada y recuerdo activo'; })()+'</span></button>'+
     '</div></div>'+
@@ -1705,7 +1699,7 @@ function vSetup(){
     '<div><p class="label">TEMA</p><div class="chips">'+chip('opt','tema','all','Todos')+temas.map(t => chip('opt','tema',t,t)).join('')+'</div></div>'+
     '<div><p class="label">PREGUNTAS</p><div class="chips">'+[10,20,50,100].map(n => chip('opt','n',String(n),String(n))).join('')+chip('opt','n','0','Todas')+'</div></div>'+
     '<div><p class="label">TIPO DE PREGUNTA</p><div class="chips">'+chip('opt','tipo','mixto','Mixto')+chip('opt','tipo','om','Solo opción múltiple ('+nOm+')')+chip('opt','tipo','rc','Solo respuesta corta ('+nRc+')')+'</div></div>'+
-    (V.tipo === 'mixto' ? '<div><p class="label">PROPORCIÓN</p><div class="chips">'+chip('opt','mezcla','examen','Como el examen (2 de 11 de opción múltiple)')+chip('opt','mezcla','libre','Libre')+'</div></div>'+
+    (V.tipo === 'mixto' ? '<div><p class="label">PROPORCIÓN</p><div class="chips">'+chip('opt','mezcla','examen','Como el final (11 de 15 de marcar)')+chip('opt','mezcla','libre','Libre')+'</div></div>'+
       (V.mezcla === 'libre' ? '<div><p class="label">OPCIÓN MÚLTIPLE EN LA MEZCLA</p><div class="chips">'+['25','50','75'].map(n => chip('opt','pct',n,n+' %')).join('')+'</div></div>' : '') : '')+
     '<div><p class="label">QUÉ PREGUNTAS</p><div class="chips">'+chip('opt','src','todas','Todas')+chip('opt','src','nuevas','Solo nuevas')+chip('opt','src','falladas','Solo falladas')+'</div></div>'+
     '<div><p class="label">MODO</p><div class="chips">'+chip('opt','modo','practica','Práctica libre')+chip('opt','modo','boss','Boss: 3 vidas')+'</div></div>'+
@@ -1777,7 +1771,7 @@ function vPlay(){
       (q.contexto ? '<div class="ctx">'+nl(q.contexto)+'</div>' : '')+
       (q.img ? '<img class="qimg" alt="Imagen de la pregunta" src="'+esc(q.img)+'">' : '')+
       (q.svg ? '<div class="ekgwrap">'+q.svg+'</div><p class="src" style="margin:-6px 0 10px">Cuadrito = 0.04 s · cuadrado grande = 0.20 s · desliza si no entra entero</p>' : '')+
-      (isrc || V.modo === 'sim' ? '<div class="row" style="margin-bottom:6px"><span class="src">Vale '+fmt(ptsOf(q))+' puntos</span></div>' : '')+
+      (isrc || V.modo === 'sim' ? '<div class="row" style="margin-bottom:6px"><span class="src">Vale '+fmt(ptsOf(q))+(ptsOf(q) === 1 ? ' punto' : ' puntos')+'</span></div>' : '')+
       (q.enunciado.includes('\n\n') ? '<p class="case">'+nl(q.enunciado.split('\n\n').slice(0,-1).join('\n\n'))+'</p>' : '')+'<p class="q">'+nl(q.enunciado.split('\n\n').pop())+'</p>'+
       (isrc ? rcBody(q) : '<div class="opts">'+opts+'</div>'+fb)+
     '</div></div>';
@@ -3073,7 +3067,7 @@ function pool(cfg){
   if(tipo === 'om') return cfg.n > 0 ? om.slice(0, cfg.n) : om;
   if(tipo === 'rc') return cfg.n > 0 ? rc.slice(0, cfg.n) : rc;
   if(!(cfg.n > 0)) return shuffle(om.concat(rc));
-  const frac = cfg.mezcla === 'libre' ? (+cfg.pct || 50)/100 : 2/11;
+  const frac = cfg.mezcla === 'libre' ? (+cfg.pct || 50)/100 : 11/15;
   let nOm = Math.min(om.length, Math.round(cfg.n*frac)), nRc = Math.min(rc.length, cfg.n - nOm);
   nOm = Math.min(om.length, cfg.n - nRc);
   return shuffle(om.slice(0, nOm).concat(rc.slice(0, nRc)));
@@ -3185,8 +3179,8 @@ function simFinal(){
   shuffle(om.slice()).forEach((id, k) => { pts[id] = k < hi ? 1.25 : 1; });
   V_SIMPTS = pts; return out;
 }
-function simIds(m){ m = m || 'examen'; return m === 'examen' ? simContinua() : m === 'final' ? simFinal() : simParcial(m === 'parcial' ? 'parcial' : m); }
-let V_SIMPTS = {}, SIM_M = 'examen';
+function simIds(m){ m = m || 'final'; return m === 'examen' ? simContinua() : m === 'final' ? simFinal() : simParcial(m === 'parcial' ? 'parcial' : m); }
+let V_SIMPTS = {}, SIM_M = 'final';
 function pick(i){
   if(V.name !== 'play' || V.answered) return;
   const q = allQ().find(x => x.id === V.ids[V.i]); const o = V.opts[i]; if(!o) return;
@@ -3256,7 +3250,7 @@ const A = {
     for(const q of gen){ const t = q.id.replace(/-\d+$/, ''); if(!tipos.has(t)){ tipos.add(t); ids.push(q.id); } if(ids.length >= 7) break; }
     ids.push(...real.slice(0, 3).map(q => q.id)); startRound(shuffle(ids), 'practica'); },
   quick: () => startRound(pool({area:'all', tema:'all', n:10, src:'todas', tipo:'mixto', mezcla:'libre', pct:'80'}).map(q => q.id), 'boss'),
-  sim: d => { const m = (d && d.m) || 'examen'; const ids = simIds(m); if(ids.length < (m === 'examen' ? 11 : m === 'parcial' ? 15 : m === 'final' ? 15 : m === 'om' ? 12 : 6)){ toast('Aún no hay suficientes preguntas para este simulacro.'); } SIM_M = m; S.simSeen = S.simSeen || {}; const sv = S.simSeen; ids.forEach(id => { sv[id] = (sv[id] || 0) + 1; }); save(); startRound(ids, 'sim'); },
+  sim: d => { const m = (d && d.m) || 'final'; const ids = simIds(m); if(ids.length < (m === 'examen' ? 11 : m === 'parcial' ? 15 : m === 'final' ? 15 : m === 'om' ? 12 : 6)){ toast('Aún no hay suficientes preguntas para este simulacro.'); } SIM_M = m; S.simSeen = S.simSeen || {}; const sv = S.simSeen; ids.forEach(id => { sv[id] = (sv[id] || 0) + 1; }); save(); startRound(ids, 'sim'); },
   plan: () => go({name:'plan'}),
   hoja: d => go({name:'hoja', a:d.a, t:d.t}),
   hojaidx: () => go({name:'hoja'}),
