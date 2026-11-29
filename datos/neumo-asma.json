@@ -1,0 +1,403 @@
+{
+ "preguntas": [
+  {
+   "id": "pn-asm-grav1",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 2,
+   "enunciado": "Mujer de 25 años, gestante de 28 semanas, con asma bronquial. Acude a emergencia por sibilancias y tos. Refiere crisis frecuentes, síntomas entre crisis casi a diario, síntomas nocturnos más de 2 veces por semana y sibilancias con esfuerzos mínimos. ¿Qué gravedad de asma corresponde?",
+   "opciones": [
+    {
+     "t": "Persistente grave",
+     "por": "Síntomas intercrisis frecuentes, nocturnos >2 noches/semana y sibilancias con esfuerzos mínimos."
+    },
+    {
+     "t": "Persistente moderada",
+     "por": "Tendría síntomas nocturnos ≤2 noches/semana y sibilancias con esfuerzos moderados."
+    },
+    {
+     "t": "Episódica frecuente",
+     "por": "Entre crisis estaría asintomática y no tendría síntomas nocturnos."
+    },
+    {
+     "t": "Episódica ocasional",
+     "por": "Crisis de pocas horas o días, con tolerancia normal al ejercicio."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de la clase. Lo que define la forma grave son los síntomas frecuentes entre crisis, los nocturnos más de 2 noches por semana y las sibilancias con esfuerzos mínimos.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 5 y 24",
+   "contexto": "Clasificación de la gravedad del asma (tabla del PPT): ordena el asma en episódica ocasional, episódica frecuente, persistente moderada y persistente grave según episodios, síntomas entre crisis, sibilancias, síntomas nocturnos, uso de SABA y FEV1."
+  },
+  {
+   "id": "pn-asm-grav2",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 2,
+   "enunciado": "Varón de 19 años con asma. Tiene una crisis cada 5 a 6 semanas, sin síntomas entre las crisis, sibilancias solo con esfuerzos intensos y sin síntomas nocturnos. FEV1 85 %. ¿Cómo se clasifica su asma?",
+   "opciones": [
+    {
+     "t": "Episódica frecuente",
+     "por": "Crisis menos de 1 cada 5-6 semanas, asintomático entre crisis, sibilancias con esfuerzos intensos."
+    },
+    {
+     "t": "Episódica ocasional",
+     "por": "Las crisis serían menos de 1 cada 10-12 semanas y sin sibilancias con esfuerzo."
+    },
+    {
+     "t": "Persistente moderada",
+     "por": "Tendría síntomas leves entre crisis y síntomas nocturnos."
+    },
+    {
+     "t": "Persistente grave",
+     "por": "Tendría síntomas frecuentes y FEV1 menor de 70 %."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La diferencia entre episódica ocasional y frecuente está en el número de crisis y en las sibilancias con esfuerzos intensos.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 24",
+   "contexto": "Clasificación de la gravedad del asma (tabla del PPT): ordena el asma en episódica ocasional, episódica frecuente, persistente moderada y persistente grave según episodios, síntomas entre crisis, sibilancias, síntomas nocturnos, uso de SABA y FEV1."
+  },
+  {
+   "id": "pn-asm-dx1",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 2,
+   "enunciado": "Mujer de 22 años con episodios de sibilancias, tos nocturna y opresión torácica que empeoran con el aire frío y los resfríos. El examen físico es normal. ¿Qué se necesita, además de la clínica, para confirmar asma?",
+   "opciones": [
+    {
+     "t": "Demostrar limitación variable del flujo aéreo",
+     "por": "El diagnóstico exige síntomas variables más evidencia objetiva (reversibilidad, variabilidad del PEF)."
+    },
+    {
+     "t": "Una radiografía de tórax con hiperinsuflación",
+     "por": "La radiografía suele ser normal y no confirma asma."
+    },
+    {
+     "t": "Eosinofilia en el hemograma",
+     "por": "Apoya un fenotipo T2, pero no es criterio diagnóstico."
+    },
+    {
+     "t": "IgE total elevada en sangre",
+     "por": "Orienta a atopia, no demuestra limitación del flujo aéreo."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Dos elementos: síntomas respiratorios variables y limitación variable del flujo espiratorio documentada (prueba broncodilatadora, variabilidad del PEF o respuesta al tratamiento). Idealmente antes de iniciar ICS.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 17 y 20"
+  },
+  {
+   "id": "pn-asm-ex1",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 2,
+   "enunciado": "Varón de 30 años con asma. En el examen físico fuera de crisis, ¿cuál es el hallazgo más frecuente según el PPT?",
+   "opciones": [
+    {
+     "t": "Sibilancias en espiración forzada",
+     "por": "Es el hallazgo más frecuente, aunque el examen suele ser normal."
+    },
+    {
+     "t": "Crépitos finos tipo velcro en ambas bases",
+     "por": "Son típicos de la EPID, no del asma."
+    },
+    {
+     "t": "Matidez a la percusión",
+     "por": "Sugiere derrame o consolidación."
+    },
+    {
+     "t": "Acropaquia",
+     "por": "No es propia del asma; orienta a bronquiectasias o fibrosis."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La exploración en asma suele ser normal; lo más frecuente son sibilancias, sobre todo en la espiración forzada.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 19"
+  },
+  {
+   "id": "pn-asm-tx1",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 2,
+   "enunciado": "Mujer de 28 años recién diagnosticada de asma, con síntomas 2 a 3 veces por mes y sin despertares nocturnos. Según GINA, ¿cuál es el tratamiento preferido?",
+   "opciones": [
+    {
+     "t": "ICS-formoterol a dosis baja a demanda",
+     "por": "Es el paso 1-2 preferido (vía 1) en adultos y adolescentes."
+    },
+    {
+     "t": "Salbutamol (SABA) a demanda como única terapia",
+     "por": "GINA ya no recomienda SABA solo: más exacerbaciones y muerte."
+    },
+    {
+     "t": "Montelukast diario como monoterapia",
+     "por": "Es una opción menos eficaz (en niños en paso 2)."
+    },
+    {
+     "t": "Prednisona oral por 7 días",
+     "por": "Los corticoides orales no son tratamiento de base."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Todo asmático debe recibir ICS, incluso con síntomas infrecuentes. El rescate preferido es ICS-formoterol a dosis baja.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 31, 38 y 39",
+   "contexto": "GINA (Global Initiative for Asthma): guía que ordena el tratamiento del asma en pasos 1 a 5 y en dos vías según el inhalador de rescate. Vía 1: rescate con ICS-formoterol (preferida). Vía 2: rescate con SABA."
+  },
+  {
+   "id": "pn-asm-tx2",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 2,
+   "enunciado": "Varón de 35 años con asma que usa solo salbutamol. Lo usa casi a diario, ha comprado 4 inhaladores este año y se despierta por asma una vez por semana. ¿Qué indicas?",
+   "opciones": [
+    {
+     "t": "ICS-formoterol como MART",
+     "por": "Síntomas casi diarios o despertares ≥1/semana: paso 3 con MART a dosis baja."
+    },
+    {
+     "t": "Seguir con salbutamol y añadir otro SABA",
+     "por": "El uso de ≥3 inhaladores al año ya indica riesgo de crisis graves."
+    },
+    {
+     "t": "Prednisona oral de mantenimiento",
+     "por": "Los OCS de mantenimiento son el último recurso (paso 5)."
+    },
+    {
+     "t": "Antibiótico y antitusivo",
+     "por": "No hay infección y los antitusivos no tratan el asma."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Paso 3 preferido: ICS-formoterol a dosis baja como mantenimiento y rescate (MART). Usar ≥3 inhaladores de SABA al año aumenta el riesgo de crisis graves.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 31, 33 y 41",
+   "contexto": "GINA (Global Initiative for Asthma): guía que ordena el tratamiento del asma en pasos 1 a 5 y en dos vías según el inhalador de rescate. Vía 1: rescate con ICS-formoterol (preferida). Vía 2: rescate con SABA."
+  },
+  {
+   "id": "pn-asm-ctrl",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 2,
+   "enunciado": "Mujer de 40 años con asma no controlada a pesar de ICS-LABA a dosis bajas. Antes de subir el tratamiento, ¿qué debes revisar primero?",
+   "opciones": [
+    {
+     "t": "Técnica de inhalación y adherencia",
+     "por": "Hasta 80 % usa mal el inhalador; se revisa antes de escalar."
+    },
+    {
+     "t": "Pedir una tomografía de tórax",
+     "por": "No es el primer paso ante asma no controlada."
+    },
+    {
+     "t": "Iniciar un biológico anti-IgE",
+     "por": "Es del paso 5, tras evaluación especializada."
+    },
+    {
+     "t": "Suspender el ICS por 2 semanas para ver",
+     "por": "Nunca se suspende el ICS en adultos con asma."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Antes de aumentar: técnica de inhalación, adherencia, diagnóstico correcto, comorbilidades y exposiciones ambientales.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 25, 35 y 46"
+  },
+  {
+   "id": "pn-asm-bajar",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 2,
+   "enunciado": "Varón de 26 años con asma bien controlada hace 3 meses con ICS-formoterol de mantenimiento. ¿Cómo se reduce el tratamiento?",
+   "opciones": [
+    {
+     "t": "Bajar el ICS 25-50 % cada 2-3 meses",
+     "por": "Se reduce de a poco sin suspender el ICS."
+    },
+    {
+     "t": "Suspender todo y dejar solo SABA",
+     "por": "No se suspende el ICS en adultos y el SABA solo no es seguro."
+    },
+    {
+     "t": "Pasar a corticoide oral en dosis baja",
+     "por": "Los OCS no sirven para bajar escalón."
+    },
+    {
+     "t": "Mantener la misma dosis toda la vida",
+     "por": "Se considera reducir tras 2-3 meses de buen control."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Tras 2-3 meses de buen control, en un momento oportuno (sin infección, viaje ni embarazo), se baja la dosis de ICS 25-50 % cada 2-3 meses.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 45"
+  },
+  {
+   "id": "pn-asm-c1",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 2,
+   "enunciado": "En relación con el asma bronquial, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La IL-5 recluta y activa eosinófilos",
+     "por": "Es la función de la IL-5 en el asma tipo 2."
+    },
+    {
+     "t": "La IL-4 produce metaplasia caliciforme",
+     "por": "Eso lo hace la IL-13; la IL-4 induce el cambio a IgE."
+    },
+    {
+     "t": "Los betabloqueadores protegen de las crisis",
+     "por": "Son desencadenantes de crisis, igual que la aspirina y los AINE."
+    },
+    {
+     "t": "El asma leve no necesita ICS",
+     "por": "Incluso el asma leve necesita ICS."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Th2: IL-4 (cambio de clase a IgE), IL-5 (eosinófilos), IL-13 (moco, metaplasia caliciforme, hiperreactividad).",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 13, 15 y 23"
+  },
+  {
+   "id": "pn-asm-c2",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 2,
+   "enunciado": "Mujer de 60 años, fumadora de 30 paquetes-año, consulta por tos y disnea con sibilancias. Le diagnosticaron asma hace 2 años. Según el PPT, ¿qué debes considerar en el adulto mayor?",
+   "opciones": [
+    {
+     "t": "Puede ser EPOC o superposición asma-EPOC",
+     "por": "En fumadores y exfumadores se considera EPOC o superposición."
+    },
+    {
+     "t": "El asma nunca empieza después de los 50 años",
+     "por": "Puede aparecer a cualquier edad."
+    },
+    {
+     "t": "No se debe hacer espirometría",
+     "por": "La espirometría es necesaria para el diagnóstico."
+    },
+    {
+     "t": "Siempre es asma ocupacional",
+     "por": "No hay exposición laboral en el caso."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "En el adulto mayor el asma puede estar sub o sobrediagnosticada. En fumadores o exfumadores hay que pensar en EPOC o superposición asma-EPOC.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 21"
+  },
+  {
+   "id": "pn-asm-rc1",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 24 años con sibilancias, tos nocturna y opresión torácica de 1 año. Empeora con el ejercicio, el aire frío y los resfríos. Usa salbutamol 4 a 5 días por semana y se despierta por tos 2 noches por semana. Examen físico: sibilancias espiratorias. Espirometría: FEV1/FVC 0.65, FEV1 72 %; tras salbutamol el FEV1 sube 15 % (400 mL).\n\n¿Cuál es el diagnóstico? Sustente con 2 criterios. ¿Qué tratamiento inicial indica según GINA y por qué no le deja solo el salbutamol?",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Asma bronquial.",
+     "w": 0.25
+    },
+    {
+     "t": "Criterio 1: síntomas respiratorios variables (sibilancias, tos nocturna, opresión) desencadenados por ejercicio, frío e infecciones.",
+     "w": 0.5
+    },
+    {
+     "t": "Criterio 2: limitación variable del flujo aéreo demostrada (obstrucción con prueba broncodilatadora positiva).",
+     "w": 0.5
+    },
+    {
+     "t": "Tratamiento: ICS-formoterol a dosis baja como mantenimiento y rescate (MART, paso 3) por síntomas casi diarios y despertares semanales.",
+     "w": 0.5
+    },
+    {
+     "t": "SABA solo aumenta el riesgo de exacerbaciones graves y muerte; todo asmático debe recibir ICS.",
+     "w": 0.25
+    }
+   ],
+   "explicacion": "La espirometría con reversibilidad confirma la limitación variable. Con síntomas la mayoría de los días o despertares ≥1 vez por semana, GINA prefiere empezar en paso 3 con MART.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 20, 31, 33 y 41",
+   "contexto": "GINA (Global Initiative for Asthma): guía que ordena el tratamiento del asma en pasos 1 a 5 y en dos vías según el inhalador de rescate. Vía 1: rescate con ICS-formoterol (preferida). Vía 2: rescate con SABA."
+  },
+  {
+   "id": "pn-asm-rc2",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "directa",
+   "enunciado": "Explique los dos componentes del manejo para prevenir exacerbaciones de asma (medicamento de base y rescate) y mencione 4 desencadenantes que el paciente debe evitar.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Todo paciente debe recibir corticoide inhalado (ICS), incluso con síntomas poco frecuentes.",
+     "w": 0.5
+    },
+    {
+     "t": "Todo paciente necesita un inhalador de rescate: ICS-formoterol (preferido), ICS-SABA o SABA.",
+     "w": 0.5
+    },
+    {
+     "t": "Desencadenantes (4): infecciones virales, alérgenos domésticos (ácaros, polen, cucarachas), humo de tabaco, ejercicio o aire frío, estrés, fármacos (betabloqueadores, aspirina, AINE), alérgenos laborales.",
+     "w": 0.75
+    },
+    {
+     "t": "Complemento: plan de acción escrito y revisar técnica de inhalación.",
+     "w": 0.25
+    }
+   ],
+   "explicacion": "El ICS-formoterol de rescate reduce las exacerbaciones graves frente al SABA.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 15, 29 y 30"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "pn-asm-k1",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "f": "¿Cuáles son los 2 elementos para diagnosticar asma?",
+   "b": "Síntomas respiratorios variables + limitación variable del flujo aéreo demostrada (reversibilidad, variabilidad del PEF o respuesta a tratamiento).",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 17"
+  },
+  {
+   "id": "pn-asm-k2",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "f": "¿Qué hacen IL-4, IL-5 e IL-13 en el asma?",
+   "b": "IL-4: cambio de clase a IgE. IL-5: recluta y activa eosinófilos. IL-13: moco, metaplasia caliciforme e hiperreactividad.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 13"
+  },
+  {
+   "id": "pn-asm-k3",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "f": "¿Por qué GINA no recomienda SABA solo?",
+   "b": "Más exacerbaciones y muerte; ≥3 inhaladores/año aumentan el riesgo de crisis graves. Todo asmático recibe ICS.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 31"
+  },
+  {
+   "id": "pn-asm-k4",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "f": "Pasos GINA vía 1 (adultos)",
+   "b": "Pasos 1-2: ICS-formoterol dosis baja a demanda. Paso 3: MART dosis baja. Paso 4: MART dosis intermedia. Paso 5: referir, fenotipo y biológicos.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 38"
+  },
+  {
+   "id": "pn-asm-k5",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "f": "Asma persistente grave: ¿qué la define?",
+   "b": "Síntomas intercrisis frecuentes, sibilancias con esfuerzos mínimos, síntomas nocturnos >2 noches/semana, FEV1 <70 %.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 24"
+  },
+  {
+   "id": "pn-asm-k6",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "f": "¿Cómo se baja el tratamiento del asma?",
+   "b": "Tras 2-3 meses de buen control: bajar ICS 25-50 % cada 2-3 meses. No suspender el ICS en adultos.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 45"
+  }
+ ]
+}

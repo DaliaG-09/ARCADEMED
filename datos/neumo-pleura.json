@@ -1,0 +1,333 @@
+{
+ "preguntas": [
+  {
+   "id": "pn-ple-nx1",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 2,
+   "enunciado": "Varón de 19 años, alto y delgado, fumador, con dolor torácico súbito y disnea mientras levantaba pesas. Murmullo abolido y timpanismo en hemitórax derecho. ¿Cuál es el diagnóstico?",
+   "opciones": [
+    {
+     "t": "Neumotórax espontáneo primario",
+     "por": "Joven alto y delgado sin enfermedad pulmonar; rotura de bullas apicales."
+    },
+    {
+     "t": "Neumotórax espontáneo secundario",
+     "por": "Requiere enfermedad pulmonar de base."
+    },
+    {
+     "t": "Derrame pleural",
+     "por": "Daría matidez, no timpanismo."
+    },
+    {
+     "t": "Hemotórax",
+     "por": "No hay trauma y la percusión sería mate."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Primario: sin trauma ni enfermedad pulmonar; adolescentes altos y delgados, tabaco, marihuana, Valsalva. Clínica: inicio abrupto, disnea, dolor, murmullo disminuido, timpanismo.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 11-14"
+  },
+  {
+   "id": "pn-ple-nx2",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 2,
+   "enunciado": "Mujer de 25 años con neumotórax espontáneo. La radiografía muestra un neumotórax pequeño (≤10 %) y está estable. ¿Qué haces?",
+   "opciones": [
+    {
+     "t": "O2 al 100 % y observar 6-12 horas",
+     "por": "Es el manejo del neumotórax pequeño."
+    },
+    {
+     "t": "Tubo de tórax grueso de inmediato",
+     "por": "Se usa en neumotórax grande o inestable."
+    },
+    {
+     "t": "Toracotomía de urgencia",
+     "por": "No hay indicación quirúrgica."
+    },
+    {
+     "t": "Pleurodesis con talco en el mismo acto",
+     "por": "Se reserva para recurrencias."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Pequeño (≤10 %): mascarilla con O2 al 100 %, monitorización y observación. Grande (>15 %): catéter pigtail. Fuga >4 días: toracoscopía. Recurrencia: toracoscopía con resección de bullas y pleurodesis.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 18"
+  },
+  {
+   "id": "pn-ple-nx3",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 2,
+   "enunciado": "Varón de 30 años apuñalado en el tórax, con disnea extrema, hipotensión, ingurgitación yugular, tráquea desviada a la izquierda y murmullo abolido a la derecha. ¿Qué haces primero?",
+   "opciones": [
+    {
+     "t": "Descompresión inmediata con aguja",
+     "por": "Es un neumotórax a tensión: urgencia."
+    },
+    {
+     "t": "Radiografía de tórax antes de actuar",
+     "por": "No se retrasa el tratamiento por la placa."
+    },
+    {
+     "t": "TC de tórax con contraste",
+     "por": "No en un paciente inestable."
+    },
+    {
+     "t": "Solo oxígeno y observar",
+     "por": "El neumotórax a tensión puede ser mortal."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "En el neumotórax a tensión la fuga crea presión positiva que colapsa el pulmón y desplaza el mediastino. La aspiración con aguja es la medida de emergencia.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 12 y 17"
+  },
+  {
+   "id": "pn-ple-hx1",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 2,
+   "enunciado": "Varón de 35 años con trauma torácico y hemotórax. Al colocar el tubo de tórax drenan 1 600 mL de sangre de inmediato. ¿Qué sigue?",
+   "opciones": [
+    {
+     "t": "Toracotomía urgente",
+     "por": "Salida inicial ≥1 500 mL es indicación."
+    },
+    {
+     "t": "Observar con el tubo",
+     "por": "Con ese volumen está indicada la cirugía."
+    },
+    {
+     "t": "Retirar el tubo",
+     "por": "Agravaría el sangrado retenido."
+    },
+    {
+     "t": "Fibrinolíticos intrapleurales",
+     "por": "No se usan en el hemotórax masivo activo."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Toracotomía urgente: inestabilidad, salida inicial de 1 500 mL, más de 1 500 mL en 24 h o más de 200 mL/h por 3 horas.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 19"
+  },
+  {
+   "id": "pn-ple-light1",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 2,
+   "enunciado": "Mujer de 58 años con derrame pleural. Proteínas pleura/suero 0.4, LDH pleura/suero 0.7, LDH pleural menor de 2/3 del límite normal. ¿Cómo se clasifica?",
+   "opciones": [
+    {
+     "t": "Exudado",
+     "por": "Basta un criterio de Light (LDH pleura/suero >0.6)."
+    },
+    {
+     "t": "Trasudado",
+     "por": "Para ser trasudado no debe cumplir ningún criterio."
+    },
+    {
+     "t": "No se puede clasificar",
+     "por": "Ya cumple un criterio."
+    },
+    {
+     "t": "Hemotórax",
+     "por": "No hay datos de sangre en el líquido."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Exudado si cumple al menos uno de los criterios de Light; trasudado si no cumple ninguno.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 23 y 37",
+   "contexto": "Criterios de Light: separan exudado de trasudado en el líquido pleural. Es exudado si cumple al menos uno: proteínas pleura/suero >0.5, LDH pleura/suero >0.6, o LDH pleural mayor de 2/3 del límite superior normal del suero."
+  },
+  {
+   "id": "pn-ple-tras",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 2,
+   "enunciado": "Varón de 70 años con insuficiencia cardíaca, ortopnea, edemas y derrame pleural bilateral. ¿Qué tipo de líquido esperas?",
+   "opciones": [
+    {
+     "t": "Trasudado",
+     "por": "La insuficiencia cardíaca es la causa típica de trasudado."
+    },
+    {
+     "t": "Exudado linfocitario",
+     "por": "Orienta a tuberculosis o cáncer."
+    },
+    {
+     "t": "Empiema",
+     "por": "Requiere infección pleural."
+    },
+    {
+     "t": "Exudado con glucosa <60 mg/dL",
+     "por": "Es propio de derrame complicado."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Trasudados: insuficiencia cardíaca, cirrosis, síndrome nefrótico, embolia pulmonar, atelectasia. Las causas más frecuentes de derrame (90 %) son cardíacas, infecciosas y cancerosas.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 24"
+  },
+  {
+   "id": "pn-ple-emp1",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 2,
+   "enunciado": "Varón de 62 años con diabetes y neumonía hace 1 semana, ahora con fiebre, dolor pleurítico y derrame moderado. Líquido turbio, pH 7.1, glucosa 45 mg/dL, 13 000 leucocitos (90 % neutrófilos). ¿Qué indicas?",
+   "opciones": [
+    {
+     "t": "Antibiótico IV y drenaje pleural",
+     "por": "Derrame paraneumónico complicado o empiema."
+    },
+    {
+     "t": "Diuréticos y restricción de sal",
+     "por": "No es un trasudado cardíaco."
+    },
+    {
+     "t": "Antituberculosos empíricos",
+     "por": "La TB es linfocitaria y con pH más alto."
+    },
+    {
+     "t": "Antibiótico oral y observar",
+     "por": "pH <7.2 y glucosa <60 requieren drenaje."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de la clase. pH bajo, glucosa baja, LDH alta y neutrófilos indican derrame complicado: antibiótico IV y drenaje.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 30-32 y 35-37",
+   "contexto": "Criterios de Light: separan exudado de trasudado en el líquido pleural. Es exudado si cumple al menos uno: proteínas pleura/suero >0.5, LDH pleura/suero >0.6, o LDH pleural mayor de 2/3 del límite superior normal del suero."
+  },
+  {
+   "id": "pn-ple-tbc",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 2,
+   "enunciado": "Varón de 34 años con derrame pleural unilateral: amarillo citrino, pH 7.3, proteínas pleura/suero 0.8, LDH pleura/suero 0.9, linfocitosis sin atipias, células mesoteliales <3 %, ADA 64 U/L. ¿Qué sospechas?",
+   "opciones": [
+    {
+     "t": "Derrame pleural tuberculoso",
+     "por": "Exudado linfocitario con ADA alto y pocas células mesoteliales."
+    },
+    {
+     "t": "Derrame paraneumónico complicado",
+     "por": "Tendría neutrófilos, pH bajo y glucosa baja."
+    },
+    {
+     "t": "Trasudado por cirrosis",
+     "por": "Cumple criterios de exudado."
+    },
+    {
+     "t": "Quilotórax",
+     "por": "Los lípidos y triglicéridos serían altos."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de reflexión del PPT de TB. Para confirmar se puede usar biopsia pleural (70 % de rentabilidad en TB) o toracoscopía (95 %).",
+   "fuente": "PPT Enfermedades pleurales (sem. 2) y PPT Tuberculosis pulmonar (sem. 2), pág. 5; Enfermedades pleurales pág. 26",
+   "contexto": "Criterios de Light: separan exudado de trasudado en el líquido pleural. Es exudado si cumple al menos uno: proteínas pleura/suero >0.5, LDH pleura/suero >0.6, o LDH pleural mayor de 2/3 del límite superior normal del suero.",
+   "nota": "+ Complemento: el valor de ADA no está en el PPT de pleura; un ADA mayor de 40 U/L en un exudado linfocitario apoya TB pleural (Light RW. N Engl J Med 2002;346:1971-7)."
+  },
+  {
+   "id": "pn-ple-c1",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 2,
+   "enunciado": "En relación con el derrame pleural, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La ecografía detecta derrames de 3 a 5 mL",
+     "por": "Es la más sensible y guía la punción."
+    },
+    {
+     "t": "La Rx frontal detecta derrames de 20 mL",
+     "por": "En frontal se ven a partir de 150 mL (75 mL en lateral)."
+    },
+    {
+     "t": "La toracocentesis no tiene complicaciones",
+     "por": "Puede dar neumotórax, hemorragia, infección o edema de reexpansión."
+    },
+    {
+     "t": "En el síndrome pleural hay hipersonoridad",
+     "por": "Hay matidez franca, abolición del murmullo y de las vibraciones vocales."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Tríada pleurítica: disminución o abolición del murmullo, de las vibraciones vocales y matidez. Curva de Ellis-Damoiseau en la Rx.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 21-22 y 25"
+  },
+  {
+   "id": "pn-ple-rc1",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 62 años con diabetes y neumonía hace 1 semana tratada parcialmente con antibióticos orales. Acude por disnea, dolor torácico punzante derecho y fiebre de 38.5 °C. Examen: matidez y murmullo disminuido en base derecha, egofonía. Rx: derrame pleural moderado. Toracocentesis: líquido turbio; proteínas 4.5 g/dL (suero 6.5 g/dL), LDH pleural 370 U/L, LDH sérica 180 U/L, glucosa 45 mg/dL, pH 7.1, 13 000 leucocitos/mm³ (90 % neutrófilos).\n\n¿Es exudado o trasudado? Sustente con los criterios de Light. ¿Cuál es el diagnóstico y qué datos del líquido lo apoyan? ¿Cuál es la conducta?",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Exudado: proteínas pleura/suero 4.5/6.5 = 0.69 (>0.5); LDH pleura/suero 370/180 = 2.05 (>0.6); LDH pleural >2/3 del límite normal.",
+     "w": 0.75
+    },
+    {
+     "t": "Derrame paraneumónico complicado o empiema.",
+     "w": 0.25
+    },
+    {
+     "t": "Lo apoyan: aspecto turbio, pH <7.2, glucosa <60 mg/dL, predominio de neutrófilos, contexto de neumonía.",
+     "w": 0.5
+    },
+    {
+     "t": "Conducta: antibiótico IV de amplio espectro y drenaje pleural con tubo; si hay tabiques, fibrinólisis o VATS.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "Es el caso del PPT (agregamos la proteína sérica para calcular el cociente).",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 23, 30-32 y 35-37",
+   "contexto": "Criterios de Light: separan exudado de trasudado en el líquido pleural. Es exudado si cumple al menos uno: proteínas pleura/suero >0.5, LDH pleura/suero >0.6, o LDH pleural mayor de 2/3 del límite superior normal del suero."
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "pn-ple-k1",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "f": "Criterios de Light (exudado)",
+   "b": "Proteínas P/S >0.5, LDH P/S >0.6 o LDH pleural >2/3 del límite superior sérico. Basta uno.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 23 y 37"
+  },
+  {
+   "id": "pn-ple-k2",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "f": "Indicaciones de toracotomía en hemotórax",
+   "b": "Inestabilidad, salida inicial 1 500 mL, >1 500 mL en 24 h, >200 mL/h por 3 h.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 19"
+  },
+  {
+   "id": "pn-ple-k3",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "f": "Manejo del neumotórax espontáneo por tamaño",
+   "b": "≤10 %: O2 100 % y observar 6-12 h. >15 %: pigtail. Fuga >4 días: toracoscopía. Recurrencia: resección de bullas y pleurodesis.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 18"
+  },
+  {
+   "id": "pn-ple-k4",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "f": "Derrame paraneumónico complicado: datos del líquido",
+   "b": "Glucosa baja, pH bajo (<7.2), LDH alta, neutrófilos, tabiques. Requiere drenaje.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 30 y 37"
+  },
+  {
+   "id": "pn-ple-k5",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "f": "Tríada del síndrome pleural",
+   "b": "Murmullo disminuido o abolido, vibraciones vocales disminuidas o abolidas, matidez.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 21"
+  }
+ ]
+}

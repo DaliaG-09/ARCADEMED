@@ -1,0 +1,292 @@
+{
+ "preguntas": [
+  {
+   "id": "pn-epid-fpi1",
+   "area": "neumo",
+   "tema": "EPID",
+   "dif": 2,
+   "enunciado": "Varón de 68 años, exfumador, con disnea progresiva de 1 año y tos seca. Examen: crépitos tipo velcro en ambas bases y acropaquia. ¿Qué diagnóstico es más probable?",
+   "opciones": [
+    {
+     "t": "Fibrosis pulmonar idiopática",
+     "por": "Mayor de 50 años, velcro (>90 % de FPI) y acropaquia."
+    },
+    {
+     "t": "Sarcoidosis pulmonar",
+     "por": "Es más frecuente entre 20 y 40 años y los crépitos son raros."
+    },
+    {
+     "t": "Asma bronquial del adulto",
+     "por": "Daría sibilancias variables, no velcro."
+    },
+    {
+     "t": "Bronquitis aguda prolongada",
+     "por": "Es un cuadro de días, no de 1 año."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "FPI: prototipo de EPID progresiva; más frecuente en mayores de 50 años. Crépitos inspiratorios tipo velcro en más del 90 %. La acropaquia marca enfermedad fibrótica avanzada.",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 11, 14 y 18"
+  },
+  {
+   "id": "pn-epid-pfr",
+   "area": "neumo",
+   "tema": "EPID",
+   "dif": 2,
+   "enunciado": "En un paciente con EPID, marque la alternativa CORRECTA respecto a las pruebas de función respiratoria:",
+   "opciones": [
+    {
+     "t": "Patrón restrictivo con DLCO disminuida",
+     "por": "Bajan la CVF, los volúmenes pulmonares y la difusión."
+    },
+    {
+     "t": "Patrón obstructivo con FEV1/FVC <0.7 siempre",
+     "por": "El patrón típico es restrictivo."
+    },
+    {
+     "t": "DLCO aumentada",
+     "por": "La difusión está disminuida."
+    },
+    {
+     "t": "Gradiente alveoloarterial normal",
+     "por": "El gradiente A-a está aumentado."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "EPID: espirometría restrictiva, capacidad pulmonar total disminuida, DLCO disminuida, gradiente A-a aumentado, hipocapnia moderada y desaturación con el ejercicio. (En el Parcial 1 salió esta pregunta.)",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 20 y 22"
+  },
+  {
+   "id": "pn-epid-far",
+   "area": "neumo",
+   "tema": "EPID",
+   "dif": 2,
+   "enunciado": "Mujer de 62 años en tratamiento prolongado por fibrilación auricular que desarrolla disnea y patrón intersticial bilateral. ¿Qué fármaco sospechas?",
+   "opciones": [
+    {
+     "t": "Amiodarona",
+     "por": "Está entre los fármacos que causan EPID."
+    },
+    {
+     "t": "Digoxina",
+     "por": "No es causa típica de EPID."
+    },
+    {
+     "t": "Warfarina",
+     "por": "No se asocia a EPID."
+    },
+    {
+     "t": "Metoprolol",
+     "por": "No es causa de EPID."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Fármacos que causan EPID: bleomicina, busulfán, metotrexato, nitrofurantoína, sales de oro, amiodarona, fenitoína, procainamida.",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 15"
+  },
+  {
+   "id": "pn-epid-tab",
+   "area": "neumo",
+   "tema": "EPID",
+   "dif": 2,
+   "enunciado": "Varón de 45 años, fumador activo, con EPID. ¿Cuál de estas EPID se asocia al tabaquismo?",
+   "opciones": [
+    {
+     "t": "Neumonía intersticial descamativa",
+     "por": "Se asocia a tabaco, igual que la bronquiolitis respiratoria y la histiocitosis X."
+    },
+    {
+     "t": "Sarcoidosis",
+     "por": "Ocurre lo contrario: es menos frecuente en fumadores."
+    },
+    {
+     "t": "Alveolitis alérgica extrínseca",
+     "por": "También es menos frecuente en fumadores."
+    },
+    {
+     "t": "Linfangioleiomiomatosis",
+     "por": "Es propia de mujeres, no del tabaco."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Asociadas al tabaco: NID, bronquiolitis respiratoria, histiocitosis X. Menos frecuentes en fumadores: sarcoidosis y alveolitis alérgica extrínseca.",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 15"
+  },
+  {
+   "id": "pn-epid-lab",
+   "area": "neumo",
+   "tema": "EPID",
+   "dif": 2,
+   "enunciado": "Mujer de 32 años con EPID, eritema nodoso, adenopatías hiliares bilaterales e hipercalcemia. ¿Qué EPID sospechas?",
+   "opciones": [
+    {
+     "t": "Sarcoidosis",
+     "por": "Hipercalcemia, hipercalciuria y ECA elevada orientan a sarcoidosis."
+    },
+    {
+     "t": "Fibrosis pulmonar idiopática",
+     "por": "Es de mayores de 50 años, sin hipercalcemia."
+    },
+    {
+     "t": "Proteinosis alveolar",
+     "por": "Se asocia a LDH elevada."
+    },
+    {
+     "t": "Dermatomiositis",
+     "por": "Daría anti-Jo-1 y enzimas musculares altas."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Pistas de laboratorio: eosinofilia (eosinofilias pulmonares), LDH alta (proteinosis), hipercalcemia y ECA (sarcoidosis), FR (AR), ANA (LES), anti-Jo-1 (dermato/polimiositis), precipitinas (alveolitis alérgica), ANCA (vasculitis).",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 14 y 19"
+  },
+  {
+   "id": "pn-epid-tx",
+   "area": "neumo",
+   "tema": "EPID",
+   "dif": 2,
+   "enunciado": "Varón de 70 años con diagnóstico multidisciplinario de fibrosis pulmonar idiopática. ¿Qué tratamiento específico indica el PPT?",
+   "opciones": [
+    {
+     "t": "Pirfenidona o nintedanib",
+     "por": "Son los antifibróticos de la FPI."
+    },
+    {
+     "t": "Prednisona a dosis altas",
+     "por": "Los corticoides se usan en EPID por colagenosis, no en FPI."
+    },
+    {
+     "t": "Ciclofosfamida",
+     "por": "Es un inmunosupresor para EPID por colagenosis."
+    },
+    {
+     "t": "Azitromicina crónica",
+     "por": "No es tratamiento de la FPI."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "FPI: antifibróticos (pirfenidona, nintedanib), oxígeno si hay hipoxemia y considerar trasplante. EPID progresiva no FPI: nintedanib. Colagenosis: inmunosupresores y corticoides.",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 27"
+  },
+  {
+   "id": "pn-epid-prog",
+   "area": "neumo",
+   "tema": "EPID",
+   "dif": 2,
+   "enunciado": "Mujer de 58 años con EPID asociada a artritis reumatoide. En un año su CVF bajó 12 %, la disnea aumentó y la TCAR empeoró. ¿Cómo se interpreta?",
+   "opciones": [
+    {
+     "t": "EPID con fenotipo progresivo",
+     "por": "Cumple criterios: caída de CVF ≥10 %, más disnea y empeoramiento en TCAR."
+    },
+    {
+     "t": "Evolución esperable sin cambio de manejo",
+     "por": "La progresión cambia el tratamiento (nintedanib)."
+    },
+    {
+     "t": "Exacerbación de asma",
+     "por": "No hay datos de asma."
+    },
+    {
+     "t": "Neumonía bacteriana",
+     "por": "No hay fiebre ni consolidación."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Criterios de progresión (ATS/ERS 2022): caída de CVF ≥10 %, aumento de disnea, empeoramiento radiológico en TCAR.",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 13 y 27"
+  },
+  {
+   "id": "pn-epid-c1",
+   "area": "neumo",
+   "tema": "EPID",
+   "dif": 2,
+   "enunciado": "En relación con la enfermedad pulmonar intersticial difusa, marque la alternativa INCORRECTA:",
+   "opciones": [
+    {
+     "t": "La FPI tiene mejor pronóstico que la NINE",
+     "por": "La FPI tiene supervivencia de 2-5 años; NINE y NOC tienen mejor pronóstico."
+    },
+    {
+     "t": "La TCAR es la piedra angular del diagnóstico",
+     "por": "Es correcta."
+    },
+    {
+     "t": "La FPI muestra patrón de neumonía intersticial usual",
+     "por": "Es correcta."
+    },
+    {
+     "t": "El diagnóstico es multidisciplinario",
+     "por": "Es correcta: neumólogo, radiólogo y patólogo."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "FPI y sarcoidosis son las EPID más frecuentes (50 %). La FPI es 47-64 % de las neumonías intersticiales idiopáticas.",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 10, 12, 20, 28 y 34"
+  },
+  {
+   "id": "pn-epid-rc1",
+   "area": "neumo",
+   "tema": "EPID",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 63 años, HTA, exfumador de 80 paquetes-año, que trabajó 18 años en una fábrica con amianto y carbón hasta hace 20 años. Disnea de 1 año (mMRC 2) que empeoró en 10 días. Examen: SatO2 85 % al aire, crépitos tipo velcro en ambas bases y acropaquia. AGA: pH 7.43, PaCO2 30 mmHg, PaO2 55.7 mmHg. Espirometría: FEV1/FVC 0.84, FVC 76 %, sin respuesta a broncodilatador.\n\n¿Qué patrón espirométrico tiene y qué síndrome plantea? Mencione 2 etiologías posibles según sus antecedentes. ¿Qué otras pruebas pide para el diagnóstico y qué esperaría en la DLCO?",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Patrón restrictivo (FEV1/FVC conservado, FVC baja, sin reversibilidad) con hipoxemia e hipocapnia.",
+     "w": 0.5
+    },
+    {
+     "t": "Síndrome: enfermedad pulmonar intersticial difusa (velcro, acropaquia, insuficiencia respiratoria tipo I).",
+     "w": 0.25
+    },
+    {
+     "t": "Etiologías (2): asbestosis por exposición a amianto; fibrosis pulmonar idiopática (mayor de 50, exfumador); otras neumoconiosis.",
+     "w": 0.5
+    },
+    {
+     "t": "Pruebas: TCAR de tórax, DLCO (disminuida), serologías autoinmunes, evaluación multidisciplinaria y biopsia si la TCAR no es concluyente.",
+     "w": 0.75
+    }
+   ],
+   "explicacion": "Es el caso de la clase.",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 3, 20 y 22"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "pn-epid-k1",
+   "area": "neumo",
+   "tema": "EPID",
+   "f": "Pruebas funcionales en EPID",
+   "b": "Restrictivo (↓CVF, ↓CPT), ↓DLCO, ↑gradiente A-a, hipocapnia, desaturación con ejercicio.",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 22"
+  },
+  {
+   "id": "pn-epid-k2",
+   "area": "neumo",
+   "tema": "EPID",
+   "f": "Tratamiento de la FPI",
+   "b": "Pirfenidona o nintedanib, oxígeno si hipoxemia, considerar trasplante.",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 27"
+  },
+  {
+   "id": "pn-epid-k3",
+   "area": "neumo",
+   "tema": "EPID",
+   "f": "Criterios de EPID progresiva",
+   "b": "Caída de CVF ≥10 %, más disnea, empeoramiento en TCAR.",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 13"
+  },
+  {
+   "id": "pn-epid-k4",
+   "area": "neumo",
+   "tema": "EPID",
+   "f": "Fármacos que causan EPID",
+   "b": "Bleomicina, busulfán, metotrexato, nitrofurantoína, amiodarona, sales de oro, fenitoína, procainamida.",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 15"
+  }
+ ]
+}

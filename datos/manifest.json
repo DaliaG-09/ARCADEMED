@@ -51,6 +51,17 @@
   "x-derma-1.json",
   "x-derma-2.json",
   "x-vinetas.json",
-  "x-vinetas2.json"
+  "x-vinetas2.json",
+  "neumo-asma.json",
+  "neumo-bronquitis.json",
+  "neumo-nac.json",
+  "neumo-nih.json",
+  "neumo-epoc.json",
+  "neumo-pleura.json",
+  "neumo-tb.json",
+  "neumo-epid.json",
+  "neumo-ocupacionales.json",
+  "neumo-ira.json",
+  "neumo-saos.json"
  ]
 }

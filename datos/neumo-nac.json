@@ -1,0 +1,398 @@
+{
+ "preguntas": [
+  {
+   "id": "pn-nac-amb1",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 2,
+   "enunciado": "Varón de 35 años, sin comorbilidades, con fiebre, tos productiva y crépitos en base derecha. Rx: consolidación nueva. Lúcido, FR 20, PA 120/80. ¿Qué tratamiento ambulatorio indica la guía ATS/IDSA?",
+   "opciones": [
+    {
+     "t": "Amoxicilina 1 g cada 8 horas",
+     "por": "Es una opción para adultos sin comorbilidades (también doxiciclina)."
+    },
+    {
+     "t": "Levofloxacino más ceftriaxona",
+     "por": "Es demasiado espectro para un paciente sano ambulatorio."
+    },
+    {
+     "t": "Vancomicina más piperacilina",
+     "por": "Solo si hay factores de riesgo de SARM o Pseudomonas."
+    },
+    {
+     "t": "Oseltamivir sin antibiótico",
+     "por": "Tiene una neumonía bacteriana probable."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Ambulatorio sin comorbilidades: amoxicilina 1 g c/8 h, doxiciclina 100 mg c/12 h, o macrólido si la resistencia neumocócica local es <25 %.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 25"
+  },
+  {
+   "id": "pn-nac-amb2",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 2,
+   "enunciado": "Mujer de 62 años con diabetes e insuficiencia cardíaca, con NAC leve que se tratará en casa. ¿Qué esquema corresponde?",
+   "opciones": [
+    {
+     "t": "Amoxicilina-clavulanato + macrólido",
+     "por": "Con comorbilidades: combinación β-lactámico + macrólido o doxiciclina."
+    },
+    {
+     "t": "Amoxicilina sola por 5 días en casa",
+     "por": "Es para adultos sin comorbilidades."
+    },
+    {
+     "t": "Azitromicina sola por 3 días",
+     "por": "El macrólido solo es para sanos y si la resistencia es <25 %."
+    },
+    {
+     "t": "Meropenem más vancomicina oral",
+     "por": "No hay factores de riesgo de resistentes ni gravedad."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Con comorbilidades (cardíaca, pulmonar, hepática o renal crónica, diabetes, alcoholismo, cáncer, asplenia): β-lactámico + macrólido o doxiciclina, o una fluoroquinolona respiratoria sola.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 25"
+  },
+  {
+   "id": "pn-nac-curb1",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 2,
+   "enunciado": "Varón de 72 años con HTA y diabetes, con fiebre, tos con esputo amarillo y dolor pleurítico. PA 95/60, FR 30, FC 112, SatO2 89 %, Glasgow 15. Urea normal. ¿Cuál es su CURB-65 y dónde se trata?",
+   "opciones": [
+    {
+     "t": "3 puntos: hospitalizar",
+     "por": "Edad ≥65, FR ≥30 y PAD ≤60 suman 3; además tiene hipoxemia."
+    },
+    {
+     "t": "1 punto: ambulatorio",
+     "por": "Cuenta la edad, la FR de 30 y la PAD de 60."
+    },
+    {
+     "t": "2 puntos: ambulatorio",
+     "por": "Son 3 puntos, y con 2 ya se hospitaliza."
+    },
+    {
+     "t": "5 puntos: UCI directa",
+     "por": "No tiene confusión ni urea alta, y sin vasopresor no va directo a UCI."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de la clase. La PAS de 95 no cumple, pero la PAD de 60 sí (≤60). CURB-65 de 2-5 o hipoxemia: hospitalización.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 20 y 36",
+   "contexto": "CURB-65: escala de gravedad de la neumonía que ayuda a decidir dónde tratar. Un punto por cada uno: Confusión, Urea alta, frecuencia Respiratoria ≥30, presión arterial Baja (PAS <90 o PAD ≤60) y edad ≥65. Según el PPT: 0-1 ambulatorio, 2-5 hospitalización.",
+   "nota": "+ Complemento: los componentes del CURB-65 no están en el PPT (solo el punto de corte). Fuente: Lim WS et al. Thorax 2003;58:377-82."
+  },
+  {
+   "id": "pn-nac-hosp1",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 2,
+   "enunciado": "Varón de 68 años hospitalizado por NAC no grave, sin factores de riesgo de SARM ni Pseudomonas. ¿Qué esquema empírico recomienda la guía?",
+   "opciones": [
+    {
+     "t": "Ceftriaxona más azitromicina",
+     "por": "β-lactámico + macrólido es la terapia combinada recomendada."
+    },
+    {
+     "t": "Amoxicilina oral sola",
+     "por": "Es un esquema ambulatorio para pacientes sanos."
+    },
+    {
+     "t": "Vancomicina más cefepima endovenosa",
+     "por": "Solo con factores de riesgo validados de SARM o Pseudomonas."
+    },
+    {
+     "t": "Meropenem más linezolid",
+     "por": "No hay riesgo de resistentes que lo justifique."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "NAC hospitalizada no grave: β-lactámico + macrólido, o fluoroquinolona respiratoria sola (alternativa: β-lactámico + doxiciclina).",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 26"
+  },
+  {
+   "id": "pn-nac-uci",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 2,
+   "enunciado": "Mujer de 70 años con NAC que llega con PA 80/45 pese a fluidos y requiere noradrenalina. ¿Dónde se maneja?",
+   "opciones": [
+    {
+     "t": "Admisión directa a UCI",
+     "por": "Hipotensión con vasopresores o ventilación mecánica: UCI directa."
+    },
+    {
+     "t": "Hospitalización en sala común",
+     "por": "Con shock que necesita vasopresor va a UCI."
+    },
+    {
+     "t": "Ambulatorio con control en 48 h",
+     "por": "Es una neumonía grave con shock."
+    },
+    {
+     "t": "Observación 6 horas en emergencia",
+     "por": "Tiene criterio mayor de UCI."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Criterios para UCI: hipotensión que requiere vasopresores o insuficiencia respiratoria con ventilación mecánica. Sin ellos, se usan los criterios menores IDSA/ATS 2007.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 20 y 24"
+  },
+  {
+   "id": "pn-nac-pct",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 2,
+   "enunciado": "Varón de 55 años con clínica y radiografía de NAC. La procalcitonina sale baja. ¿Qué haces con el antibiótico?",
+   "opciones": [
+    {
+     "t": "Iniciarlo igual",
+     "por": "La guía recomienda iniciar antibiótico independientemente de la PCT."
+    },
+    {
+     "t": "No darlo, porque es viral",
+     "por": "No hay umbral de PCT que permita retener antibióticos."
+    },
+    {
+     "t": "Esperar una segunda PCT a las 24 h",
+     "por": "Retrasa el tratamiento sin beneficio."
+    },
+    {
+     "t": "Dar solo corticoides y observar",
+     "por": "No se usan de rutina en NAC."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La sensibilidad de la procalcitonina varía de 38 a 91 %. No se usa para decidir si iniciar antibiótico.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 23"
+  },
+  {
+   "id": "pn-nac-leg",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 2,
+   "enunciado": "Varón de 66 años, alcohólico y fumador, con neumonía grave de progresión rápida, tos seca y Na 128 mEq/L. ¿Qué agente sospechas?",
+   "opciones": [
+    {
+     "t": "Legionella pneumophila",
+     "por": "Edad, alcohol, tabaco e hiponatremia con tos seca orientan a Legionella."
+    },
+    {
+     "t": "Mycoplasma pneumoniae",
+     "por": "Afecta a jóvenes sin comorbilidades y suele ser leve."
+    },
+    {
+     "t": "Moraxella catarrhalis",
+     "por": "No da hiponatremia característica."
+    },
+    {
+     "t": "Virus sincitial respiratorio",
+     "por": "No es la causa típica de este cuadro."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Legionella: edad avanzada, alcoholismo, tabaquismo, inmunosupresión. Da hiponatremia y tos seca. Se pide antígeno urinario.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 13, 16 y 22"
+  },
+  {
+   "id": "pn-nac-dur",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 2,
+   "enunciado": "Mujer de 50 años con NAC por neumococo que a las 72 horas está afebril, come bien y tiene signos vitales normales. ¿Cuánto dura como mínimo el antibiótico?",
+   "opciones": [
+    {
+     "t": "5 días si hay estabilidad",
+     "por": "La duración mínima es 5 días si hay estabilidad."
+    },
+    {
+     "t": "14 días en todos los casos",
+     "por": "No es necesario si hay estabilidad clínica."
+    },
+    {
+     "t": "21 días por ser neumococo",
+     "por": "Es excesivo; la duración se guía por estabilidad clínica."
+    },
+    {
+     "t": "3 días y suspender",
+     "por": "Es menos que el mínimo recomendado."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Mínimo 5 días, guiado por estabilidad clínica (signos vitales, capacidad de comer, estado mental). Para SARM o Pseudomonas: 7 días.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 28"
+  },
+  {
+   "id": "pn-nac-c1",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 2,
+   "enunciado": "En relación con la neumonía adquirida en la comunidad, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "No se repite la Rx si mejora en 5-7 días",
+     "por": "La guía sugiere no repetir imágenes de rutina."
+    },
+    {
+     "t": "Los hemocultivos se piden en todo ambulatorio",
+     "por": "No se recomiendan de rutina ni en ambulatorios."
+    },
+    {
+     "t": "Se dan corticoides en toda NAC grave",
+     "por": "Se sugiere no usarlos de rutina, salvo shock séptico refractario."
+    },
+    {
+     "t": "La categoría HCAP guía la cobertura amplia",
+     "por": "Se recomienda abandonar la clasificación HCAP."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Ver también: cubrir SARM o Pseudomonas solo con factores de riesgo validados (aislamiento previo, hospitalización reciente con antibióticos IV en 90 días).",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 22, 26, 27, 29 y 31"
+  },
+  {
+   "id": "pn-nac-flu",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 2,
+   "enunciado": "Varón de 45 años hospitalizado por NAC con prueba molecular positiva para influenza; los síntomas empezaron hace 5 días. ¿Qué indicas?",
+   "opciones": [
+    {
+     "t": "Oseltamivir más antibiótico estándar",
+     "por": "Antiviral sin importar el tiempo de evolución y antibiótico por posible coinfección."
+    },
+    {
+     "t": "Solo oseltamivir",
+     "por": "No se puede excluir coinfección bacteriana."
+    },
+    {
+     "t": "Solo antibiótico",
+     "por": "Se recomienda antiviral en hospitalizados con influenza."
+    },
+    {
+     "t": "Ningún antiviral: pasaron más de 48 horas",
+     "por": "En hospitalizados se da sin importar la duración."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Influenza en NAC hospitalizada: oseltamivir sin importar la duración de la enfermedad, más tratamiento antibacteriano estándar.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 30"
+  },
+  {
+   "id": "pn-nac-rc1",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 72 años con HTA y diabetes. Acude por fiebre, tos con esputo amarillento, disnea de esfuerzo y dolor torácico pleurítico de 3 días. Examen: PA 95/60, FR 30, FC 112, SatO2 89 % al aire ambiente, Glasgow 15, crépitos en base derecha. Urea 40 mg/dL. Rx: consolidación en lóbulo inferior derecho.\n\nPlantee el diagnóstico, calcule el CURB-65, indique dónde se maneja y proponga el tratamiento antibiótico empírico.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "NAC (síntomas compatibles más infiltrado nuevo).",
+     "w": 0.25
+    },
+    {
+     "t": "CURB-65 = 3: edad ≥65 (1), FR ≥30 (1) y PAD ≤60 (1). Sin confusión; urea no alterada.",
+     "w": 0.5
+    },
+    {
+     "t": "Hospitalización: CURB-65 de 2-5 e hipoxemia (SatO2 89 %). No requiere vasopresor ni ventilación: no va a UCI directa.",
+     "w": 0.5
+    },
+    {
+     "t": "Tratamiento: β-lactámico (ceftriaxona) + macrólido (azitromicina), o fluoroquinolona respiratoria sola; oxígeno.",
+     "w": 0.5
+    },
+    {
+     "t": "Duración mínima 5 días según estabilidad clínica.",
+     "w": 0.25
+    }
+   ],
+   "explicacion": "Es el caso práctico del PPT.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 20, 26, 28 y 36",
+   "contexto": "CURB-65: escala de gravedad de la neumonía que ayuda a decidir dónde tratar. Un punto por cada uno: Confusión, Urea alta, frecuencia Respiratoria ≥30, presión arterial Baja (PAS <90 o PAD ≤60) y edad ≥65. Según el PPT: 0-1 ambulatorio, 2-5 hospitalización.",
+   "nota": "+ Complemento: los componentes del CURB-65 no están en el PPT (solo el punto de corte). Fuente: Lim WS et al. Thorax 2003;58:377-82."
+  },
+  {
+   "id": "pn-nac-rc2",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "directa",
+   "enunciado": "Mencione los esquemas antibióticos ambulatorios de la NAC en el adulto sin comorbilidades y con comorbilidades (guía ATS/IDSA), e indique 3 comorbilidades que cambian el esquema.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Sin comorbilidades: amoxicilina 1 g c/8 h, o doxiciclina 100 mg c/12 h, o macrólido si la resistencia neumocócica a macrólidos es <25 %.",
+     "w": 0.75
+    },
+    {
+     "t": "Con comorbilidades: amoxicilina-clavulanato o cefalosporina + macrólido o doxiciclina; o fluoroquinolona respiratoria sola (levofloxacino, moxifloxacino).",
+     "w": 0.75
+    },
+    {
+     "t": "Comorbilidades (3): enfermedad cardíaca, pulmonar, hepática o renal crónica; diabetes; alcoholismo; cáncer; asplenia.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 25"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "pn-nac-k1",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "f": "NAC ambulatoria sin comorbilidades",
+   "b": "Amoxicilina 1 g c/8 h, doxiciclina 100 mg c/12 h, o macrólido si resistencia <25 %.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 25"
+  },
+  {
+   "id": "pn-nac-k2",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "f": "NAC hospitalizada no grave",
+   "b": "β-lactámico + macrólido, o fluoroquinolona respiratoria sola.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 26"
+  },
+  {
+   "id": "pn-nac-k3",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "f": "¿Cuándo va a UCI directa la NAC?",
+   "b": "Hipotensión con vasopresores o falla respiratoria con ventilación mecánica.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 24"
+  },
+  {
+   "id": "pn-nac-k4",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "f": "Duración del antibiótico en NAC",
+   "b": "Mínimo 5 días según estabilidad clínica; 7 días si SARM o Pseudomonas.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 28"
+  },
+  {
+   "id": "pn-nac-k5",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "f": "Legionella: pistas",
+   "b": "Edad avanzada, alcohol, tabaco, inmunosupresión; neumonía grave, hiponatremia, tos seca. Antígeno urinario.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 13 y 16"
+  },
+  {
+   "id": "pn-nac-k6",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "f": "CURB-65: componentes (complemento)",
+   "b": "Confusión, Urea >7 mmol/L, FR ≥30, PAS <90 o PAD ≤60, edad ≥65. 0-1 ambulatorio; ≥2 hospitalizar.",
+   "fuente": "Lim WS. Thorax 2003 · PPT NAC pág. 20"
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "preguntas": [
+  {
+   "id": "pn-ira-tipo1",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "dif": 2,
+   "enunciado": "Varón de 55 años con neumonía, FR 30, SatO2 86 %. AGA al aire: pH 7.46, PaO2 52 mmHg, PaCO2 32 mmHg. ¿Qué tipo de insuficiencia respiratoria tiene?",
+   "opciones": [
+    {
+     "t": "Tipo I (hipoxémica)",
+     "por": "PaO2 <60 sin hipercapnia."
+    },
+    {
+     "t": "Tipo II (hipercápnica)",
+     "por": "Requiere PaCO2 >50 mmHg."
+    },
+    {
+     "t": "Mixta",
+     "por": "No tiene retención de CO2."
+    },
+    {
+     "t": "No tiene insuficiencia respiratoria",
+     "por": "La PaO2 es menor de 60 mmHg."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "IRA: PaO2 <60 y/o PaCO2 >50 en reposo. Tipo I en neumonía, SDRA, edema pulmonar. Tipo II en EPOC agudizada, enfermedad neuromuscular o fármacos depresores.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 9 y 13"
+  },
+  {
+   "id": "pn-ira-tipo2",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "dif": 2,
+   "enunciado": "Mujer de 72 años con EPOC que llega somnolienta tras una exacerbación. AGA: pH 7.28, PaCO2 68 mmHg, PaO2 50 mmHg. ¿Qué tipo de insuficiencia y qué meta de saturación usas?",
+   "opciones": [
+    {
+     "t": "Hipercápnica; SatO2 88-92 %",
+     "por": "En EPOC se titula el O2 para no empeorar la hipercapnia."
+    },
+    {
+     "t": "Hipoxémica pura; SatO2 100 %",
+     "por": "Tiene PaCO2 >50 y el O2 alto empeora la hipercapnia."
+    },
+    {
+     "t": "Hipercápnica; SatO2 98-100 %",
+     "por": "La meta en EPOC es 88-92 %."
+    },
+    {
+     "t": "Sin insuficiencia; aire ambiente",
+     "por": "Tiene PaO2 <60 y PaCO2 >50."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La hipercapnia se debe a hipoventilación alveolar (EPOC, neuromuscular, sedación) y a mayor espacio muerto.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 9, 12 y 18"
+  },
+  {
+   "id": "pn-ira-shunt",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "dif": 2,
+   "enunciado": "Varón de 40 años con SDRA por sepsis cuya hipoxemia casi no mejora pese a mascarilla con reservorio. ¿Qué mecanismo predomina?",
+   "opciones": [
+    {
+     "t": "Shunt intrapulmonar",
+     "por": "Colapso alveolar y membranas hialinas: no responde al O2."
+    },
+    {
+     "t": "Hipoventilación alveolar",
+     "por": "Mejora con oxígeno y eleva el CO2."
+    },
+    {
+     "t": "Baja FiO2 inspirada",
+     "por": "Ya recibe FiO2 alta."
+    },
+    {
+     "t": "Trastorno de difusión puro",
+     "por": "Responde bien al oxígeno suplementario."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Mecanismos de hipoxemia: alteración V/Q, shunt, hipoventilación, FiO2 baja y alteración de la difusión. En el SDRA predomina el shunt.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 11"
+  },
+  {
+   "id": "pn-ira-berlin",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "dif": 2,
+   "enunciado": "Mujer de 45 años con pancreatitis grave que al tercer día tiene infiltrados bilaterales, eco con función cardíaca normal y PaO2/FiO2 de 150 con PEEP de 8. ¿Qué diagnóstico y gravedad?",
+   "opciones": [
+    {
+     "t": "SDRA moderado",
+     "por": "PaO2/FiO2 100-200 con PEEP ≥5, en ≤7 días de un evento."
+    },
+    {
+     "t": "SDRA leve",
+     "por": "Sería PaO2/FiO2 de 200 a 300."
+    },
+    {
+     "t": "SDRA severo",
+     "por": "Sería PaO2/FiO2 <100."
+    },
+    {
+     "t": "Edema pulmonar cardiogénico",
+     "por": "La eco descarta causa cardíaca."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Berlín 2012: inicio en 7 días, opacidades bilaterales, no explicado por falla cardíaca, gravedad por PaO2/FiO2 con PEEP ≥5.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 14 y 17",
+   "contexto": "Definición de Berlín del SDRA: inicio en ≤7 días de un evento conocido, opacidades bilaterales no explicadas del todo por edema cardiogénico, y gravedad según PaO2/FiO2 con PEEP ≥5 cmH2O: leve 200-300, moderado 100-200, severo <100."
+  },
+  {
+   "id": "pn-ira-ecmo",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "dif": 2,
+   "enunciado": "Varón de 35 años con SDRA severo que sigue con PaO2/FiO2 de 70 pese a ventilación protectora, PEEP alta, prono y relajantes. ¿Qué terapia avanzada se plantea?",
+   "opciones": [
+    {
+     "t": "ECMO",
+     "por": "Indicada en SDRA refractario con PaO2/FiO2 <80."
+    },
+    {
+     "t": "Cánula nasal convencional",
+     "por": "Es insuficiente en SDRA severo intubado."
+    },
+    {
+     "t": "Corticoide inhalado",
+     "por": "No tiene papel en el SDRA."
+    },
+    {
+     "t": "Suspender la PEEP",
+     "por": "Empeora el colapso alveolar."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "ECMO: SDRA refractario con PaO2/FiO2 <80 pese a tratamiento óptimo. Los corticoides en SDRA siguen siendo controvertidos.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 22"
+  },
+  {
+   "id": "pn-ira-us",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "dif": 2,
+   "enunciado": "Varón de 60 años con disnea súbita en emergencia. En la ecografía pulmonar se ve deslizamiento pleural presente en ambos lados. ¿Qué diagnóstico descartas?",
+   "opciones": [
+    {
+     "t": "Neumotórax",
+     "por": "El deslizamiento pulmonar presente lo descarta."
+    },
+    {
+     "t": "Edema intersticial",
+     "por": "Se ve como líneas B difusas, no se descarta por esto."
+    },
+    {
+     "t": "Neumonía",
+     "por": "Se ve como consolidación subpleural."
+    },
+    {
+     "t": "SDRA",
+     "por": "Puede coexistir con deslizamiento presente."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Ecografía: líneas B difusas = edema intersticial; consolidación subpleural = neumonía o SDRA; deslizamiento presente = descarta neumotórax. Protocolo BLUE en menos de 5 minutos.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 15"
+  },
+  {
+   "id": "pn-ira-hfnc",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "dif": 2,
+   "enunciado": "Mujer de 50 años con neumonía viral, SatO2 88 % con mascarilla simple, sin hipercapnia, consciente y colaboradora. ¿Qué dispositivo reduce la necesidad de intubación?",
+   "opciones": [
+    {
+     "t": "Cánula nasal de alto flujo",
+     "por": "Mejora la oxigenación, la comodidad y reduce intubación."
+    },
+    {
+     "t": "Cánula nasal convencional a 2 L/min",
+     "por": "Es de bajo flujo e insuficiente."
+    },
+    {
+     "t": "Intubación inmediata",
+     "por": "Aún puede intentarse alto flujo con vigilancia."
+    },
+    {
+     "t": "Retirar el oxígeno",
+     "por": "Tiene hipoxemia."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Alto flujo útil en neumonía viral, SDRA leve e inmunocomprometidos. Algoritmo: leve, cánula nasal; moderada, mascarilla simple o reservorio; grave, alto flujo, VNI o ventilación invasiva.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 18 y 23"
+  },
+  {
+   "id": "pn-ira-c1",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "dif": 2,
+   "enunciado": "En relación con la insuficiencia respiratoria aguda, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La gasometría es el estándar diagnóstico",
+     "por": "Define PaO2 <60 y/o PaCO2 >50."
+    },
+    {
+     "t": "El SDRA es un edema de origen cardiogénico",
+     "por": "Es un edema no cardiogénico por aumento de permeabilidad."
+    },
+    {
+     "t": "La tipo II se debe sobre todo a shunt",
+     "por": "La hipercapnia se debe a hipoventilación alveolar."
+    },
+    {
+     "t": "El SDRA severo tiene mortalidad menor de 5 %",
+     "por": "Su mortalidad es 35-45 %."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La IRA causa 20-30 % de los ingresos a UCI.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 10, 12-13 y 24"
+  },
+  {
+   "id": "pn-ira-rc1",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 64 años, exfumador, con 5 días de disnea progresiva, fiebre y tos purulenta. FC 112, FR 34, T 38.3 °C, SatO2 84 % al aire, crépitos bilaterales, uso de músculos accesorios y cianosis labial. Rx: opacidades alveolares bilaterales sin cardiomegalia. AGA al aire: pH 7.31, PaCO2 48 mmHg, PaO2 54 mmHg, HCO3 22. Procalcitonina 2.4 ng/mL.\n\n¿Tiene insuficiencia respiratoria? ¿De qué tipo? Calcule la PaO2/FiO2. ¿Cumple criterios de SDRA según Berlín y qué falta para clasificarlo? Indique el manejo inicial de oxigenoterapia.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Sí, insuficiencia respiratoria tipo I (hipoxémica): PaO2 54 <60 y PaCO2 48 <50.",
+     "w": 0.5
+    },
+    {
+     "t": "PaO2/FiO2 = 54/0.21 ≈ 257.",
+     "w": 0.25
+    },
+    {
+     "t": "Berlín: inicio <7 días tras neumonía, opacidades bilaterales, no cardiogénico (pedir eco). La gravedad (rango 200-300, leve) solo se clasifica con PEEP ≥5.",
+     "w": 0.75
+    },
+    {
+     "t": "Manejo: oxígeno escalonado a alto flujo o VNI con vigilancia, antibiótico por la neumonía, y ventilación invasiva protectora si no mejora.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "Es el caso de la clase.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 9, 13, 17-18 y 26-27",
+   "contexto": "Definición de Berlín del SDRA: inicio en ≤7 días de un evento conocido, opacidades bilaterales no explicadas del todo por edema cardiogénico, y gravedad según PaO2/FiO2 con PEEP ≥5 cmH2O: leve 200-300, moderado 100-200, severo <100."
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "pn-ira-k1",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "f": "Definición de insuficiencia respiratoria aguda",
+   "b": "PaO2 <60 mmHg y/o PaCO2 >50 mmHg en reposo, en paciente previamente normocápnico.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 9"
+  },
+  {
+   "id": "pn-ira-k2",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "f": "5 mecanismos de hipoxemia",
+   "b": "Alteración V/Q, shunt, hipoventilación, baja FiO2 inspirada, alteración de la difusión.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 11"
+  },
+  {
+   "id": "pn-ira-k3",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "f": "Berlín: gravedad del SDRA",
+   "b": "PaO2/FiO2 con PEEP ≥5: leve 200-300, moderado 100-200, severo <100.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 14"
+  },
+  {
+   "id": "pn-ira-k4",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "f": "Meta de saturación en EPOC",
+   "b": "88-92 %, para evitar hipercapnia.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 18"
+  }
+ ]
+}

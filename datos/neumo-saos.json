@@ -1,0 +1,239 @@
+{
+ "preguntas": [
+  {
+   "id": "pn-sa-sb",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "dif": 2,
+   "enunciado": "Varón de 56 años, hipertenso, con IMC 37, cuello de 43 cm, que ronca fuerte y está cansado de día; su esposa nota pausas respiratorias. ¿Qué riesgo da su STOP-Bang?",
+   "opciones": [
+    {
+     "t": "Alto riesgo (8 puntos)",
+     "por": "Cumple los 8 ítems: 5-8 es alto riesgo."
+    },
+    {
+     "t": "Riesgo intermedio",
+     "por": "Sería 3-4 puntos."
+    },
+    {
+     "t": "Bajo riesgo",
+     "por": "Sería 0-2 puntos."
+    },
+    {
+     "t": "No aplica en hipertensos",
+     "por": "La hipertensión suma un punto."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "STOP-Bang es el cuestionario más recomendado por su facilidad y sensibilidad, pero no es diagnóstico.",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 13-14",
+   "contexto": "STOP-Bang: cuestionario de cribado de apnea del sueño con 8 preguntas de sí o no (ronquido, cansancio diurno, apneas observadas, presión alta, IMC >35, edad >50, cuello >40 cm, sexo masculino). 0-2 bajo riesgo, 3-4 intermedio, 5-8 alto riesgo de SAHOS moderado o severo."
+  },
+  {
+   "id": "pn-sa-psg",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "dif": 2,
+   "enunciado": "Varón de 50 años con STOP-Bang de 6. ¿Qué estudio es el estándar de oro para el diagnóstico?",
+   "opciones": [
+    {
+     "t": "Polisomnografía nocturna",
+     "por": "Es el estándar de oro (tipo I)."
+    },
+    {
+     "t": "Oximetría nocturna",
+     "por": "No es el estándar de oro."
+    },
+    {
+     "t": "Escala de Epworth",
+     "por": "Es de cribado, no diagnóstica."
+    },
+    {
+     "t": "Poligrafía domiciliaria",
+     "por": "Es aceptable en casos sin comorbilidad, pero no es el estándar."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es la pregunta de la clase. La polisomnografía registra EEG, EOG, EMG, ECG, flujo, esfuerzo y oximetría.",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 15 y 28"
+  },
+  {
+   "id": "pn-sa-iah",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "dif": 2,
+   "enunciado": "Mujer de 58 años con somnolencia diurna. La polisomnografía muestra un IAH de 22 eventos/hora. ¿Cómo se clasifica?",
+   "opciones": [
+    {
+     "t": "SAHOS moderado",
+     "por": "IAH 15-29.9."
+    },
+    {
+     "t": "SAHOS leve",
+     "por": "Sería IAH 5-14.9."
+    },
+    {
+     "t": "SAHOS grave (severo)",
+     "por": "Sería IAH ≥30."
+    },
+    {
+     "t": "Normal",
+     "por": "Sería IAH <5."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Diagnóstico: IAH ≥5 con síntomas, o IAH/RDI ≥15 aun sin síntomas.",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 16 y 18",
+   "contexto": "IAH (índice de apnea-hipopnea): número de apneas e hipopneas por hora de sueño. Normal <5, leve 5-14.9, moderado 15-29.9, grave ≥30."
+  },
+  {
+   "id": "pn-sa-tx",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "dif": 2,
+   "enunciado": "Varón de 54 años con SAHOS grave (IAH 38), somnolencia e hipertensión. ¿Cuál es el tratamiento de elección?",
+   "opciones": [
+    {
+     "t": "CPAP",
+     "por": "Es de elección en SAHOS moderado a severo."
+    },
+    {
+     "t": "Dispositivo de avance mandibular",
+     "por": "Es para leve a moderado o si no tolera CPAP."
+    },
+    {
+     "t": "Traqueostomía",
+     "por": "Se reserva para casos refractarios."
+    },
+    {
+     "t": "Benzodiacepina nocturna",
+     "por": "Los sedantes empeoran la apnea."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "CPAP: adherencia = uso ≥4 h/noche en ≥70 % de las noches (ideal ≥6 h). Además: bajar de peso, evitar alcohol y sedantes, no dormir boca arriba.",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 20-22"
+  },
+  {
+   "id": "pn-sa-def",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "dif": 2,
+   "enunciado": "Varón de 60 años en polisomnografía. ¿Qué define una hipopnea según el PPT?",
+   "opciones": [
+    {
+     "t": "Caída del flujo ≥30 % con desaturación",
+     "por": "Es la definición de hipopnea."
+    },
+    {
+     "t": "Pausa completa del flujo por ≥10 segundos",
+     "por": "Eso es una apnea (reducción ≥90 %)."
+    },
+    {
+     "t": "Microdespertar por esfuerzo sin caída del flujo",
+     "por": "Eso es un RERA."
+    },
+    {
+     "t": "Cualquier ronquido fuerte durante la noche",
+     "por": "El ronquido no define hipopnea."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Apnea: reducción ≥90 % por ≥10 s. Hipopnea: ≥30 % con desaturación ≥3-4 % o arousal. RDI = apneas + hipopneas + RERAs por hora.",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 16-17"
+  },
+  {
+   "id": "pn-sa-c1",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "dif": 2,
+   "enunciado": "En relación con el síndrome de apnea-hipopnea obstructiva del sueño, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La obesidad es el principal factor modificable",
+     "por": "Subir 10 % de peso multiplica por 6 el riesgo."
+    },
+    {
+     "t": "Es más frecuente en mujeres jóvenes",
+     "por": "Es más frecuente en hombres (4.9:1) y mayores de 50."
+    },
+    {
+     "t": "El STOP-Bang confirma el diagnóstico por sí solo",
+     "por": "Es de cribado, no diagnóstico."
+    },
+    {
+     "t": "No aumenta el riesgo cardiovascular",
+     "por": "Se asocia a HTA, IAM, ACV y fibrilación auricular."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Factores: cuello grueso, retrognatia, hipertrofia amigdalar, edad, sexo masculino, alcohol, sedantes, posición supina.",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 9-10, 12 y 14"
+  },
+  {
+   "id": "pn-sa-rc1",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 55 años, conductor de bus, hipertenso con mal control pese a 3 fármacos. IMC 36, cuello de 44 cm. Su esposa refiere ronquidos fuertes y pausas respiratorias; él se queda dormido manejando.\n\n¿Qué diagnóstico sospecha? Calcule el riesgo con STOP-Bang. ¿Qué estudio confirma el diagnóstico y con qué criterio? ¿Cuál es el tratamiento de elección si resulta grave?",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Síndrome de apnea-hipopnea obstructiva del sueño (SAHOS).",
+     "w": 0.25
+    },
+    {
+     "t": "STOP-Bang 8/8 (ronca, cansancio, apneas, HTA, IMC >35, >50 años, cuello >40, varón): alto riesgo.",
+     "w": 0.5
+    },
+    {
+     "t": "Polisomnografía nocturna (estándar de oro): IAH ≥5 con síntomas o ≥15 sin síntomas; grave si IAH ≥30.",
+     "w": 0.75
+    },
+    {
+     "t": "CPAP (uso ≥4 h/noche), bajar de peso, evitar alcohol y sedantes.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "La somnolencia diurna aumenta el riesgo de accidentes de tránsito.",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 12-13, 15-16, 18 y 20",
+   "contexto": "STOP-Bang: cuestionario de cribado de apnea del sueño con 8 preguntas de sí o no (ronquido, cansancio diurno, apneas observadas, presión alta, IMC >35, edad >50, cuello >40 cm, sexo masculino). 0-2 bajo riesgo, 3-4 intermedio, 5-8 alto riesgo de SAHOS moderado o severo."
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "pn-sa-k1",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "f": "Estándar de oro del SAHOS",
+   "b": "Polisomnografía nocturna (tipo I).",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 15"
+  },
+  {
+   "id": "pn-sa-k2",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "f": "Gravedad por IAH",
+   "b": "<5 normal; 5-14.9 leve; 15-29.9 moderado; ≥30 grave.",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 18"
+  },
+  {
+   "id": "pn-sa-k3",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "f": "Criterio diagnóstico de SAHOS",
+   "b": "IAH ≥5 con síntomas o IAH/RDI ≥15 sin síntomas.",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 16"
+  },
+  {
+   "id": "pn-sa-k4",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "f": "STOP-Bang: puntos de corte",
+   "b": "0-2 bajo, 3-4 intermedio, 5-8 alto riesgo.",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 13"
+  }
+ ]
+}

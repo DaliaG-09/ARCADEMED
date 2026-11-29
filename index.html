@@ -21,7 +21,7 @@
 :root{
   --bg:#ffd93b; --panel:#ffffff; --panel2:#ffffff; --line:#14110f; --shade:#14110f; --ink:#14110f;
   --text:#14110f; --mut:#4f4638; --pink:#ff5fa2; --gold:var(--ink);
-  --good:#008f4c; --bad:#e02a1f; --nefro:#1d5fe0; --gastro:#c85f00; --derma:#a02ee0;
+  --good:#008f4c; --bad:#e02a1f; --nefro:#1d5fe0; --gastro:#c85f00; --derma:#a02ee0; --neumo:#0e8f86;
   --display:"Press Start 2P", ui-monospace, monospace; --body:"Outfit", system-ui, sans-serif;
   color-scheme:light;
 }
@@ -415,6 +415,7 @@ body::before{content:'';position:fixed;left:0;right:0;bottom:0;height:56px;z-ind
 body[data-scene=nefro]::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='28' shape-rendering='crispEdges'%3E%3Crect y='12' width='48' height='16' fill='%234aa8ff'/%3E%3Crect x='0' y='8' width='10' height='4' fill='%234aa8ff'/%3E%3Crect x='24' y='8' width='10' height='4' fill='%234aa8ff'/%3E%3Crect x='4' y='4' width='4' height='4' fill='%234aa8ff'/%3E%3Crect x='28' y='4' width='4' height='4' fill='%234aa8ff'/%3E%3Crect x='2' y='14' width='6' height='2' fill='%23bfe6ff'/%3E%3Crect x='26' y='14' width='6' height='2' fill='%23bfe6ff'/%3E%3Crect x='14' y='20' width='8' height='2' fill='%232b7fd0'/%3E%3Crect x='38' y='22' width='8' height='2' fill='%232b7fd0'/%3E%3C/svg%3E");opacity:.55}
 body[data-scene=gastro]::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='32' shape-rendering='crispEdges'%3E%3Crect y='24' width='48' height='8' fill='%23ff6a2a'/%3E%3Crect y='24' width='48' height='2' fill='%23ffb02e'/%3E%3Crect x='4' y='14' width='10' height='10' fill='%238a4528'/%3E%3Crect x='7' y='6' width='4' height='8' fill='%238a4528'/%3E%3Crect x='28' y='16' width='12' height='8' fill='%237a3a22'/%3E%3Crect x='32' y='8' width='4' height='8' fill='%237a3a22'/%3E%3Crect x='18' y='20' width='4' height='4' fill='%23a95c36'/%3E%3C/svg%3E");opacity:.55}
 body[data-scene=derma]::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='30' shape-rendering='crispEdges'%3E%3Crect y='22' width='48' height='8' fill='%234fb84a'/%3E%3Crect x='4' y='16' width='4' height='6' fill='%234fb84a'/%3E%3Crect x='20' y='14' width='4' height='8' fill='%234fb84a'/%3E%3Crect x='36' y='17' width='4' height='5' fill='%234fb84a'/%3E%3Crect x='10' y='6' width='2' height='16' fill='%232c8a3c'/%3E%3Crect x='8' y='2' width='6' height='6' fill='%23a02ee0'/%3E%3Crect x='10' y='4' width='2' height='2' fill='%23ffd93b'/%3E%3Crect x='30' y='10' width='2' height='12' fill='%232c8a3c'/%3E%3Crect x='28' y='6' width='6' height='6' fill='%23ff5fa2'/%3E%3Crect x='30' y='8' width='2' height='2' fill='%23ffd93b'/%3E%3C/svg%3E");opacity:.55}
+body[data-scene=neumo]::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='30' shape-rendering='crispEdges'%3E%3Crect y='22' width='48' height='8' fill='%234fb84a'/%3E%3Crect x='4' y='16' width='4' height='6' fill='%234fb84a'/%3E%3Crect x='20' y='14' width='4' height='8' fill='%234fb84a'/%3E%3Crect x='36' y='17' width='4' height='5' fill='%234fb84a'/%3E%3Crect x='10' y='6' width='2' height='16' fill='%232c8a3c'/%3E%3Crect x='8' y='2' width='6' height='6' fill='%23a02ee0'/%3E%3Crect x='10' y='4' width='2' height='2' fill='%23ffd93b'/%3E%3Crect x='30' y='10' width='2' height='12' fill='%232c8a3c'/%3E%3Crect x='28' y='6' width='6' height='6' fill='%23ff5fa2'/%3E%3Crect x='30' y='8' width='2' height='2' fill='%23ffd93b'/%3E%3C/svg%3E");opacity:.55}
 .dec{position:absolute;z-index:1;pointer-events:none;transform:translateX(calc(var(--px,0)*var(--d,6)*1px));transition:transform .25s ease-out;line-height:0}
 .orb,.starbg{transform:translateX(calc(var(--px,0)*-5px));transition:transform .25s ease-out}
 .flame{animation:flame .5s steps(2) infinite}
@@ -620,7 +621,7 @@ select.field{appearance:auto}
 <body>
 <div id="app"></div>
 
-<script id="banco" type="application/json">{"areas": [{"id": "nefro", "n": "Nefrología", "c": "var(--nefro)"}, {"id": "gastro", "n": "Gastroenterología", "c": "var(--gastro)"}, {"id": "derma", "n": "Dermatología", "c": "var(--derma)"}], "preguntas": [], "tarjetas": []}</script>
+<script id="banco" type="application/json">{"areas": [{"id": "neumo", "n": "Neumología", "c": "var(--neumo)"}, {"id": "nefro", "n": "Nefrología", "c": "var(--nefro)"}, {"id": "gastro", "n": "Gastroenterología", "c": "var(--gastro)"}, {"id": "derma", "n": "Dermatología", "c": "var(--derma)"}], "preguntas": [], "tarjetas": []}</script>
 
 <script>
 (function(){
@@ -837,7 +838,7 @@ function cardForecast(){
 async function buildCard(){
   const lv = level(S.xp), st = stageOf(lv), qs = allQ(), dom = qs.filter(isDominada).length, th = THEMES[S.set.theme] || THEMES.sol;
   const name = (S.set.name || 'Doctora').toUpperCase().slice(0, 18), F = 'font-family="Courier New,monospace" font-weight="700" fill="#14110f"';
-  const bars = AREAS.map((a, i) => { const aq = qs.filter(q => q.area === a.id), d = aq.filter(isDominada).length, pc = aq.length ? d/aq.length : 0, y = 560 + i*58;
+  const bars = AREAS.map((a, i) => { const aq = qs.filter(q => q.area === a.id), d = aq.filter(isDominada).length, pc = aq.length ? d/aq.length : 0, y = 548 + i*(AREAS.length > 3 ? 46 : 58);
     return '<text x="60" y="'+y+'" font-size="20" '+F+'>'+esc(a.n.toUpperCase())+'</text><rect x="60" y="'+(y+8)+'" width="480" height="18" rx="4" fill="#fff" stroke="#14110f" stroke-width="3"/><rect x="62" y="'+(y+10)+'" width="'+Math.round(476*pc)+'" height="14" rx="2" fill="'+a.c.replace('var(--nefro)', '#1d5fe0').replace('var(--gastro)', '#c85f00').replace('var(--derma)', '#a02ee0')+'"/><text x="540" y="'+y+'" text-anchor="end" font-size="18" '+F+'>'+d+'/'+aq.length+'</text>'; }).join('');
   const nA = ACH.filter(a => S.ach[a.id]).length, stT = Object.values(S.stars).reduce((n, x) => n + x, 0), bN = Object.keys(S.bosses).length;
   const stat = (x, y, v, l) => '<text x="'+x+'" y="'+y+'" text-anchor="middle" font-size="30" '+F+'>'+esc(v)+'</text><text x="'+x+'" y="'+(y+24)+'" text-anchor="middle" font-size="15" '+F+'>'+esc(l)+'</text>';
@@ -1037,7 +1038,7 @@ function charSheet(k){
 }
 function temasStatsSafe(){ return temaStats().sort((a, b) => b.p - a.p); }
 /* música */
-const MUSC = {home:[[262,294,330,392,440,523],[0,2,4,2,3,1,4,5,4,2,3,1,0,2,1,3]], nefro:[[262,294,330,392,440,523],[0,1,2,4,2,1,0,3,2,4,5,4,2,1,3,0]], gastro:[[220,262,294,330,392,440],[0,2,3,2,0,4,3,2,1,3,5,3,2,0,1,2]], derma:[[294,330,370,440,494,587],[0,2,4,5,4,2,3,1,0,2,4,2,1,3,5,4]], room:[[262,330,392,440,523,659],[0,3,2,1,4,2,3,0,1,3,5,3,2,1,0,2]]};
+const MUSC = {home:[[262,294,330,392,440,523],[0,2,4,2,3,1,4,5,4,2,3,1,0,2,1,3]], nefro:[[262,294,330,392,440,523],[0,1,2,4,2,1,0,3,2,4,5,4,2,1,3,0]], gastro:[[220,262,294,330,392,440],[0,2,3,2,0,4,3,2,1,3,5,3,2,0,1,2]], derma:[[294,330,370,440,494,587],[0,2,4,5,4,2,3,1,0,2,4,2,1,3,5,4]], neumo:[[262,294,349,392,440,523],[0,2,4,3,1,2,4,5,3,2,0,1,3,4,2,0]], room:[[262,330,392,440,523,659],[0,3,2,1,4,2,3,0,1,3,5,3,2,1,0,2]]};
 let MUS = {id:0, tune:'', i:0};
 function musStop(){ clearInterval(MUS.id); MUS.id = 0; MUS.tune = ''; }
 function mnote(f, t, d, v, type){ const o = AC.createOscillator(), g = AC.createGain(); o.type = type; o.frequency.value = f; g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(v, t+.04); g.gain.exponentialRampToValueAtTime(.0005, t+d); o.connect(g); g.connect(AC.destination); o.start(t); o.stop(t+d+.05); }
@@ -1071,9 +1072,9 @@ function todayDeck(){
 /* ---------- mundo A: mapa-mundo ---------- */
 const WORLD = {HEAD:104, STEP:76, FOOT:120, GAP:130};
 const wr = n => { const x = Math.sin(n*127.1+311.7)*43758.5453; return x - Math.floor(x); };
-const ARC = {nefro:'#1d5fe0', gastro:'#c85f00', derma:'#a02ee0'};
-const ISLE = {nefro:['#4fe29a','#fff0b0'], gastro:['#ffa14f','#ffe0a8'], derma:['#74e46c','#fff4b8']};
-const PAST = {nefro:'#b4d2ff', gastro:'#ffd7a6', derma:'#ecc4ff'};
+const ARC = {neumo:'#0e8f86', nefro:'#1d5fe0', gastro:'#c85f00', derma:'#a02ee0'};
+const ISLE = {neumo:['#7fe3d6','#f2fff8'], nefro:['#4fe29a','#fff0b0'], gastro:['#ffa14f','#ffe0a8'], derma:['#74e46c','#fff4b8']};
+const PAST = {neumo:'#b8f0e8', nefro:'#b4d2ff', gastro:'#ffd7a6', derma:'#ecc4ff'};
 const isWide = () => innerWidth >= 900;
 function worldLayout(){
   const wide = isWide(); let y = 24, mh = 0; const isl = [];
@@ -1331,6 +1332,7 @@ const ACH = [
  {id:'l10', n:'Jefe de servicio', d:'Llega al nivel 10', g:'N10', c:'#a02ee0', r:120, f:() => level(S.xp) >= 10},
  {id:'dn', n:'Nefrólogo en formación', d:'Domina 20 preguntas de Nefrología', g:'NF', c:'#1d5fe0', r:50, f:() => domArea('nefro') >= 20},
  {id:'dg', n:'Gastro en formación', d:'Domina 20 preguntas de Gastroenterología', g:'GA', c:'#c85f00', r:50, f:() => domArea('gastro') >= 20},
+ {id:'dneu', n:'Neumóloga en formación', d:'Domina 20 preguntas de Neumología', g:'NM', c:'#0e8f86', r:50, f:() => domArea('neumo') >= 20},
  {id:'dd', n:'Dermatóloga en formación', d:'Domina 20 preguntas de Dermatología', g:'DE', c:'#a02ee0', r:50, f:() => domArea('derma') >= 20},
  {id:'perf', n:'Ronda perfecta', d:'10 preguntas o más sin fallar en una ronda', g:'100%', c:'#ffd93b', r:50, f:() => S.cnt.perfect >= 1},
  {id:'rc10', n:'Escritora', d:'Acierta 10 respuestas cortas', g:'RC', c:'#ff5fa2', r:30, f:() => S.cnt.rcok >= 10},
@@ -1584,7 +1586,7 @@ function go(v){ V = v; render(); window.scrollTo(0,0); }
 /* ---------- plan al examen y hojas de repaso ---------- */
 const EXAMS = [
   {id:'p2', n:'Parcial 2', f:'2026-11-27', m:'Nefrología, gastroenterología y dermatología'},
-  {id:'fin', n:'Final', f:'2026-12-04', m:'Todo el ciclo. ArcadeMed cubre nefrología, gastroenterología y dermatología; neumología y cardiología no están aquí.'}
+  {id:'fin', n:'Final', f:'2026-12-04', m:'Todo el ciclo: neumología, cardiología, nefrología, gastroenterología y dermatología. Cardiología aún no está en ArcadeMed.'}
 ];
 const MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 const examNow = () => EXAMS.find(e => daysTo(e.f) >= 0) || EXAMS[EXAMS.length-1];
@@ -1658,7 +1660,7 @@ function vHome(){
       '<div class="row"><span class="src grow">'+(aq.length ? ad+' dominadas de '+aq.length : (cargando ? 'Cargando preguntas…' : (errorCarga ? 'No se pudieron cargar las preguntas. Abre la app con internet una vez.' : 'Sin preguntas')))+'</span>'+(aq.length ? '<button class="btn small gold" data-act="setup" data-area="'+a.id+'">Jugar</button>' : '')+'</div></div>';
   }).join('');
   return '<div class="stack">'+
-    '<header><h1 class="logo">Arcade<span class="six">Med</span></h1><p class="sub">Continua 6 · Nefrología · Gastroenterología · Dermatología</p></header>'+heroHtml()+
+    '<header><h1 class="logo">Arcade<span class="six">Med</span></h1><p class="sub">Final · Neumología · Nefrología · Gastroenterología · Dermatología</p></header>'+heroHtml()+
     '<div class="panel"><div class="row"><span class="lvl">NIVEL '+lv+'</span>'+rankSvg(rankIdx(lv), 2.4)+'<span class="grow" style="font-weight:600">'+RANKS[rankIdx(lv)]+'</span><span class="coinct">'+COIN+S.coins+'</span><span class="src">'+(S.xp-cur)+' / '+(nxt-cur)+' XP</span></div>'+
     segs(pct, 20, 'anim')+
     '<div class="stats"><div><b>'+S.xp+'</b><span>XP total</span></div><div><b>'+dayStreak()+'</b><span>días de racha</span></div><div><b>'+dom+'/'+qs.length+'</b><span>dominadas</span></div></div></div>'+
@@ -1668,6 +1670,7 @@ function vHome(){
       '<button class="btn act gold" data-act="quick"><b>RONDA RÁPIDA</b><span>10 preguntas: casi todas de opción múltiple y 2 de respuesta corta, con vidas</span></button>'+
       '<button class="btn act" data-act="setup" data-area="all"><b>RONDA A MEDIDA</b><span>Elige área, tema y cantidad</span></button>'+
       '<button class="btn act" data-act="reto"><b>RETO CONTRARRELOJ</b><span>12 preguntas de opción múltiple, 20 segundos cada una, 3 vidas y bonus por rapidez</span></button>'+
+      '<button class="btn act gold" data-act="sim" data-m="final"><b>SIMULACRO ESTILO FINAL</b><span>15 preguntas, 20 puntos: 4 de desarrollo y 11 de marcar · Neumo, Nefro, Gastro y Derma</span></button>'+
       '<button class="btn act gold" data-act="sim" data-m="parcial"><b>SIMULACRO ESTILO PARCIAL 1</b><span>15 preguntas, 20 puntos: 12 de marcar y 3 escritas</span></button>'+
       '<button class="btn act gold" data-act="sim" data-m="examen"><b>SIMULACRO ESTILO CONTINUA 6</b><span>11 preguntas, 20 puntos: 9 casos escritos y 2 de marcar</span></button>'+
       '<div class="row" style="gap:8px"><button class="btn small grow" data-act="sim" data-m="om">Solo marcar</button><button class="btn small grow" data-act="sim" data-m="rc">Solo escribir</button></div>'+
@@ -2932,7 +2935,25 @@ function simContinua(){
   if(g.length) pts[g[Math.floor(Math.random()*g.length)].id] = 1.5;
   V_SIMPTS = pts; return order;
 }
-function simIds(m){ m = m || 'examen'; return m === 'examen' ? simContinua() : simParcial(m === 'parcial' ? 'parcial' : m); }
+// Estilo Final (como el Parcial 2): 4 preguntas de desarrollo y el resto de marcar, en bloques por curso.
+// Desarrollo: el caso de gases (Nefro) + 1 de Neumo, 1 de Gastro y 1 de Derma, 2 pts cada una. Marcar: 1 "marque la correcta" por curso y el resto casos.
+const SIM_FINAL = [['neumo', 3], ['nefro', 3], ['gastro', 3], ['derma', 2]];
+const SIM_FINAL_RC = {neumo: 1, nefro: 'gas', gastro: 1, derma: 1};
+function simFinal(){
+  const {pick} = simPicker(), out = [], pts = {}, om = [];
+  SIM_FINAL.forEach(([area, nOM]) => {
+    const blk = [], w = SIM_FINAL_RC[area];
+    if(w === 'gas'){ const g = pick(q => simKind(q) === 'gas'); if(g){ blk.push(g.id); pts[g.id] = 2; } }
+    else if(w){ const r = pick(q => q.area === area && ESC(q) && simKind(q) === 'caso') || pick(q => q.area === area && ESC(q)); if(r){ blk.push(r.id); pts[r.id] = 2; } }
+    const c = pick(q => q.area === area && !isRC(q) && simKind(q) === 'concepto'); if(c){ blk.push(c.id); om.push(c.id); }
+    while(blk.filter(id => om.includes(id)).length < nOM){ const q = pick(q => q.area === area && !isRC(q) && simKind(q) === 'caso') || pick(q => q.area === area && !isRC(q)); if(!q) break; blk.push(q.id); om.push(q.id); }
+    out.push(...shuffle(blk));
+  });
+  const rest = 20 - Object.values(pts).reduce((a, b) => a + b, 0), hi = Math.round((rest - om.length) / 0.25);
+  shuffle(om.slice()).forEach((id, k) => { pts[id] = k < hi ? 1.25 : 1; });
+  V_SIMPTS = pts; return out;
+}
+function simIds(m){ m = m || 'examen'; return m === 'examen' ? simContinua() : m === 'final' ? simFinal() : simParcial(m === 'parcial' ? 'parcial' : m); }
 let V_SIMPTS = {}, SIM_M = 'examen';
 function pick(i){
   if(V.name !== 'play' || V.answered) return;
@@ -3000,7 +3021,7 @@ const OPT = {area:'all', tema:'all', n:'10', src:'todas', modo:'practica', tipo:
 const A = {
   home: () => go({name:'home'}),
   quick: () => startRound(pool({area:'all', tema:'all', n:10, src:'todas', tipo:'mixto', mezcla:'libre', pct:'80'}).map(q => q.id), 'boss'),
-  sim: d => { const m = (d && d.m) || 'examen'; const ids = simIds(m); if(ids.length < (m === 'examen' ? 11 : m === 'parcial' ? 15 : m === 'om' ? 12 : 6)){ toast('Aún no hay suficientes preguntas para este simulacro.'); } SIM_M = m; S.simSeen = S.simSeen || {}; const sv = S.simSeen; ids.forEach(id => { sv[id] = (sv[id] || 0) + 1; }); save(); startRound(ids, 'sim'); },
+  sim: d => { const m = (d && d.m) || 'examen'; const ids = simIds(m); if(ids.length < (m === 'examen' ? 11 : m === 'parcial' ? 15 : m === 'final' ? 15 : m === 'om' ? 12 : 6)){ toast('Aún no hay suficientes preguntas para este simulacro.'); } SIM_M = m; S.simSeen = S.simSeen || {}; const sv = S.simSeen; ids.forEach(id => { sv[id] = (sv[id] || 0) + 1; }); save(); startRound(ids, 'sim'); },
   plan: () => go({name:'plan'}),
   hoja: d => go({name:'hoja', a:d.a, t:d.t}),
   hojaidx: () => go({name:'hoja'}),

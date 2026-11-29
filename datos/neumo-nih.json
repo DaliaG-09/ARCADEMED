@@ -1,0 +1,321 @@
+{
+ "preguntas": [
+  {
+   "id": "pn-nih-def1",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "dif": 2,
+   "enunciado": "Mujer de 72 años dada de alta hace 5 días tras hospitalización por infección urinaria. Ahora tiene tos con esputo verdoso, fiebre, disnea leve y crépitos en hemitórax izquierdo. ¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    {
+     "t": "Neumonía intrahospitalaria",
+     "por": "Puede aparecer hasta 30 días después del alta en pacientes con factores de riesgo."
+    },
+    {
+     "t": "Neumonía adquirida en la comunidad",
+     "por": "El alta reciente la ubica en el espectro nosocomial."
+    },
+    {
+     "t": "Bronquitis aguda",
+     "por": "Tiene crépitos focales y fiebre: hay compromiso del parénquima."
+    },
+    {
+     "t": "Tromboembolismo pulmonar",
+     "por": "La fiebre con esputo purulento y crépitos orienta a infección."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es la pregunta de la clase. Neumonía intrahospitalaria: aparece más de 48 horas tras el ingreso y, en algunos casos, hasta 30 días después del alta.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 5 y 12"
+  },
+  {
+   "id": "pn-nih-def2",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "dif": 2,
+   "enunciado": "Varón de 65 años en hemodiálisis crónica, que vive en su casa, con fiebre y consolidación nueva. ¿Qué tipo de neumonía es según el PPT?",
+   "opciones": [
+    {
+     "t": "Asociada a la atención sanitaria",
+     "por": "Diálisis crónica es factor de riesgo de NAAS."
+    },
+    {
+     "t": "Asociada a ventilador mecánico",
+     "por": "No está intubado."
+    },
+    {
+     "t": "Neumonía atípica por Mycoplasma",
+     "por": "No hay datos que orienten a gérmenes atípicos."
+    },
+    {
+     "t": "Neumonía por aspiración",
+     "por": "No hay trastorno de deglución ni de conciencia."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "NAAS: pacientes no hospitalizados con riesgo de colonización por gérmenes multirresistentes: hospitalización ≥2 días en 90 días, asilo, infusión domiciliaria, diálisis crónica, curaciones en casa.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 13"
+  },
+  {
+   "id": "pn-nih-nav1",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "dif": 2,
+   "enunciado": "Mujer de 58 años con ACV hemorrágico, intubada en UCI hace 6 días. Presenta fiebre de 38.9 °C, secreciones traqueales abundantes, SatO2 88 % con FiO2 50 % y consolidación nueva en base derecha. ¿Qué haces antes de iniciar el antibiótico?",
+   "opciones": [
+    {
+     "t": "Tomar muestra del tracto respiratorio inferior",
+     "por": "Se recomienda para enfocar y luego reducir la terapia empírica."
+    },
+    {
+     "t": "Esperar el cultivo antes de tratar",
+     "por": "No se espera: se toma la muestra y se inicia el empírico."
+    },
+    {
+     "t": "Pedir procalcitonina para decidir si tratar",
+     "por": "La PCT no decide el inicio del antibiótico."
+    },
+    {
+     "t": "Extubar para mejorar la tos",
+     "por": "No resuelve la neumonía y es peligroso."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de la clase (neumonía asociada al ventilador, NAV). ALAT: obtener muestra del tracto respiratorio inferior (cuantitativa distal o proximal, o cualitativa) para enfocar y reducir la terapia empírica.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 15 y 33"
+  },
+  {
+   "id": "pn-nih-esp",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "dif": 2,
+   "enunciado": "Varón de 60 años con neumonía intrahospitalaria de inicio temprano, sin shock séptico, sin factores de riesgo de multirresistencia, en un hospital con baja resistencia local. ¿Qué espectro de antibiótico se sugiere?",
+   "opciones": [
+    {
+     "t": "Espectro reducido",
+     "por": "Paciente de bajo riesgo: se sugiere espectro reducido."
+    },
+    {
+     "t": "Amplio espectro con carbapenémico",
+     "por": "Se reserva para shock, alta resistencia local o factores MDR."
+    },
+    {
+     "t": "Colistina",
+     "por": "Es de segunda línea para gérmenes muy resistentes."
+    },
+    {
+     "t": "Ningún antibiótico",
+     "por": "Tiene una neumonía bacteriana que debe tratarse."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Bajo riesgo = sin shock séptico, sin factores MDR y en hospital con resistencia local ≤25 %. Se adapta la terapia al antibiograma hacia el día 3.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 16"
+  },
+  {
+   "id": "pn-nih-mort",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "dif": 2,
+   "enunciado": "En la neumonía asociada al ventilador, ¿qué gérmenes se asocian a mayor mortalidad según el PPT?",
+   "opciones": [
+    {
+     "t": "Pseudomonas aeruginosa y Acinetobacter",
+     "por": "Son los que se asocian a mayor mortalidad."
+    },
+    {
+     "t": "Streptococcus pneumoniae y H. influenzae",
+     "por": "Son típicos de la NAC."
+    },
+    {
+     "t": "Mycoplasma y Chlamydophila",
+     "por": "Son atípicos de la comunidad."
+    },
+    {
+     "t": "Virus influenza y rinovirus",
+     "por": "No son los señalados en la NAV."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La mortalidad bruta de la neumonía nosocomial llega a 70 %; la atribuible a NAV es cerca de 10 %.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 14"
+  },
+  {
+   "id": "pn-nih-atip1",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "dif": 2,
+   "enunciado": "Estudiante de 20 años, sano, con 10 días de tos seca persistente, febrícula y malestar. Examen pulmonar sin ruidos agregados. Leucocitos 7 500/µL. No expectora. ¿Qué agente sospechas?",
+   "opciones": [
+    {
+     "t": "Mycoplasma pneumoniae",
+     "por": "Cumple los criterios de la JRS para neumonía atípica."
+    },
+    {
+     "t": "Streptococcus pneumoniae",
+     "por": "Daría esputo, crépitos y leucocitosis."
+    },
+    {
+     "t": "Pseudomonas aeruginosa",
+     "por": "Es propia de pacientes con EPOC grave o bronquiectasias."
+    },
+    {
+     "t": "Staphylococcus aureus resistente",
+     "por": "Se asocia a infecciones cutáneas o neumonía grave."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Criterios JRS (Sociedad Respiratoria Japonesa) para atípica: edad <60, sin comorbilidades, tos persistente, sin ruidos adventicios, sin esputo y leucocitos <10 000/µL.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 25",
+   "contexto": "Criterios de la Sociedad Respiratoria Japonesa (JRS): 6 parámetros clínicos que ayudan a diferenciar la neumonía atípica (sobre todo Mycoplasma) de la bacteriana típica para elegir el antibiótico."
+  },
+  {
+   "id": "pn-nih-atip2",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "dif": 2,
+   "enunciado": "Mujer de 24 años con neumonía por Mycoplasma pneumoniae. ¿Por qué no responde a amoxicilina?",
+   "opciones": [
+    {
+     "t": "Mycoplasma no tiene pared celular",
+     "por": "Los β-lactámicos actúan sobre la pared; se usan macrólidos o tetraciclinas."
+    },
+    {
+     "t": "Produce betalactamasas de espectro extendido",
+     "por": "No es el mecanismo; simplemente no tiene pared."
+    },
+    {
+     "t": "Es un virus",
+     "por": "Es una bacteria sin pared celular."
+    },
+    {
+     "t": "La amoxicilina no llega al pulmón",
+     "por": "Sí llega; el problema es la diana."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Los atípicos no tienen pared celular. Se tratan con fármacos que inhiben la síntesis proteica intracelular: macrólidos y tetraciclinas.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 23 y 26"
+  },
+  {
+   "id": "pn-nih-atip3",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "dif": 2,
+   "enunciado": "Varón de 70 años con EPOC y diabetes, con neumonía en la que no se puede distinguir si es típica o atípica. ¿Qué recomienda el PPT desde el inicio?",
+   "opciones": [
+    {
+     "t": "β-lactámico + macrólido, o quinolona",
+     "por": "En mayores con comorbilidad puede haber infección mixta."
+    },
+    {
+     "t": "Solo amoxicilina por 7 días",
+     "por": "No cubre atípicos."
+    },
+    {
+     "t": "Solo azitromicina por 3 días en casa",
+     "por": "No cubre bien una posible bacteria típica."
+    },
+    {
+     "t": "Observar sin antibiótico",
+     "por": "Es una neumonía en un paciente de riesgo."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "En adultos mayores o con enfermedades crónicas el diagnóstico diferencial es difícil o hay infección mixta latente.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 27"
+  },
+  {
+   "id": "pn-nih-c1",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "dif": 2,
+   "enunciado": "En relación con la neumonía atípica, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "Destacan los hallazgos extrapulmonares",
+     "por": "Es la principal característica que la diferencia."
+    },
+    {
+     "t": "Se diagnostica fácil con tinción de Gram",
+     "por": "Los atípicos no se ven en el Gram."
+    },
+    {
+     "t": "Legionella suele ser leve y autolimitada",
+     "por": "Legionella suele ser grave, con mortalidad cercana a 10 %."
+    },
+    {
+     "t": "Representa menos del 1 % de las NAC",
+     "por": "Representa más del 15 % de las NAC."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Agentes: Mycoplasma pneumoniae, Chlamydia pneumoniae y Legionella. No se ven en Gram ni crecen en medios estándar.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 22-24"
+  },
+  {
+   "id": "pn-nih-rc1",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Mujer de 58 años con ACV hemorrágico, intubada en UCI hace 6 días. Al cuarto día presenta fiebre de 38.9 °C, secreciones traqueales abundantes, FR 32, SatO2 88 % con FiO2 50 %. Rx: consolidación nueva en base derecha. Leucocitos 20 000/mm³, PCR 98 mg/L.\n\n¿Cuál es el diagnóstico? ¿Qué muestra tomaría y para qué? ¿De qué depende la elección del antibiótico empírico? ¿Cuándo se reevalúa?",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Neumonía asociada a ventilación mecánica (más de 48 h de intubación, infiltrado nuevo, fiebre, secreciones, hipoxemia).",
+     "w": 0.5
+    },
+    {
+     "t": "Muestra del tracto respiratorio inferior (cultivo cuantitativo distal o proximal, o cualitativo) antes del antibiótico, para enfocar y reducir la terapia.",
+     "w": 0.5
+    },
+    {
+     "t": "Empírico según riesgo de multirresistencia y de mortalidad: amplio espectro si shock séptico, resistencia local >25 % o factores MDR; espectro reducido si bajo riesgo.",
+     "w": 0.5
+    },
+    {
+     "t": "Reevaluar y desescalar hacia el día 3 según cultivo y respuesta clínica.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "Es el caso de la clase. Pseudomonas y Acinetobacter son los gérmenes con mayor mortalidad.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 15-17 y 33"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "pn-nih-k1",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "f": "Definición de neumonía intrahospitalaria",
+   "b": "Aparece >48 h tras el ingreso y, en algunos casos, hasta 30 días después del alta.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 12"
+  },
+  {
+   "id": "pn-nih-k2",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "f": "Factores de riesgo de NAAS",
+   "b": "Hospitalización ≥2 días en 90 días, asilo, infusión domiciliaria, diálisis crónica, curación de heridas en casa, contacto con colonizados.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 13"
+  },
+  {
+   "id": "pn-nih-k3",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "f": "Criterios JRS de neumonía atípica",
+   "b": "Edad <60, sin comorbilidad, tos persistente, sin ruidos adventicios, sin esputo, leucocitos <10 000.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 25"
+  },
+  {
+   "id": "pn-nih-k4",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "f": "¿Por qué los atípicos no responden a β-lactámicos?",
+   "b": "No tienen pared celular. Se usan macrólidos o tetraciclinas.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1), pág. 23 y 26"
+  }
+ ]
+}

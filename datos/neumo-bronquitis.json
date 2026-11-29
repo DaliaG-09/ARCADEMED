@@ -1,0 +1,292 @@
+{
+ "preguntas": [
+  {
+   "id": "pn-bq-ag1",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "dif": 2,
+   "enunciado": "Varón de 32 años con tos con esputo hace 8 días tras un resfrío. Afebril, FR 16, SatO2 98 %, sin crépitos ni signos focales. ¿Qué indicas?",
+   "opciones": [
+    {
+     "t": "Manejo sintomático, sin antibiótico",
+     "por": "La bronquitis aguda es sobre todo viral; los antibióticos no se recomiendan de rutina."
+    },
+    {
+     "t": "Amoxicilina-clavulánico por 7 días",
+     "por": "No está indicado de rutina en bronquitis aguda."
+    },
+    {
+     "t": "Prednisona oral por 5 días",
+     "por": "Los corticoides orales no son útiles y no deben usarse."
+    },
+    {
+     "t": "Radiografía y hospitalización",
+     "por": "Sin signos de neumonía ni de gravedad no se necesita."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Bronquitis aguda: tos de reciente aparición sin datos clínicos ni radiológicos de neumonía. Principalmente viral. La tos dura 10 a 14 días.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 14-18"
+  },
+  {
+   "id": "pn-bq-ag2",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "dif": 2,
+   "enunciado": "Mujer de 27 años con 3 semanas de tos en accesos paroxísticos, con gallo inspiratorio y vómitos tras la tos. Afebril. ¿Qué antibiótico es adecuado?",
+   "opciones": [
+    {
+     "t": "Azitromicina",
+     "por": "Es una opción para tos ferina (también eritromicina o doxiciclina)."
+    },
+    {
+     "t": "Amoxicilina",
+     "por": "No cubre Bordetella pertussis."
+    },
+    {
+     "t": "Ceftriaxona",
+     "por": "No es el tratamiento de la tos ferina."
+    },
+    {
+     "t": "Ningún antibiótico, es viral",
+     "por": "Los paroxismos con gallo orientan a tos ferina, que es bacteriana."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Tos ferina: paroxismos, gallo inspiratorio y vómitos. Tratamiento: eritromicina, doxiciclina o azitromicina.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 16-17"
+  },
+  {
+   "id": "pn-bq-bc1",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "dif": 2,
+   "enunciado": "Varón de 58 años, fumador de 35 paquetes-año, con tos productiva 4 meses al año durante los últimos 3 años, sin otra causa cardíaca ni respiratoria. ¿Qué diagnóstico cumple?",
+   "opciones": [
+    {
+     "t": "Bronquitis crónica",
+     "por": "Tos con esputo ≥3 meses al año por 2 años consecutivos, excluidas otras causas."
+    },
+    {
+     "t": "Bronquitis aguda",
+     "por": "La tos aguda dura días o pocas semanas."
+    },
+    {
+     "t": "Bronquiectasias",
+     "por": "Requieren dilatación bronquial permanente en la TCAR."
+    },
+    {
+     "t": "Asma ocupacional",
+     "por": "Mejora fuera del trabajo; no hay exposición laboral."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Definición: tos con esputo al menos 3 meses al año durante 2 años consecutivos, excluidas otras causas. El tabaquismo es el principal factor.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 20-22"
+  },
+  {
+   "id": "pn-bq-bc2",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "dif": 2,
+   "enunciado": "Varón de 60 años con bronquitis crónica estable que fuma. Pide un jarabe para la tos. Según el panel CHEST, ¿qué recomiendas?",
+   "opciones": [
+    {
+     "t": "Dejar de fumar",
+     "por": "Siempre se alienta; la tos y el esputo pueden mejorar o desaparecer."
+    },
+    {
+     "t": "Antibiótico de forma continua",
+     "por": "No hay evidencia para el uso rutinario."
+    },
+    {
+     "t": "Mucolítico diario de por vida",
+     "por": "No hay evidencia suficiente para recomendarlo de rutina."
+    },
+    {
+     "t": "Presión espiratoria positiva diaria",
+     "por": "No se sugiere de rutina para aliviar la tos."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "CHEST: no hay evidencia suficiente para tratamientos farmacológicos de rutina (antibióticos, broncodilatadores, mucolíticos) ni para la presión espiratoria positiva. Siempre alentar el abandono del tabaco.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 26-29"
+  },
+  {
+   "id": "pn-bq-be1",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "dif": 2,
+   "enunciado": "Mujer de 42 años, no fumadora, con tos productiva purulenta abundante por las mañanas desde hace 2 años e infecciones respiratorias desde la infancia. Tiene crépitos basales y acropaquia. ¿Qué estudio confirma el diagnóstico?",
+   "opciones": [
+    {
+     "t": "TC de tórax de alta resolución",
+     "por": "Es el estándar de oro para bronquiectasias."
+    },
+    {
+     "t": "Espirometría con broncodilatador",
+     "por": "Puede mostrar obstrucción, pero no confirma bronquiectasias."
+    },
+    {
+     "t": "Radiografía de tórax simple",
+     "por": "Es poco sensible para bronquiectasias."
+    },
+    {
+     "t": "Baciloscopía seriada de esputo",
+     "por": "Busca TB, no confirma dilatación bronquial."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso del PPT. La TCAR muestra bronquios dilatados (signo del anillo de sello) y es el estudio más sensible y específico.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 34, 40-44"
+  },
+  {
+   "id": "pn-bq-be2",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "dif": 2,
+   "enunciado": "Varón de 50 años con bronquiectasias. La TCAR muestra un bronquio más ancho que su arteria acompañante. ¿Qué relación broncoarterial define bronquiectasia?",
+   "opciones": [
+    {
+     "t": "Mayor de 1.5",
+     "por": "Es el hallazgo clave; lo normal es 0.7."
+    },
+    {
+     "t": "Menor de 0.5",
+     "por": "Sería un bronquio más estrecho de lo normal."
+    },
+    {
+     "t": "Igual a 0.7",
+     "por": "Es el valor normal."
+    },
+    {
+     "t": "Entre 0.8 y 1",
+     "por": "No es el criterio que da el PPT."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Hallazgos en TCAR: relación broncoarterial >1.5 (normal 0.7), falta de estrechamiento hacia la periferia, quistes al final de los bronquios e impactación de moco.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 34"
+  },
+  {
+   "id": "pn-bq-be3",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "dif": 2,
+   "enunciado": "Mujer de 55 años con bronquiectasias y 4 exacerbaciones en el último año. ¿Qué terapia crónica indica el PPT?",
+   "opciones": [
+    {
+     "t": "Macrólido 3 veces por semana",
+     "por": "Indicado con ≥3 exacerbaciones al año."
+    },
+    {
+     "t": "Corticoide oral diario",
+     "por": "No es parte de la terapia crónica de bronquiectasias."
+    },
+    {
+     "t": "Cirugía pulmonar extensa",
+     "por": "Solo en enfermedad localizada y refractaria."
+    },
+    {
+     "t": "Suspender la fisioterapia respiratoria",
+     "por": "La limpieza de la vía aérea es la base del manejo."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Terapia crónica: erradicar Pseudomonas, broncodilatador antes de la fisioterapia, macrólido 3 veces por semana si ≥3 exacerbaciones al año, antibióticos inhalados en infecciones recurrentes.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 36"
+  },
+  {
+   "id": "pn-bq-c1",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "dif": 2,
+   "enunciado": "En relación con las bronquiectasias, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La fibrosis quística es una causa hereditaria",
+     "por": "Es una causa por deterioro del aclaramiento mucociliar."
+    },
+    {
+     "t": "La exacerbación se trata 5 días por vía oral",
+     "por": "Se tratan 14 días con antibiótico según cultivo de esputo."
+    },
+    {
+     "t": "Son más frecuentes en varones jóvenes",
+     "por": "Son más frecuentes en mayores de 65 años y en mujeres."
+    },
+    {
+     "t": "El diagnóstico se hace con espirometría",
+     "por": "El estándar de oro es la TCAR."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Causas: hereditarias (fibrosis quística, discinesia ciliar, déficit de alfa-1 antitripsina), aspiración, postinfecciosas, estructurales, inflamatorias y obstructivas.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 32, 35 y 36"
+  },
+  {
+   "id": "pn-bq-rc1",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Mujer de 45 años, no fumadora, con tos productiva purulenta diaria desde hace 3 años, peor por las mañanas, y neumonías a repetición desde niña. Examen: crépitos gruesos en bases y acropaquia. Ha recibido varios ciclos de antibióticos con mejoría parcial.\n\n¿Cuál es el diagnóstico más probable? ¿Qué estudio lo confirma y qué hallazgos esperas? Explique el ciclo fisiopatológico y 2 medidas de tratamiento.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Bronquiectasias (probablemente postinfecciosas).",
+     "w": 0.25
+    },
+    {
+     "t": "TCAR de tórax: bronquios dilatados con signo del anillo de sello, relación broncoarterial >1.5, sin estrechamiento hacia la periferia, moco impactado.",
+     "w": 0.5
+    },
+    {
+     "t": "Ciclo vicioso: infección crónica, inflamación neutrofílica con proteasas, daño estructural y peor aclaramiento mucociliar, que favorece más infección.",
+     "w": 0.75
+    },
+    {
+     "t": "Tratamiento (2): técnicas de limpieza de vía aérea y ejercicio; antibiótico según cultivo por 14 días en exacerbaciones; macrólido 3 veces/semana si ≥3 exacerbaciones/año.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "La espirometría no confirma bronquiectasias.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 31-36"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "pn-bq-k1",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "f": "Definición de bronquitis crónica",
+   "b": "Tos con esputo ≥3 meses al año durante 2 años consecutivos, excluidas otras causas.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 20"
+  },
+  {
+   "id": "pn-bq-k2",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "f": "¿Se dan antibióticos en bronquitis aguda?",
+   "b": "No de rutina (principalmente viral). Si se prescribe: azitromicina 500 mg/día por 3 días. Tos ferina: eritromicina, doxiciclina o azitromicina.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 17"
+  },
+  {
+   "id": "pn-bq-k3",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "f": "Estándar de oro de bronquiectasias y hallazgo clave",
+   "b": "TCAR. Relación broncoarterial >1.5 (normal 0.7), anillo de sello.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 34"
+  },
+  {
+   "id": "pn-bq-k4",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "f": "¿Cuándo dar macrólido crónico en bronquiectasias?",
+   "b": "Con ≥3 exacerbaciones al año, 3 veces por semana.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 36"
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "preguntas": [
+  {
+   "id": "pn-epoc-dx1",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 2,
+   "enunciado": "Varón de 66 años, fumador de 40 paquetes-año, con disnea progresiva y tos matutina. ¿Qué examen es obligatorio para confirmar EPOC y con qué valor?",
+   "opciones": [
+    {
+     "t": "Espirometría: FEV1/FVC post-BD <0.7",
+     "por": "Es el criterio obligatorio de obstrucción persistente."
+    },
+    {
+     "t": "Radiografía con hiperinsuflación",
+     "por": "Apoya, pero no confirma EPOC."
+    },
+    {
+     "t": "Espirometría: FEV1 <80 % del predicho",
+     "por": "El FEV1 gradúa la gravedad, no hace el diagnóstico."
+    },
+    {
+     "t": "Gasometría con PaCO2 alta",
+     "por": "Puede no estar alterada en la EPOC estable."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La espirometría forzada con FEV1/FVC post-broncodilatador <0.7 es obligatoria para el diagnóstico.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 11 y 21"
+  },
+  {
+   "id": "pn-epoc-gold1",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 2,
+   "enunciado": "Varón de 68 años, exfumador de 40 paquetes-año, con disnea de 2 años. Espirometría: FEV1/FVC 0.60 post-BD, FEV1 55 %. CAT 12. Una exacerbación leve en el último año sin hospitalización. ¿Grado y grupo GOLD?",
+   "opciones": [
+    {
+     "t": "GOLD 2, grupo B",
+     "por": "FEV1 50-79 % y CAT ≥10 con 0-1 exacerbación sin hospitalización."
+    },
+    {
+     "t": "GOLD 3, grupo E",
+     "por": "El FEV1 de 55 % es GOLD 2 y no tiene ≥2 exacerbaciones."
+    },
+    {
+     "t": "GOLD 1, grupo A",
+     "por": "El FEV1 es menor de 80 % y el CAT es ≥10."
+    },
+    {
+     "t": "GOLD 2, grupo A",
+     "por": "Con CAT ≥10 pasa al grupo B."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de la clase. El grado espirométrico (1-4) y el grupo ABE se evalúan por separado.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 26, 31-32 y 49",
+   "contexto": "GOLD: guía de la EPOC. Grado espirométrico (FEV1 post-broncodilatador): GOLD 1 ≥80 %, GOLD 2 50-79 %, GOLD 3 30-49 %, GOLD 4 <30 %. Grupos ABE para elegir tratamiento: A y B tienen 0-1 exacerbación moderada sin hospitalización (A con mMRC 0-1 y CAT <10; B con mMRC ≥2 o CAT ≥10); E tiene ≥2 moderadas o ≥1 con hospitalización."
+  },
+  {
+   "id": "pn-epoc-tx1",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 2,
+   "enunciado": "Varón de 64 años con EPOC grupo B (mMRC 2, CAT 15, sin exacerbaciones). ¿Cuál es el tratamiento inicial preferido según la tabla GOLD del PPT?",
+   "opciones": [
+    {
+     "t": "LABA + LAMA",
+     "por": "Es la opción preferida en el grupo B."
+    },
+    {
+     "t": "Un broncodilatador de acción corta a demanda",
+     "por": "Es para el grupo A."
+    },
+    {
+     "t": "LABA + LAMA + corticoide inhalado",
+     "por": "Se considera en el grupo E con eosinófilos ≥300."
+    },
+    {
+     "t": "Corticoide inhalado solo",
+     "por": "No se usa como monoterapia en EPOC."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Tratamiento inicial: grupo A, un broncodilatador; grupo B, LABA+LAMA; grupo E, LABA+LAMA y considerar añadir GCI si eosinófilos ≥300/µL.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 36-37",
+   "contexto": "GOLD: guía de la EPOC. Grado espirométrico (FEV1 post-broncodilatador): GOLD 1 ≥80 %, GOLD 2 50-79 %, GOLD 3 30-49 %, GOLD 4 <30 %. Grupos ABE para elegir tratamiento: A y B tienen 0-1 exacerbación moderada sin hospitalización (A con mMRC 0-1 y CAT <10; B con mMRC ≥2 o CAT ≥10); E tiene ≥2 moderadas o ≥1 con hospitalización.",
+   "nota": "* Corregido: en el ejercicio de la pág. 49-50 el PPT da como respuesta un solo broncodilatador para el grupo B, pero la tabla del mismo PPT (pág. 36-37, GOLD 2024) indica LABA + LAMA como opción preferida."
+  },
+  {
+   "id": "pn-epoc-tx2",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 2,
+   "enunciado": "Mujer de 70 años con EPOC que tuvo 2 hospitalizaciones por exacerbación este año. Eosinófilos en sangre 350/µL. ¿Qué tratamiento inicial indicas?",
+   "opciones": [
+    {
+     "t": "LABA + LAMA + GCI",
+     "por": "Grupo E con eosinófilos ≥300: considerar triple terapia."
+    },
+    {
+     "t": "Solo SABA a demanda",
+     "por": "Insuficiente para el grupo E."
+    },
+    {
+     "t": "Un LAMA solo",
+     "por": "En el grupo E la base es LABA+LAMA."
+    },
+    {
+     "t": "Corticoide oral de mantenimiento",
+     "por": "No se usa de mantenimiento en EPOC."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Grupo E (≥2 exacerbaciones moderadas o ≥1 hospitalización): LABA+LAMA, y considerar LABA+LAMA+GCI si eosinófilos ≥300/µL.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 29 y 36",
+   "contexto": "GOLD: guía de la EPOC. Grado espirométrico (FEV1 post-broncodilatador): GOLD 1 ≥80 %, GOLD 2 50-79 %, GOLD 3 30-49 %, GOLD 4 <30 %. Grupos ABE para elegir tratamiento: A y B tienen 0-1 exacerbación moderada sin hospitalización (A con mMRC 0-1 y CAT <10; B con mMRC ≥2 o CAT ≥10); E tiene ≥2 moderadas o ≥1 con hospitalización."
+  },
+  {
+   "id": "pn-epoc-eos",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 2,
+   "enunciado": "Varón de 72 años con EPOC que sigue exacerbando con LABA+LAMA. ¿A partir de qué recuento de eosinófilos conviene escalar a triple terapia?",
+   "opciones": [
+    {
+     "t": "≥100 células/µL",
+     "por": "Con exacerbaciones persistentes se escala si eos ≥100."
+    },
+    {
+     "t": "≥1 000 células/µL",
+     "por": "Es un valor demasiado alto; no es el umbral del PPT."
+    },
+    {
+     "t": "<50 células/µL",
+     "por": "Con eosinófilos bajos el GCI tiene poco efecto."
+    },
+    {
+     "t": "No importan los eosinófilos",
+     "por": "Predicen el beneficio del GCI."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Eosinófilos <100: poco efecto del GCI; 100-300: efecto moderado; >300: mayor beneficio. En el seguimiento, con exacerbaciones persistentes en LABA+LAMA se escala a triple si eos ≥100.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 29 y 40"
+  },
+  {
+   "id": "pn-epoc-o2",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 2,
+   "enunciado": "Varón de 74 años con EPOC estable, en reposo y aire ambiente: PaO2 52 mmHg, SatO2 86 %. ¿Qué indica?",
+   "opciones": [
+    {
+     "t": "Oxigenoterapia a largo plazo",
+     "por": "PaO2 ≤55 o SatO2 ≤88 %: mejora la supervivencia."
+    },
+    {
+     "t": "Solo rehabilitación pulmonar",
+     "por": "Tiene indicación de oxígeno crónico."
+    },
+    {
+     "t": "Ventilación mecánica invasiva",
+     "por": "Está estable, sin falla aguda."
+    },
+    {
+     "t": "Subir el LABA a doble dosis",
+     "por": "No corrige la hipoxemia crónica."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Oxígeno crónico si PaO2 ≤55 mmHg o SatO2 ≤88 %, o PaO2 55-60 con hipertensión pulmonar, edema periférico o policitemia.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 44"
+  },
+  {
+   "id": "pn-epoc-mort",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 2,
+   "enunciado": "Mujer de 66 años con EPOC que pregunta qué medidas le alargan la vida. ¿Cuál de estas reduce la mortalidad?",
+   "opciones": [
+    {
+     "t": "Dejar de fumar",
+     "por": "Reduce la mortalidad general en EPOC."
+    },
+    {
+     "t": "Mucolíticos diarios",
+     "por": "No están entre las medidas que reducen la mortalidad."
+    },
+    {
+     "t": "Antitusivos",
+     "por": "No modifican la evolución."
+    },
+    {
+     "t": "Antibiótico profiláctico mensual",
+     "por": "No está indicado de rutina."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Reducen la mortalidad: dejar de fumar, triple terapia en exacerbadores, rehabilitación pulmonar tras la hospitalización, oxígeno en hipoxemia grave y VNI en hipercapnia marcada.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 34 y 45"
+  },
+  {
+   "id": "pn-epoc-exa",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 2,
+   "enunciado": "Varón de 69 años con EPOC que empeora su disnea y su esputo desde hace 4 días. Se trata en casa con salbutamol, prednisona oral y antibiótico. ¿Cómo se clasifica la exacerbación?",
+   "opciones": [
+    {
+     "t": "Moderada",
+     "por": "SABA más corticoide oral con o sin antibiótico."
+    },
+    {
+     "t": "Leve",
+     "por": "La leve se trata solo con broncodilatador de acción corta."
+    },
+    {
+     "t": "Grave",
+     "por": "La grave requiere hospitalización o visita a emergencia."
+    },
+    {
+     "t": "No es exacerbación",
+     "por": "El empeoramiento en menos de 14 días define la exacerbación."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Exacerbación: disnea y/o tos y esputo que empeoran en <14 días. Leve: solo SABA. Moderada: SABA + corticoide oral ± antibiótico. Grave: hospitalización o emergencia.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 46"
+  },
+  {
+   "id": "pn-epoc-mmrc",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 2,
+   "enunciado": "Mujer de 67 años con EPOC que tiene que detenerse a descansar después de caminar unos 100 metros en llano. ¿Qué grado de disnea mMRC tiene?",
+   "opciones": [
+    {
+     "t": "Grado 3",
+     "por": "Debe parar a los 100 m o tras pocos minutos en llano."
+    },
+    {
+     "t": "Grado 1",
+     "por": "Disnea al andar deprisa o subir una pendiente."
+    },
+    {
+     "t": "Grado 2",
+     "por": "No mantiene el paso de personas de su edad."
+    },
+    {
+     "t": "Grado 4",
+     "por": "La disnea le impide salir de casa o vestirse."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "mMRC 0: solo con ejercicio intenso. 1: al andar deprisa o subir pendiente. 2: no mantiene el paso. 3: para a los 100 m. 4: no sale de casa o disnea al vestirse.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 27",
+   "contexto": "Escala mMRC: mide el grado de disnea (0 a 4) en la EPOC. Junto con el CAT define si el paciente tiene pocos o muchos síntomas en la evaluación GOLD."
+  },
+  {
+   "id": "pn-epoc-c1",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 2,
+   "enunciado": "En relación con la EPOC, marque la alternativa INCORRECTA:",
+   "opciones": [
+    {
+     "t": "El CAT ≥10 indica pocos síntomas",
+     "por": "El CAT ≥10 es el umbral de síntomas importantes."
+    },
+    {
+     "t": "El tabaco es el principal factor modificable",
+     "por": "Es correcto."
+    },
+    {
+     "t": "La rehabilitación dura 6 a 8 semanas",
+     "por": "Es correcto, con mantenimiento posterior."
+    },
+    {
+     "t": "La espirometría se repite al menos una vez al año",
+     "por": "Es correcto."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "CAT: 8 ítems, 0 a 40 puntos; ≥10 indica tratamiento regular de síntomas.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 28, 34, 38 y 43"
+  },
+  {
+   "id": "pn-epoc-rc1",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 68 años, exfumador de 40 paquetes-año, con disnea progresiva de 2 años y tos con expectoración mucosa matutina. Examen: tórax en tonel, murmullo disminuido, espiración prolongada, sibilancias. Espirometría post-broncodilatador: FEV1/FVC 0.60, FEV1 55 %. CAT 12. Una exacerbación leve el último año, sin hospitalización.\n\nPlantee el diagnóstico y sustente. Clasifique según GOLD (grado y grupo) e indique el tratamiento farmacológico inicial y 2 medidas no farmacológicas.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "EPOC: síntomas crónicos, exposición a tabaco y obstrucción persistente (FEV1/FVC <0.7 post-BD).",
+     "w": 0.5
+    },
+    {
+     "t": "GOLD 2 (FEV1 50-79 %), grupo B (CAT ≥10, 0-1 exacerbación sin hospitalización).",
+     "w": 0.5
+    },
+    {
+     "t": "Tratamiento inicial: LABA + LAMA (opción preferida en el grupo B).",
+     "w": 0.5
+    },
+    {
+     "t": "No farmacológico (2): mantener abstinencia de tabaco, vacunas (influenza, neumococo, COVID-19), rehabilitación pulmonar, actividad física, educación.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "En el ejercicio del PPT la respuesta indicaba un solo broncodilatador; la tabla GOLD del mismo PPT prefiere LABA+LAMA en el grupo B.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 26, 31, 36, 42 y 49",
+   "contexto": "GOLD: guía de la EPOC. Grado espirométrico (FEV1 post-broncodilatador): GOLD 1 ≥80 %, GOLD 2 50-79 %, GOLD 3 30-49 %, GOLD 4 <30 %. Grupos ABE para elegir tratamiento: A y B tienen 0-1 exacerbación moderada sin hospitalización (A con mMRC 0-1 y CAT <10; B con mMRC ≥2 o CAT ≥10); E tiene ≥2 moderadas o ≥1 con hospitalización.",
+   "nota": "* Corregido: se usa LABA + LAMA (tabla GOLD del PPT, pág. 36-37) en lugar de un solo broncodilatador que da la clave del ejercicio."
+  },
+  {
+   "id": "pn-epoc-rc2",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "directa",
+   "enunciado": "Mencione las indicaciones de oxigenoterapia a largo plazo y de ventilación no invasiva en la EPOC estable, y 3 intervenciones que reducen la mortalidad.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Oxígeno crónico: PaO2 ≤55 mmHg o SatO2 ≤88 %; o PaO2 55-60 con hipertensión pulmonar, edema periférico o policitemia.",
+     "w": 0.75
+    },
+    {
+     "t": "VNI: hipercapnia crónica grave (PaCO2 ≥53 mmHg) y antecedente de hospitalización por insuficiencia respiratoria aguda.",
+     "w": 0.5
+    },
+    {
+     "t": "Reducen mortalidad (3): dejar de fumar, triple terapia en exacerbadores, rehabilitación pulmonar, oxígeno en hipoxemia grave, VNI en hipercapnia.",
+     "w": 0.75
+    }
+   ],
+   "explicacion": "",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 44-45"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "pn-epoc-k1",
+   "area": "neumo",
+   "tema": "EPOC",
+   "f": "Criterio diagnóstico de EPOC",
+   "b": "FEV1/FVC post-broncodilatador <0.7 en espirometría, en contexto clínico.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 11"
+  },
+  {
+   "id": "pn-epoc-k2",
+   "area": "neumo",
+   "tema": "EPOC",
+   "f": "Grados GOLD por FEV1",
+   "b": "1: ≥80 %. 2: 50-79 %. 3: 30-49 %. 4: <30 %.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 26"
+  },
+  {
+   "id": "pn-epoc-k3",
+   "area": "neumo",
+   "tema": "EPOC",
+   "f": "Tratamiento inicial por grupo GOLD",
+   "b": "A: un broncodilatador. B: LABA+LAMA. E: LABA+LAMA (+GCI si eos ≥300).",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 36-37"
+  },
+  {
+   "id": "pn-epoc-k4",
+   "area": "neumo",
+   "tema": "EPOC",
+   "f": "Oxígeno crónico en EPOC: indicación",
+   "b": "PaO2 ≤55 o SatO2 ≤88 %; o PaO2 55-60 con HTP, edema o policitemia.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 44"
+  },
+  {
+   "id": "pn-epoc-k5",
+   "area": "neumo",
+   "tema": "EPOC",
+   "f": "Exacerbación de EPOC: leve, moderada, grave",
+   "b": "Leve: solo SABA. Moderada: SABA + corticoide oral ± antibiótico. Grave: hospitalización o emergencia.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 46"
+  }
+ ]
+}

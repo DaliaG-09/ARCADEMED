@@ -1,0 +1,236 @@
+{
+ "preguntas": [
+  {
+   "id": "pn-ocu-nh",
+   "area": "neumo",
+   "tema": "Enfermedades respiratorias ocupacionales",
+   "dif": 2,
+   "enunciado": "Mujer de 43 años que trabaja en una granja. Cada vez que descarga heno presenta fiebre, tos, disnea y esputo, que ceden en 2 a 5 días y reaparecen al volver a exponerse. Tiene taquipnea y estertores finos, sin sibilancias. ¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    {
+     "t": "Neumonitis por hipersensibilidad",
+     "por": "Alveolitis alérgica extrínseca por partículas orgánicas."
+    },
+    {
+     "t": "Neumonía adquirida en la comunidad",
+     "por": "No recurriría con cada exposición al heno."
+    },
+    {
+     "t": "Asma ocupacional",
+     "por": "Daría sibilancias, no fiebre ni estertores finos."
+    },
+    {
+     "t": "Bronquiectasias",
+     "por": "Son crónicas, no episodios ligados a la exposición."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de la clase. La alveolitis alérgica extrínseca es una reacción inmunológica a partículas orgánicas (hongos del heno, aves, caña de azúcar) con infiltrado intersticial.",
+   "fuente": "PPT Enfermedades respiratorias ocupacionales (sem. 3), pág. 3, 13 y 31"
+  },
+  {
+   "id": "pn-ocu-asma",
+   "area": "neumo",
+   "tema": "Enfermedades respiratorias ocupacionales",
+   "dif": 2,
+   "enunciado": "Varón de 31 años, operario de un silo de granos, con broncoespasmo, disnea y tos seca durante la jornada, que mejoran o desaparecen en los días libres y vacaciones. ¿Qué diagnóstico y qué prueba lo apoya?",
+   "opciones": [
+    {
+     "t": "Asma ocupacional; pruebas de provocación",
+     "por": "Mejora fuera del trabajo; se confirma con pruebas de provocación."
+    },
+    {
+     "t": "EPOC ocupacional; gasometría",
+     "por": "Es joven, con síntomas variables que mejoran fuera del trabajo."
+    },
+    {
+     "t": "Silicosis; radiografía",
+     "por": "La sílice da fibrosis nodular, no broncoespasmo variable."
+    },
+    {
+     "t": "Neumonitis por hipersensibilidad; biopsia",
+     "por": "No hay fiebre ni estertores finos."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de la clase. Asma ocupacional: síntomas típicos de asma con mejoría fuera del trabajo. Se apoya con pruebas de provocación inespecíficas, IgE específica o pruebas cutáneas.",
+   "fuente": "PPT Enfermedades respiratorias ocupacionales (sem. 3), pág. 12, 25 y 32"
+  },
+  {
+   "id": "pn-ocu-sil",
+   "area": "neumo",
+   "tema": "Enfermedades respiratorias ocupacionales",
+   "dif": 2,
+   "enunciado": "Varón de 50 años, minero de socavón por 20 años, con disnea progresiva y nódulos en lóbulos superiores. ¿Qué complicación infecciosa tiene mayor riesgo?",
+   "opciones": [
+    {
+     "t": "Tuberculosis",
+     "por": "La silicosis eleva mucho el riesgo de TB."
+    },
+    {
+     "t": "Neumonía por Mycoplasma",
+     "por": "No se asocia a silicosis."
+    },
+    {
+     "t": "Aspergilosis invasiva",
+     "por": "No es la asociación clásica."
+    },
+    {
+     "t": "Tos ferina",
+     "por": "No tiene relación."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Silicosis: inhalación prolongada de sílice cristalina; fibrosis nodular progresiva, inicialmente asintomática, patrón restrictivo y riesgo elevado de TB.",
+   "fuente": "PPT Enfermedades respiratorias ocupacionales (sem. 3), pág. 9"
+  },
+  {
+   "id": "pn-ocu-asb",
+   "area": "neumo",
+   "tema": "Enfermedades respiratorias ocupacionales",
+   "dif": 2,
+   "enunciado": "Varón de 66 años que trabajó 25 años fabricando frenos y techos de asbesto. Tiene engrosamiento pleural y fibrosis pulmonar. ¿Qué tumor se relaciona directamente con su exposición?",
+   "opciones": [
+    {
+     "t": "Mesotelioma pleural maligno",
+     "por": "El asbesto tiene relación directa con el mesotelioma."
+    },
+    {
+     "t": "Linfoma de Hodgkin",
+     "por": "No se asocia al asbesto."
+    },
+    {
+     "t": "Hepatocarcinoma",
+     "por": "No es un tumor por asbesto."
+    },
+    {
+     "t": "Carcinoma de vejiga urinaria",
+     "por": "No se relaciona con el asbesto."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Asbestosis: fibrosis pulmonar difusa, engrosamiento pleural y relación directa con mesotelioma pleural maligno. El cáncer pulmonar ocupacional se asocia a asbesto, arsénico, cromo, níquel y humo de diésel.",
+   "fuente": "PPT Enfermedades respiratorias ocupacionales (sem. 3), pág. 10 y 15"
+  },
+  {
+   "id": "pn-ocu-tx",
+   "area": "neumo",
+   "tema": "Enfermedades respiratorias ocupacionales",
+   "dif": 2,
+   "enunciado": "Mujer de 38 años, panadera, con asma ocupacional por harina confirmada. ¿Cuál es la medida principal del tratamiento?",
+   "opciones": [
+    {
+     "t": "Evitar la exposición al agente",
+     "por": "Es el primer punto del tratamiento."
+    },
+    {
+     "t": "Solo usar salbutamol en el trabajo",
+     "por": "No evita la progresión."
+    },
+    {
+     "t": "Antibiótico profiláctico",
+     "por": "No es una enfermedad infecciosa."
+    },
+    {
+     "t": "Seguir igual y controlar en un año",
+     "por": "Debe retirarse la exposición cuanto antes."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Tratamiento: evitar la exposición, fármacos según la entidad (broncodilatadores, corticoides), oxígeno si hay insuficiencia respiratoria y rehabilitación. Prevención: evaluaciones periódicas, ventilación, equipos de protección y capacitación.",
+   "fuente": "PPT Enfermedades respiratorias ocupacionales (sem. 3), pág. 26-27"
+  },
+  {
+   "id": "pn-ocu-c1",
+   "area": "neumo",
+   "tema": "Enfermedades respiratorias ocupacionales",
+   "dif": 2,
+   "enunciado": "En relación con las enfermedades respiratorias ocupacionales, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La antracosis se debe al polvo de carbón",
+     "por": "También se llama pulmón del minero."
+    },
+    {
+     "t": "La alveolitis alérgica se debe a polvos inorgánicos",
+     "por": "Se debe a partículas orgánicas; los inorgánicos causan neumoconiosis."
+    },
+    {
+     "t": "El cáncer ocupacional aparece en meses",
+     "por": "Aparece tras décadas de exposición."
+    },
+    {
+     "t": "En Perú no existe ley de salud laboral",
+     "por": "La Ley 29783 obliga al empleador a proteger al trabajador."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Antracosis: depósito de polvo de carbón; simple o complicada (fibrosis masiva).",
+   "fuente": "PPT Enfermedades respiratorias ocupacionales (sem. 3), pág. 11, 15-16 y 18"
+  },
+  {
+   "id": "pn-ocu-rc1",
+   "area": "neumo",
+   "tema": "Enfermedades respiratorias ocupacionales",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 31 años, extabaquista leve, operario de un silo de granos desde los 26 años. Presentó broncoespasmo al vaciar una secadora de granos en un espacio cerrado, con nube de polvo orgánico y sin protección. Desde entonces tiene episodios de disnea y tos seca cada vez más frecuentes durante la jornada laboral, que disminuyen o desaparecen en días libres y vacaciones.\n\n¿Cuál es el diagnóstico presuntivo? Sustente. ¿Qué exámenes solicitaría para confirmarlo? ¿Cuál es el manejo?",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Asma ocupacional.",
+     "w": 0.25
+    },
+    {
+     "t": "Sustento: síntomas de asma desencadenados por un alérgeno laboral (polvo orgánico de granos) que mejoran fuera del trabajo.",
+     "w": 0.5
+    },
+    {
+     "t": "Exámenes: espirometría con prueba broncodilatadora; pruebas de provocación inespecíficas; IgE específica o pruebas cutáneas.",
+     "w": 0.75
+    },
+    {
+     "t": "Manejo: evitar la exposición, broncodilatadores y corticoides inhalados, equipo de protección y evaluación médica ocupacional.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "Es el caso de la clase.",
+   "fuente": "PPT Enfermedades respiratorias ocupacionales (sem. 3), pág. 12, 25-27 y 32"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "pn-ocu-k1",
+   "area": "neumo",
+   "tema": "Enfermedades respiratorias ocupacionales",
+   "f": "Silicosis",
+   "b": "Sílice cristalina; fibrosis nodular progresiva, restrictivo, alto riesgo de TB.",
+   "fuente": "PPT Enfermedades respiratorias ocupacionales (sem. 3), pág. 9"
+  },
+  {
+   "id": "pn-ocu-k2",
+   "area": "neumo",
+   "tema": "Enfermedades respiratorias ocupacionales",
+   "f": "Asbestosis",
+   "b": "Fibrosis difusa, engrosamiento pleural, relación directa con mesotelioma.",
+   "fuente": "PPT Enfermedades respiratorias ocupacionales (sem. 3), pág. 10"
+  },
+  {
+   "id": "pn-ocu-k3",
+   "area": "neumo",
+   "tema": "Enfermedades respiratorias ocupacionales",
+   "f": "Asma ocupacional: pista y prueba",
+   "b": "Mejora fuera del trabajo. Pruebas de provocación, IgE específica o pruebas cutáneas.",
+   "fuente": "PPT Enfermedades respiratorias ocupacionales (sem. 3), pág. 12 y 25"
+  },
+  {
+   "id": "pn-ocu-k4",
+   "area": "neumo",
+   "tema": "Enfermedades respiratorias ocupacionales",
+   "f": "Alveolitis alérgica extrínseca",
+   "b": "Reacción inmune a partículas orgánicas (hongos, aves, caña de azúcar); infiltrado intersticial.",
+   "fuente": "PPT Enfermedades respiratorias ocupacionales (sem. 3), pág. 13"
+  }
+ ]
+}

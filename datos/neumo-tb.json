@@ -1,0 +1,362 @@
+{
+ "preguntas": [
+  {
+   "id": "pn-tb-dx1",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 2,
+   "enunciado": "Varón de 32 años de Lima con tos con expectoración hemoptoica, baja de 5 kg en 2 meses, sudoración nocturna y febrícula vespertina. Crépitos en vértice derecho y cavitación en lóbulo superior derecho. ¿Cuál es el siguiente paso para confirmar TB?",
+   "opciones": [
+    {
+     "t": "Baciloscopía seriada de esputo",
+     "por": "Es el método inicial en Perú para confirmar TB pulmonar."
+    },
+    {
+     "t": "Tomografía de tórax con contraste",
+     "por": "Complementa, pero no confirma."
+    },
+    {
+     "t": "PPD (prueba de tuberculina)",
+     "por": "No distingue infección latente de activa."
+    },
+    {
+     "t": "Biopsia pulmonar transbronquial",
+     "por": "Se reserva para casos atípicos."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de la clase. La NTS pide 2 muestras de esputo: la primera al identificar el caso probable y la segunda al día siguiente al despertar. Toda persona con TB debe tener prueba molecular de resistencia antes de iniciar tratamiento.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 25, 27 y 43-44"
+  },
+  {
+   "id": "pn-tb-tx1",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 2,
+   "enunciado": "Mujer de 28 años, VIH negativa, con TB pulmonar sensible confirmada. ¿Qué esquema corresponde según la NTS MINSA 2023?",
+   "opciones": [
+    {
+     "t": "2HREZ diario / 4H3R3",
+     "por": "Primera fase 2 meses HREZ (50 dosis); segunda fase 4 meses H3R3 (54 dosis)."
+    },
+    {
+     "t": "2HREZ / 4HR diario",
+     "por": "Es el esquema de la persona con VIH."
+    },
+    {
+     "t": "2HREZ / 10HR diario",
+     "por": "Es para TB miliar, del SNC u osteoarticular."
+    },
+    {
+     "t": "6 meses de isoniazida sola",
+     "por": "Es terapia preventiva, no tratamiento de TB activa."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "TB sensible sin VIH: 2 meses HREZ diario (50 dosis) y 4 meses H3R3, tres veces por semana (54 dosis).",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 28"
+  },
+  {
+   "id": "pn-tb-tx2",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 2,
+   "enunciado": "Varón de 35 años con TB pulmonar sensible y VIH. ¿Cómo es la segunda fase?",
+   "opciones": [
+    {
+     "t": "4 meses HR diario",
+     "por": "En VIH la segunda fase es diaria."
+    },
+    {
+     "t": "4 meses H3R3 (54 dosis)",
+     "por": "Es para personas sin VIH."
+    },
+    {
+     "t": "10 meses HR diario (250 dosis)",
+     "por": "Es para TB del SNC u osteoarticular."
+    },
+    {
+     "t": "No tiene segunda fase",
+     "por": "Siempre hay fase de continuación."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "TB con VIH: 2HREZ diario (50 dosis) / 4HR diario (100 dosis). Además piridoxina 50 mg y cotrimoxazol preventivo.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 28 y 31"
+  },
+  {
+   "id": "pn-tb-tx3",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 2,
+   "enunciado": "Niño de 8 años con meningitis tuberculosa. ¿Cuánto dura la segunda fase del tratamiento?",
+   "opciones": [
+    {
+     "t": "10 meses de HR diario",
+     "por": "TB del SNC u osteoarticular: 2HREZ / 10HR (250 dosis)."
+    },
+    {
+     "t": "4 meses de H3R3",
+     "por": "Es la TB pulmonar sin VIH."
+    },
+    {
+     "t": "4 meses de HR diario",
+     "por": "Es la TB con VIH."
+    },
+    {
+     "t": "2 meses de HR",
+     "por": "Es demasiado corta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "TB miliar o extrapulmonar con compromiso del SNC u osteoarticular: primera fase 2 meses HREZ (50 dosis), segunda fase 10 meses HR diario (250 dosis).",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 28"
+  },
+  {
+   "id": "pn-tb-tptb",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 2,
+   "enunciado": "Niña de 3 años que vive con su padre, que tiene TB pulmonar con baciloscopía positiva. No tiene síntomas y su radiografía es normal. ¿Qué indicas?",
+   "opciones": [
+    {
+     "t": "Terapia preventiva aunque el PPD sea negativo",
+     "por": "Menores de 5 años contactos de TB pulmonar reciben TPTB sin importar el PPD."
+    },
+    {
+     "t": "Esperar el PPD y tratar solo si es positivo",
+     "por": "En menores de 5 años no depende del PPD."
+    },
+    {
+     "t": "Tratamiento completo 2HREZ/4H3R3",
+     "por": "No tiene TB activa."
+    },
+    {
+     "t": "Vacuna BCG de refuerzo",
+     "por": "No es la medida indicada."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Reciben TPTB: menores de 5 años contactos de TB pulmonar (sin importar baciloscopía del caso índice ni PPD), personas con VIH, ITBL en grupos de riesgo. Con isoniazida se añade piridoxina.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 23-24"
+  },
+  {
+   "id": "pn-tb-res",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 2,
+   "enunciado": "Varón de 40 años con TB pulmonar. La prueba molecular detecta resistencia a isoniazida y a rifampicina. ¿Cómo se clasifica?",
+   "opciones": [
+    {
+     "t": "TB multidrogorresistente (MDR)",
+     "por": "Resistencia simultánea a H y R."
+    },
+    {
+     "t": "TB resistente a isoniazida (rH)",
+     "por": "Tendría R sensible."
+    },
+    {
+     "t": "TB pre-XDR",
+     "por": "Además necesitaría resistencia a una fluoroquinolona."
+    },
+    {
+     "t": "TB XDR",
+     "por": "Necesitaría resistencia a fluoroquinolona y a bedaquilina o linezolid."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "rH: resistencia a H sin resistencia a R. RR: a R. MDR: a H y R. Pre-XDR: MDR/RR + fluoroquinolona. XDR: pre-XDR + bedaquilina o linezolid.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 19"
+  },
+  {
+   "id": "pn-tb-itl",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 2,
+   "enunciado": "Mujer de 45 años en estudio de contactos, asintomática, con radiografía normal e IGRA positivo. ¿Cómo se define su situación?",
+   "opciones": [
+    {
+     "t": "Infección tuberculosa latente",
+     "por": "Bacilos persistentes sin clínica ni alteración radiológica; se detecta con PPD o IGRA."
+    },
+    {
+     "t": "TB pulmonar activa paucibacilar",
+     "por": "No tiene síntomas ni lesiones radiológicas."
+    },
+    {
+     "t": "TB extrapulmonar inicial",
+     "por": "No hay compromiso de otro órgano."
+    },
+    {
+     "t": "Persona sana sin riesgo",
+     "por": "5-10 % de infectados desarrolla TB activa."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "El 5-10 % de las personas infectadas desarrolla TB activa en su vida, la mayoría en los primeros 5 años.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 14"
+  },
+  {
+   "id": "pn-tb-dm",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 2,
+   "enunciado": "Varón de 52 años con TB pulmonar recién diagnosticada. Según la NTS, ¿qué tamizaje debes hacerle por su edad?",
+   "opciones": [
+    {
+     "t": "Glucosa en ayunas",
+     "por": "Toda persona con TB de 40 años o más se tamiza para DM."
+    },
+    {
+     "t": "Colonoscopía de tamizaje",
+     "por": "No es parte del manejo de la TB."
+    },
+    {
+     "t": "Densitometría ósea",
+     "por": "No está indicada."
+    },
+    {
+     "t": "Ecocardiograma transtorácico",
+     "por": "No es un tamizaje de la norma de TB."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "TB-DM: en toda persona con TB ≥40 años, glucosa en ayunas. Si hay DM, control mensual con endocrinología y HbA1c cada 3 meses. A toda persona con TB se le ofrece tamizaje de VIH.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 31-32"
+  },
+  {
+   "id": "pn-tb-c1",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 2,
+   "enunciado": "En relación con la tuberculosis pulmonar, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "Prefiere ápices y segmentos dorsales",
+     "por": "Por la mejor oxigenación y menor circulación linfática."
+    },
+    {
+     "t": "Algún patrón radiográfico es específico",
+     "por": "Ningún patrón se considera específico."
+    },
+    {
+     "t": "La BCG se aplica a los 6 meses de vida",
+     "por": "Se aplica al recién nacido ≥1 500 g, idealmente en las primeras 24 h."
+    },
+    {
+     "t": "La protección respiratoria es la primera medida",
+     "por": "La primera es administrativa; la protección respiratoria es la tercera."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Medidas de control: 1) administrativas, 2) ambientales, 3) protección respiratoria.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 15, 20, 21 y 26"
+  },
+  {
+   "id": "pn-tb-rc1",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 32 años, sin comorbilidades ni tratamiento previo, con tos con expectoración hemoptoica de 6 semanas, baja de 5 kg, sudoración nocturna y febrícula vespertina. Crépitos en vértice derecho. Rx: cavitación en lóbulo superior derecho. Baciloscopía de esputo positiva y prueba molecular sin resistencia a isoniazida ni rifampicina. VIH negativo.\n\nPlantee el diagnóstico (con su definición operativa). Indique el esquema de tratamiento completo con fases y dosis, y 2 medidas para sus contactos.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "TB pulmonar sensible con confirmación bacteriológica (baciloscopía positiva).",
+     "w": 0.5
+    },
+    {
+     "t": "Primera fase: 2 meses HREZ diario (50 dosis).",
+     "w": 0.5
+    },
+    {
+     "t": "Segunda fase: 4 meses H3R3 tres veces por semana (54 dosis).",
+     "w": 0.5
+    },
+    {
+     "t": "Contactos (2): censo, examen integral (clínico, Rx, PPD o IGRA), terapia preventiva en menores de 5 años y otros grupos, mínimo 3 controles.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "El tratamiento lo administra enfermería (directamente observado) con control clínico y de laboratorio mensual.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 18, 22-23 y 28"
+  },
+  {
+   "id": "pn-tb-rc2",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "directa",
+   "enunciado": "Describa 2 esquemas de terapia preventiva de TB (fármaco, duración y dosis en adultos) e indique qué se añade a los esquemas con isoniazida.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Isoniazida diaria por 6 meses: 5 mg/kg/día (máximo 300 mg).",
+     "w": 0.5
+    },
+    {
+     "t": "Isoniazida + rifampicina diaria por 3 meses (H 5 mg/kg, máx. 300; R 10 mg/kg, máx. 600), o rifampicina sola 4 meses (10 mg/kg, máx. 600), o rifapentina + isoniazida semanal por 3 meses (12 dosis).",
+     "w": 1.0
+    },
+    {
+     "t": "Piridoxina 50 mg/día mientras dure el tratamiento con isoniazida.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "En el Parcial 1 salió una pregunta tipo 'Describa 2 esquemas de tratamiento'.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 24"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "pn-tb-k1",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "f": "Esquema TB sensible sin VIH (NTS 2023)",
+   "b": "2 meses HREZ diario (50 dosis) / 4 meses H3R3 (54 dosis).",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 28"
+  },
+  {
+   "id": "pn-tb-k2",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "f": "Esquema TB sensible con VIH",
+   "b": "2HREZ diario (50) / 4HR diario (100). Piridoxina 50 mg y cotrimoxazol.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 28 y 31"
+  },
+  {
+   "id": "pn-tb-k3",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "f": "Esquema TB del SNC u osteoarticular",
+   "b": "2HREZ (50 dosis) / 10HR diario (250 dosis).",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 28"
+  },
+  {
+   "id": "pn-tb-k4",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "f": "MDR, pre-XDR y XDR",
+   "b": "MDR: H + R. Pre-XDR: MDR/RR + fluoroquinolona. XDR: pre-XDR + bedaquilina o linezolid.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 19"
+  },
+  {
+   "id": "pn-tb-k5",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "f": "¿Quién recibe terapia preventiva sin importar el PPD?",
+   "b": "Menores de 5 años contactos de TB pulmonar y personas con VIH.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 23"
+  },
+  {
+   "id": "pn-tb-k6",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "f": "Grupo A de fármacos para TB resistente",
+   "b": "Levofloxacino, moxifloxacino, bedaquilina, linezolid.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2, NTS 200-MINSA 2023), pág. 29"
+  }
+ ]
+}
