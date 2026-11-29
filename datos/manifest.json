@@ -62,6 +62,20 @@
   "neumo-epid.json",
   "neumo-ocupacionales.json",
   "neumo-ira.json",
-  "neumo-saos.json"
+  "neumo-saos.json",
+  "cardio-bradiarritmias.json",
+  "cardio-congenitas.json",
+  "cardio-ekg.json",
+  "cardio-endocarditis.json",
+  "cardio-evp.json",
+  "cardio-hta.json",
+  "cardio-ic.json",
+  "cardio-isquemica.json",
+  "cardio-miocardiopatias.json",
+  "cardio-pericardio.json",
+  "cardio-shock.json",
+  "cardio-taquiarritmias.json",
+  "cardio-tep.json",
+  "cardio-valvulopatias.json"
  ]
 }

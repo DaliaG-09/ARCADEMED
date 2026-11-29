@@ -1,0 +1,292 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-hta-clas",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "dif": 2,
+   "enunciado": "Varón de 45 años con PA de 136/86 mmHg confirmada en 2 consultas. Según ACC/AHA 2017, ¿cómo se clasifica?",
+   "opciones": [
+    {
+     "t": "HTA estadio 1",
+     "por": "130-139/80-89 mmHg."
+    },
+    {
+     "t": "Presión elevada",
+     "por": "Es 120-129 con PAD <80."
+    },
+    {
+     "t": "HTA estadio 2",
+     "por": "Es ≥140/≥90."
+    },
+    {
+     "t": "Normal alta",
+     "por": "Es una categoría de la ESC/ESH, no de la ACC/AHA."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "ACC/AHA 2017: normal <120/80; elevada 120-129/<80; estadio 1 130-139/80-89; estadio 2 ≥140/90. ESC/ESH 2018: HTA desde 140/90 (grados 1, 2, 3).",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 9"
+  },
+  {
+   "id": "cd-hta-esc",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "dif": 2,
+   "enunciado": "Mujer de 50 años con PA de 168/104 mmHg confirmada. Según ESC/ESH 2018, ¿qué grado tiene?",
+   "opciones": [
+    {
+     "t": "Grado 2",
+     "por": "160-179/100-109."
+    },
+    {
+     "t": "Grado 1",
+     "por": "140-159/90-99."
+    },
+    {
+     "t": "Grado 3",
+     "por": "≥180/≥110."
+    },
+    {
+     "t": "Normal alta",
+     "por": "130-139/85-89."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 9"
+  },
+  {
+   "id": "cd-hta-bata",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "dif": 2,
+   "enunciado": "Varón de 40 años con PA de 150/95 en el consultorio, pero el MAPA (monitoreo ambulatorio) muestra presiones normales fuera de él. ¿Qué tiene?",
+   "opciones": [
+    {
+     "t": "HTA de bata blanca",
+     "por": "Elevada en consultorio, normal fuera."
+    },
+    {
+     "t": "HTA enmascarada (oculta)",
+     "por": "Es lo contrario: normal en consultorio y alta fuera."
+    },
+    {
+     "t": "HTA resistente",
+     "por": "No controla pese a 3 fármacos."
+    },
+    {
+     "t": "HTA secundaria",
+     "por": "Se debe a una causa identificable."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "MAPA y AMPA sirven para detectar HTA de bata blanca o enmascarada.",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 19-20"
+  },
+  {
+   "id": "cd-hta-emb",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "dif": 2,
+   "enunciado": "Gestante de 28 años con HTA crónica que necesita tratamiento. ¿Qué fármaco evitas?",
+   "opciones": [
+    {
+     "t": "Enalapril",
+     "por": "IECA y ARA II son teratogénicos."
+    },
+    {
+     "t": "Metildopa",
+     "por": "Es de elección en el embarazo."
+    },
+    {
+     "t": "Labetalol",
+     "por": "Es una opción en el embarazo."
+    },
+    {
+     "t": "Nifedipino",
+     "por": "Es una opción en el embarazo."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Embarazo: metildopa, labetalol o nifedipino; meta <140/90.",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 24"
+  },
+  {
+   "id": "cd-hta-erc",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "dif": 2,
+   "enunciado": "Varón de 55 años con HTA, gota y ERC, que toma losartán 100 mg y amlodipino 10 mg y tiene PA 150/95. ¿Qué evitarías?",
+   "opciones": [
+    {
+     "t": "Añadir enalapril al losartán",
+     "por": "No se combinan IECA y ARA II."
+    },
+    {
+     "t": "Reducir la sal a menos de 5 g/día",
+     "por": "Es una medida recomendada."
+    },
+    {
+     "t": "Bajar de peso y hacer ejercicio",
+     "por": "Son medidas recomendadas."
+    },
+    {
+     "t": "Revisar la adherencia",
+     "por": "Es lo primero en HTA no controlada."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de la clase. En gota, las tiazidas elevan el ácido úrico; en ERC se prefieren IECA o ARA II, nunca juntos.",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 24, 28 y 35"
+  },
+  {
+   "id": "cd-hta-res",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "dif": 2,
+   "enunciado": "Mujer de 62 años con HTA no controlada pese a IECA, amlodipino y tiazida a dosis máximas, con buena adherencia y sin causa secundaria. ¿Qué agregas?",
+   "opciones": [
+    {
+     "t": "Espironolactona",
+     "por": "En HTA resistente se añade antagonista de aldosterona."
+    },
+    {
+     "t": "Un segundo IECA",
+     "por": "No se duplica el mismo grupo."
+    },
+    {
+     "t": "Un ARA II",
+     "por": "No se combina con IECA."
+    },
+    {
+     "t": "Suspender todo y empezar de nuevo",
+     "por": "No es la conducta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Antes: confirmar adherencia y descartar HTA secundaria.",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 22 y 24"
+  },
+  {
+   "id": "cd-hta-ini",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "dif": 2,
+   "enunciado": "Varón de 50 años con HTA grado 2 sin comorbilidades. ¿Cómo inicias el tratamiento farmacológico según el PPT?",
+   "opciones": [
+    {
+     "t": "Dos fármacos en una sola pastilla",
+     "por": "IECA o ARA II con calcioantagonista o tiazida."
+    },
+    {
+     "t": "Monoterapia con betabloqueador",
+     "por": "No es primera línea sin indicación específica."
+    },
+    {
+     "t": "Solo cambios de estilo de vida por 1 año",
+     "por": "Con grado 2 se inicia fármaco."
+    },
+    {
+     "t": "Triple terapia con espironolactona",
+     "por": "Es para HTA resistente."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La monoterapia es la excepción: HTA leve sin otros factores, paciente frágil o embarazo.",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 22, 24 y 26"
+  },
+  {
+   "id": "cd-hta-c1",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "dif": 2,
+   "enunciado": "En relación con la hipertensión arterial, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La primaria es el 90-95 % de los casos",
+     "por": "La secundaria es 5-10 %."
+    },
+    {
+     "t": "Siempre produce cefalea",
+     "por": "Suele ser asintomática."
+    },
+    {
+     "t": "El manguito debe cubrir el 40 % del brazo",
+     "por": "Debe cubrir el 80 %."
+    },
+    {
+     "t": "Basta una medición aislada para el diagnóstico",
+     "por": "Se necesitan ≥2 mediciones en ≥2 consultas."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Causas secundarias: ERC, estenosis de arteria renal, hiperaldosteronismo, feocromocitoma, Cushing, apnea del sueño, fármacos.",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 15-16 y 18-19"
+  },
+  {
+   "id": "cd-hta-rc1",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 58 años, fumador pesado y con sobrepeso, con cefalea persistente. PA 160/95 mmHg confirmada en dos consultas.\n\nClasifique la presión según ACC/AHA y ESC/ESH. ¿Qué estudios solicita? Indique 3 medidas no farmacológicas y el tratamiento farmacológico inicial.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "ACC/AHA: estadio 2. ESC/ESH: grado 2.",
+     "w": 0.5
+    },
+    {
+     "t": "Estudios: hemograma, creatinina, glucosa, perfil lipídico, electrolitos, EGO, EKG; según el caso ecocardiograma, microalbuminuria y fondo de ojo.",
+     "w": 0.5
+    },
+    {
+     "t": "No farmacológico (3): sal <5 g/día, dieta DASH, bajar de peso (IMC <25), ejercicio 30 min 5 días/semana, dejar el tabaco y reducir alcohol.",
+     "w": 0.5
+    },
+    {
+     "t": "Fármacos: combinación de 2 en una pastilla (IECA o ARA II + calcioantagonista o tiazida); meta <130/80.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "Es el caso de la clase.",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 9, 19, 21-24 y 34"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-hta-k1",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "f": "Clasificación ACC/AHA 2017",
+   "b": "Normal <120/80; elevada 120-129/<80; estadio 1 130-139/80-89; estadio 2 ≥140/90.",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 9"
+  },
+  {
+   "id": "cd-hta-k2",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "f": "Clasificación ESC/ESH 2018",
+   "b": "Óptima <120/80; normal 120-129/80-84; normal alta 130-139/85-89; grado 1 140-159/90-99; grado 2 160-179/100-109; grado 3 ≥180/110.",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 9"
+  },
+  {
+   "id": "cd-hta-k3",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "f": "Antihipertensivos en el embarazo",
+   "b": "Metildopa, labetalol, nifedipino. Evitar IECA y ARA II.",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 24"
+  },
+  {
+   "id": "cd-hta-k4",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "f": "HTA resistente: qué añadir",
+   "b": "Espironolactona, tras confirmar adherencia y descartar HTA secundaria.",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 22 y 24"
+  }
+ ]
+}

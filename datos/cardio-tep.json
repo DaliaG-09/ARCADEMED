@@ -1,0 +1,228 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-tep-dx",
+   "area": "cardio",
+   "tema": "Tromboembolismo pulmonar",
+   "dif": 2,
+   "enunciado": "Mujer de 34 años con disnea súbita, dolor pleurítico y taquicardia, 10 días después de una cirugía de rodilla. Hemodinámicamente estable, probabilidad clínica alta. ¿Qué estudio confirma el diagnóstico?",
+   "opciones": [
+    {
+     "t": "AngioTC de tórax",
+     "por": "Es el método de elección."
+    },
+    {
+     "t": "Dímero D",
+     "por": "Con probabilidad alta no se usa para descartar."
+    },
+    {
+     "t": "Electrocardiograma",
+     "por": "Puede orientar pero no confirma."
+    },
+    {
+     "t": "Radiografía de tórax",
+     "por": "No confirma TEP."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "AngioTC: sensibilidad 83 %, especificidad 96 %. Probabilidad baja o intermedia: primero dímero D (alto valor predictivo negativo).",
+   "fuente": "PPT Tromboembolismo pulmonar (sem. 5), pág. 13 y 18"
+  },
+  {
+   "id": "cd-tep-dd",
+   "area": "cardio",
+   "tema": "Tromboembolismo pulmonar",
+   "dif": 2,
+   "enunciado": "Varón de 40 años con disnea leve y probabilidad clínica baja de TEP. El dímero D sale negativo. ¿Qué concluyes?",
+   "opciones": [
+    {
+     "t": "El TEP es improbable",
+     "por": "El dímero D tiene alto valor predictivo negativo."
+    },
+    {
+     "t": "Confirma TEP",
+     "por": "El dímero D no confirma, solo descarta."
+    },
+    {
+     "t": "Debe hacerse angioTC igual",
+     "por": "Con baja probabilidad y DD negativo no se trata."
+    },
+    {
+     "t": "Hay que anticoagular",
+     "por": "No hay indicación."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Tromboembolismo pulmonar (sem. 5), pág. 13 y 18"
+  },
+  {
+   "id": "cd-tep-ekg",
+   "area": "cardio",
+   "tema": "Tromboembolismo pulmonar",
+   "dif": 2,
+   "enunciado": "Varón de 60 años con TEP. ¿Qué patrón electrocardiográfico clásico puede aparecer?",
+   "opciones": [
+    {
+     "t": "S en DI, Q y T negativa en DIII",
+     "por": "Patrón S1Q3T3 por sobrecarga del VD."
+    },
+    {
+     "t": "Elevación del ST difusa con PR descendido",
+     "por": "Es de pericarditis."
+    },
+    {
+     "t": "Onda delta con PR corto",
+     "por": "Es de WPW."
+    },
+    {
+     "t": "Ondas F en dientes de sierra",
+     "por": "Son de flutter."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Tromboembolismo pulmonar (sem. 5), pág. 14"
+  },
+  {
+   "id": "cd-tep-ac",
+   "area": "cardio",
+   "tema": "Tromboembolismo pulmonar",
+   "dif": 2,
+   "enunciado": "Mujer de 55 años con TEP confirmado, estable y sin contraindicaciones. ¿Qué anticoagulante oral se prefiere?",
+   "opciones": [
+    {
+     "t": "NACO (apixabán o rivaroxabán)",
+     "por": "Se prefieren sobre los antagonistas de la vitamina K."
+    },
+    {
+     "t": "Warfarina como primera opción",
+     "por": "Se prefieren los NACO en elegibles."
+    },
+    {
+     "t": "Aspirina sola",
+     "por": "No es anticoagulación."
+    },
+    {
+     "t": "No anticoagular hasta tener eco",
+     "por": "Se inicia de inmediato con probabilidad alta o intermedia."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Parenteral: HBPM o fondaparinux en lugar de HNF en la mayoría.",
+   "fuente": "PPT Tromboembolismo pulmonar (sem. 5), pág. 20"
+  },
+  {
+   "id": "cd-tep-trom",
+   "area": "cardio",
+   "tema": "Tromboembolismo pulmonar",
+   "dif": 2,
+   "enunciado": "Varón de 65 años con TEP masivo, PA 75/40 pese a fluidos y disfunción del VD. ¿Qué indicas?",
+   "opciones": [
+    {
+     "t": "Trombólisis sistémica",
+     "por": "Alto riesgo con inestabilidad hemodinámica."
+    },
+    {
+     "t": "Alta con anticoagulante oral",
+     "por": "Está inestable."
+    },
+    {
+     "t": "Solo dímero D de control",
+     "por": "No cambia el manejo."
+    },
+    {
+     "t": "Esperar gammagrafía",
+     "por": "El paciente inestable no puede esperar."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "TEP de alto riesgo: tratamiento de reperfusión y soporte hemodinámico.",
+   "fuente": "PPT Tromboembolismo pulmonar (sem. 5), pág. 21-22"
+  },
+  {
+   "id": "cd-tep-c1",
+   "area": "cardio",
+   "tema": "Tromboembolismo pulmonar",
+   "dif": 2,
+   "enunciado": "En relación con el tromboembolismo pulmonar, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "Suele originarse en una TVP",
+     "por": "Es el origen habitual del émbolo."
+    },
+    {
+     "t": "La tríada clásica está en el 90 %",
+     "por": "Solo está en el 40 %."
+    },
+    {
+     "t": "La disnea es poco frecuente",
+     "por": "Es el síntoma más frecuente (80 %)."
+    },
+    {
+     "t": "El eco confirma el diagnóstico",
+     "por": "No hay parámetro ecocardiográfico diagnóstico."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Clínica: disnea 80 %, dolor torácico 58-66 %, tos 43 %, síncope 8-17 %, hemoptisis 6-13 %.",
+   "fuente": "PPT Tromboembolismo pulmonar (sem. 5), pág. 7, 11 y 16"
+  },
+  {
+   "id": "cd-tep-rc1",
+   "area": "cardio",
+   "tema": "Tromboembolismo pulmonar",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Mujer de 34 años que toma anticonceptivos orales, a los 10 días de una cirugía de rodilla presenta disnea súbita, dolor torácico pleurítico y taquicardia de 115 lpm. PA 118/76, SatO2 89 %. Pantorrilla derecha dolorosa y edematosa.\n\n¿Cuál es el diagnóstico más probable? Mencione 3 factores predisponentes del caso. ¿Qué estudios pide según la probabilidad clínica? ¿Cuál es el tratamiento inicial?",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "TEP agudo, probablemente secundario a TVP de miembro inferior derecho.",
+     "w": 0.25
+    },
+    {
+     "t": "Factores (3): cirugía reciente de rodilla, inmovilización, anticonceptivos orales, TVP.",
+     "w": 0.5
+    },
+    {
+     "t": "Probabilidad alta (Wells o Ginebra): angioTC de tórax directa. Si fuera baja o intermedia: dímero D primero.",
+     "w": 0.75
+    },
+    {
+     "t": "Oxígeno y anticoagulación inmediata (HBPM o fondaparinux, luego NACO); trombólisis solo si se vuelve inestable.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "",
+   "fuente": "PPT Tromboembolismo pulmonar (sem. 5), pág. 9, 11-13 y 18-22"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-tep-k1",
+   "area": "cardio",
+   "tema": "Tromboembolismo pulmonar",
+   "f": "Estudio de elección en TEP",
+   "b": "AngioTC de tórax (S 83 %, E 96 %).",
+   "fuente": "PPT Tromboembolismo pulmonar (sem. 5), pág. 13"
+  },
+  {
+   "id": "cd-tep-k2",
+   "area": "cardio",
+   "tema": "Tromboembolismo pulmonar",
+   "f": "Para qué sirve el dímero D",
+   "b": "Alto valor predictivo negativo: con probabilidad baja/intermedia, si es negativo descarta TEP.",
+   "fuente": "PPT Tromboembolismo pulmonar (sem. 5), pág. 13 y 18"
+  },
+  {
+   "id": "cd-tep-k3",
+   "area": "cardio",
+   "tema": "Tromboembolismo pulmonar",
+   "f": "Anticoagulación en TEP",
+   "b": "Inmediata si probabilidad alta o intermedia. HBPM o fondaparinux; NACO mejor que AVK.",
+   "fuente": "PPT Tromboembolismo pulmonar (sem. 5), pág. 20"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-ekg-fc",
+   "area": "cardio",
+   "tema": "Electrocardiograma normal",
+   "dif": 2,
+   "enunciado": "Mujer de 30 años asintomática. En su EKG con ritmo regular, entre dos ondas R hay 4 cuadrados grandes. ¿Cuál es la frecuencia cardíaca?",
+   "opciones": [
+    {
+     "t": "75 lpm",
+     "por": "Secuencia 300-150-100-75: 4 cuadrados grandes son 75 lpm."
+    },
+    {
+     "t": "100 lpm",
+     "por": "Serían 3 cuadrados grandes."
+    },
+    {
+     "t": "60 lpm",
+     "por": "Serían 5 cuadrados grandes."
+    },
+    {
+     "t": "150 lpm",
+     "por": "Serían 2 cuadrados grandes."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Método de los cuadrados grandes (solo con ritmo regular): 300, 150, 100, 75, 60, 50. Con ritmo irregular se cuentan los QRS en 6 segundos (30 cuadrados grandes) y se multiplica por 10.",
+   "fuente": "PPT Electrocardiograma I y II (sem. 4) I, pág. 16-19"
+  },
+  {
+   "id": "cd-ekg-irreg",
+   "area": "cardio",
+   "tema": "Electrocardiograma normal",
+   "dif": 2,
+   "enunciado": "Varón de 70 años con ritmo irregular en el EKG. En una tira de DII largo cuenta 11 complejos QRS en 30 cuadrados grandes. ¿Qué frecuencia tiene?",
+   "opciones": [
+    {
+     "t": "110 lpm",
+     "por": "30 cuadrados grandes son 6 segundos: 11 × 10 = 110."
+    },
+    {
+     "t": "55 lpm",
+     "por": "Sería multiplicar por 5."
+    },
+    {
+     "t": "132 lpm",
+     "por": "Sería multiplicar por 12, que corresponde a 5 segundos."
+    },
+    {
+     "t": "No se puede calcular con ritmo irregular",
+     "por": "Se usa el método de los 6 segundos."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Ritmo irregular o FC >150: QRS en 6 s × 10 (o en 5 s × 12). Si FC >150 y regular: 1500 / mm entre R-R.",
+   "fuente": "PPT Electrocardiograma I y II (sem. 4) I, pág. 17-19"
+  },
+  {
+   "id": "cd-ekg-sinus",
+   "area": "cardio",
+   "tema": "Electrocardiograma normal",
+   "dif": 2,
+   "enunciado": "Varón de 25 años con EKG de control. ¿Qué dato confirma que el ritmo es sinusal?",
+   "opciones": [
+    {
+     "t": "Onda P positiva en DII y negativa en aVR",
+     "por": "El vector auricular va hacia abajo y a la izquierda."
+    },
+    {
+     "t": "Onda P negativa en DII y positiva en aVR",
+     "por": "Sugiere ritmo no sinusal o electrodos invertidos."
+    },
+    {
+     "t": "QRS mayor de 0.12 segundos",
+     "por": "Indica QRS ancho, no origen sinusal."
+    },
+    {
+     "t": "PR menor de 0.08 segundos",
+     "por": "El PR normal es 0.12 a 0.20 s."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Ritmo sinusal: FC 60-100, R-R constante, P positiva en II y negativa en aVR, cada P seguida de QRS y PR ≥0.12 s.",
+   "fuente": "PPT Electrocardiograma I y II (sem. 4) I, pág. 22-23"
+  },
+  {
+   "id": "cd-ekg-pr",
+   "area": "cardio",
+   "tema": "Electrocardiograma normal",
+   "dif": 2,
+   "enunciado": "Mujer de 40 años con EKG: PR 0.16 s, QRS 0.08 s, onda P de 0.10 s y 2 mm. ¿Cómo interpretas estos valores?",
+   "opciones": [
+    {
+     "t": "Todos están dentro de lo normal",
+     "por": "PR 0.12-0.20, QRS 0.06-0.12, P <0.12 s y <2.5 mm."
+    },
+    {
+     "t": "PR prolongado: BAV de primer grado",
+     "por": "El BAV I requiere PR >0.20 s."
+    },
+    {
+     "t": "QRS ancho",
+     "por": "El QRS ancho supera 0.12 s."
+    },
+    {
+     "t": "Crecimiento auricular por la onda P",
+     "por": "La P normal mide menos de 2.5 mm de alto."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "PR acortado: preexcitación (WPW), ritmos nodales. PR alargado: BAV de primer grado.",
+   "fuente": "PPT Electrocardiograma I y II (sem. 4) I, pág. 31-33"
+  },
+  {
+   "id": "cd-ekg-der",
+   "area": "cardio",
+   "tema": "Electrocardiograma normal",
+   "dif": 2,
+   "enunciado": "Varón de 60 años con dolor torácico. ¿Qué derivaciones exploran la cara inferior del corazón?",
+   "opciones": [
+    {
+     "t": "DII, DIII y aVF",
+     "por": "Son las derivaciones inferiores."
+    },
+    {
+     "t": "DI, aVL, V5 y V6",
+     "por": "Son las laterales."
+    },
+    {
+     "t": "V1, V2 y V3",
+     "por": "Exploran el septo."
+    },
+    {
+     "t": "aVR sola",
+     "por": "Se usa como control."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Agrupación anatómica: II-III-aVF inferior; I-aVL-V5-V6 lateral; V1-V3 septo; aVR control.",
+   "fuente": "PPT Electrocardiograma I y II (sem. 4) II, pág. 13"
+  },
+  {
+   "id": "cd-ekg-c1",
+   "area": "cardio",
+   "tema": "Electrocardiograma normal",
+   "dif": 2,
+   "enunciado": "En relación con el electrocardiograma normal, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "1 mm horizontal equivale a 0.04 segundos",
+     "por": "Y 1 mm vertical a 0.1 mV."
+    },
+    {
+     "t": "La onda T es la despolarización ventricular",
+     "por": "Es la repolarización ventricular."
+    },
+    {
+     "t": "El eje normal va de 120° a 180°",
+     "por": "El eje normal es 0° a 90° (algunos aceptan −30° a 110°)."
+    },
+    {
+     "t": "V4 va en el 4.° espacio paraesternal izquierdo",
+     "por": "V4 va en el 5.° espacio, línea medioclavicular."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Orden de lectura FREH II: frecuencia, ritmo, eje, hipertrofias, isquemia, infarto, intervalos.",
+   "fuente": "PPT Electrocardiograma I y II (sem. 4) I, pág. 8, 10, 14-15 y 24"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-ekg-k1",
+   "area": "cardio",
+   "tema": "Electrocardiograma normal",
+   "f": "Valores normales del EKG",
+   "b": "P <0.12 s y <2.5 mm; PR 0.12-0.20 s; QRS 0.06-0.12 s; QT 0.30-0.40 s aprox.",
+   "fuente": "PPT Electrocardiograma I y II (sem. 4) I, pág. 31-34"
+  },
+  {
+   "id": "cd-ekg-k2",
+   "area": "cardio",
+   "tema": "Electrocardiograma normal",
+   "f": "Criterios de ritmo sinusal",
+   "b": "FC 60-100, R-R constante, P + en II y − en aVR, cada P seguida de QRS, PR ≥0.12 s.",
+   "fuente": "PPT Electrocardiograma I y II (sem. 4) I, pág. 22"
+  },
+  {
+   "id": "cd-ekg-k3",
+   "area": "cardio",
+   "tema": "Electrocardiograma normal",
+   "f": "FC con ritmo regular",
+   "b": "300-150-100-75-60-50 por cuadrado grande; >150: 1500/mm entre R-R.",
+   "fuente": "PPT Electrocardiograma I y II (sem. 4) I, pág. 16-17"
+  },
+  {
+   "id": "cd-ekg-k4",
+   "area": "cardio",
+   "tema": "Electrocardiograma normal",
+   "f": "Caras del corazón en el EKG",
+   "b": "Inferior II-III-aVF; lateral I-aVL-V5-V6; septal V1-V3.",
+   "fuente": "PPT Electrocardiograma I y II (sem. 4) II, pág. 13"
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-taq-fa-img",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 2,
+   "enunciado": "Mujer de 74 años, hipertensa, con palpitaciones de 2 días. Este es su EKG. ¿Cuál es el diagnóstico?",
+   "opciones": [
+    {
+     "t": "Fibrilación auricular",
+     "por": "R-R irregular y sin ondas P (ondas f)."
+    },
+    {
+     "t": "Flutter auricular",
+     "por": "Daría ondas F en dientes de sierra con R-R regular."
+    },
+    {
+     "t": "Taquicardia sinusal",
+     "por": "Tendría P antes de cada QRS y R-R regular."
+    },
+    {
+     "t": "Bloqueo AV de primer grado",
+     "por": "Tendría P con PR largo y fijo."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el EKG del caso de la clase (FA con respuesta ventricular de 81). FA: R-R irregular, sin P, QRS estrecho.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 46-48",
+   "img": "img/ekg/fa.jpg"
+  },
+  {
+   "id": "cd-taq-fl-img",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 2,
+   "enunciado": "Varón de 76 años, hipertenso y diabético, que refiere palpitaciones. ¿Cuál es el diagnóstico de este EKG?",
+   "opciones": [
+    {
+     "t": "Flutter auricular",
+     "por": "Ondas F en dientes de sierra en cara inferior; R-R regular."
+    },
+    {
+     "t": "Fibrilación auricular",
+     "por": "El R-R sería irregular sin ondas F organizadas."
+    },
+    {
+     "t": "Taquicardia ventricular",
+     "por": "El QRS sería ancho."
+    },
+    {
+     "t": "Ritmo sinusal normal",
+     "por": "No hay ondas P sinusales."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Flutter: macrorreentrada en aurícula derecha, ondas F negativas en II, III y aVF (flutter común), relación F:QRS 2:1 o 3:1.",
+   "fuente": "PPT Taller aplicativo de arritmias (sem. 6), pág. 9 y 19; PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 16",
+   "nota": "* Corregido: el PPT del taller describe el flutter como 'latidos irregulares de la aurícula izquierda, la arritmia más común', que es el texto de la FA. El flutter es una macrorreentrada en la aurícula derecha (PPT de taquiarritmias, pág. 16).",
+   "img": "img/ekg/flutter.jpg"
+  },
+  {
+   "id": "cd-taq-ts-img",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 2,
+   "enunciado": "Mujer de 25 años con fiebre de 39 °C. Su tira de ritmo es la siguiente, con FC de 120, P antes de cada QRS y PR normal. ¿Qué ritmo es?",
+   "opciones": [
+    {
+     "t": "Taquicardia sinusal",
+     "por": "FC 100-150, regular, P y PR normales."
+    },
+    {
+     "t": "Fibrilación auricular",
+     "por": "Sería irregular y sin P."
+    },
+    {
+     "t": "Flutter auricular",
+     "por": "Tendría ondas F."
+    },
+    {
+     "t": "Taquicardia ventricular",
+     "por": "Tendría QRS ancho."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La taquicardia sinusal suele ser una respuesta fisiológica (fiebre, anemia, dolor, hipovolemia).",
+   "fuente": "PPT Taller aplicativo de arritmias (sem. 6), pág. 7",
+   "img": "img/ekg/tsinusal.jpg"
+  },
+  {
+   "id": "cd-taq-fv-img",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 2,
+   "enunciado": "Varón de 65 años que colapsa en su casa y llega en paro, sin pulso ni respiración. Este es su trazado. ¿Qué ritmo es y qué haces?",
+   "opciones": [
+    {
+     "t": "Fibrilación ventricular: desfibrilar",
+     "por": "Ondas caóticas sin QRS: ritmo desfibrilable."
+    },
+    {
+     "t": "Asistolia: adrenalina sin descarga",
+     "por": "Hay actividad eléctrica caótica, no línea plana."
+    },
+    {
+     "t": "Taquicardia sinusal: observar",
+     "por": "No hay QRS ni P organizados."
+    },
+    {
+     "t": "Flutter auricular: cardioversión electiva",
+     "por": "Está en paro, no estable."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "FV: actividad eléctrica desorganizada de los ventrículos; equivale a paro cardiocirculatorio.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 32-33; PPT Taller EKG patológico (sem. 6), pág. 6",
+   "img": "img/ekg/fv.jpg"
+  },
+  {
+   "id": "cd-taq-rin",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 2,
+   "enunciado": "Mujer de 28 años sin cardiopatía con palpitaciones de inicio y fin súbitos. EKG: taquicardia regular de QRS estrecho a 180 lpm sin P visibles. Las maniobras vagales no funcionan. ¿Qué fármaco indicas?",
+   "opciones": [
+    {
+     "t": "Adenosina IV",
+     "por": "Bloquea el nodo AV; eficacia >80 % en la reentrada intranodal."
+    },
+    {
+     "t": "Amiodarona oral",
+     "por": "No es la primera opción para cortar la crisis."
+    },
+    {
+     "t": "Digoxina oral",
+     "por": "No es el tratamiento agudo de elección."
+    },
+    {
+     "t": "Anticoagulación sola",
+     "por": "No termina la taquicardia."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Reentrada intranodal: 60 % de las taquicardias regulares de QRS estrecho. Maniobras vagales 20 % de eficacia; adenosina y antagonistas del calcio >80 %.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 13"
+  },
+  {
+   "id": "cd-taq-wpw",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 2,
+   "enunciado": "Varón de 22 años con palpitaciones. En ritmo sinusal tiene PR de 0.10 s y QRS ancho con empastamiento inicial. ¿Qué diagnóstico sospechas?",
+   "opciones": [
+    {
+     "t": "Síndrome de Wolff-Parkinson-White",
+     "por": "PR corto con onda delta por vía accesoria."
+    },
+    {
+     "t": "Bloqueo AV de primer grado",
+     "por": "Tendría PR largo, no corto."
+    },
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "No acorta el PR ni da onda delta."
+    },
+    {
+     "t": "Hipertrofia ventricular izquierda",
+     "por": "No explica el PR corto."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "WPW: PR <120 ms, QRS 100-200 ms por onda δ. Si hace FA con QRS ancho e irregular: cardioversión eléctrica sincronizada sin demora.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 14-15"
+  },
+  {
+   "id": "cd-taq-fapat",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 2,
+   "enunciado": "Mujer de 68 años con un episodio de FA que cedió solo a los 3 días. ¿Cómo se clasifica?",
+   "opciones": [
+    {
+     "t": "Paroxística",
+     "por": "Cede sola o con intervención en ≤7 días."
+    },
+    {
+     "t": "Persistente",
+     "por": "Dura más de 7 días."
+    },
+    {
+     "t": "Persistente de larga duración",
+     "por": "Dura más de 12 meses con estrategia de ritmo."
+    },
+    {
+     "t": "Permanente",
+     "por": "Se acepta y no se busca el ritmo sinusal."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Patrones (ESC 2020): primer diagnóstico, paroxística (≤7 días), persistente (>7 días), persistente de larga duración (>12 meses) y permanente.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 21"
+  },
+  {
+   "id": "cd-taq-tv",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 2,
+   "enunciado": "Varón de 60 años con infarto previo, palpitaciones y taquicardia regular de QRS ancho. Tiene disociación AV y latidos de captura. ¿Qué diagnóstico apoyan?",
+   "opciones": [
+    {
+     "t": "Taquicardia ventricular",
+     "por": "La disociación AV es diagnóstica de TV."
+    },
+    {
+     "t": "Taquicardia supraventricular con aberrancia",
+     "por": "La disociación AV y las capturas apuntan a TV."
+    },
+    {
+     "t": "Fibrilación auricular",
+     "por": "Sería irregular."
+    },
+    {
+     "t": "Taquicardia sinusal",
+     "por": "Tendría QRS estrecho y P sinusales."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Criterios de TV: disociación AV, capturas, complejos de fusión, concordancia precordial, ausencia de RS, QRS muy ancho. Con mala tolerancia: cardioversión eléctrica sincronizada.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 29-31"
+  },
+  {
+   "id": "cd-taq-tdp",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 2,
+   "enunciado": "Mujer de 55 años con QT largo por fármacos que presenta taquicardia ventricular polimórfica tipo torsade de pointes, estable. ¿Qué indicas?",
+   "opciones": [
+    {
+     "t": "Sulfato de magnesio IV",
+     "por": "Más suspender los fármacos que prolongan el QT."
+    },
+    {
+     "t": "Amiodarona IV en bolo",
+     "por": "Prolonga el QT y puede empeorarla."
+    },
+    {
+     "t": "Adenosina IV rápida",
+     "por": "No sirve en arritmias ventriculares."
+    },
+    {
+     "t": "Digoxina IV lenta",
+     "por": "No es el tratamiento."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "TV polimórfica con QT prolongado (torsade): MgSO4 2 g IV, suspender fármacos que alargan el QT, marcapaso o isoproterenol si hay bradicardia. Con QT normal (isquémica): betabloqueante, amiodarona o lidocaína.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 34"
+  },
+  {
+   "id": "cd-taq-c1",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 2,
+   "enunciado": "En relación con la fibrilación auricular, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "Aumenta 5 veces el riesgo de ictus",
+     "por": "Por eso todos reciben profilaxis tromboembólica según riesgo."
+    },
+    {
+     "t": "Es una arritmia poco frecuente",
+     "por": "Es la arritmia sostenida más frecuente."
+    },
+    {
+     "t": "Siempre requiere cardioversión eléctrica",
+     "por": "El control del ritmo es electivo en pacientes seleccionados."
+    },
+    {
+     "t": "Tras volver a sinusal casi nunca recae",
+     "por": "Más del 70 % recae en 1 año sin tratamiento."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Manejo: 1) anticoagulación (profilaxis tromboembólica), 2) control de frecuencia, 3) control del ritmo en seleccionados.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 19, 23-24 y 26"
+  },
+  {
+   "id": "cd-taq-rc1",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Mujer de 74 años, hipertensa, con palpitaciones y disnea leve de 2 días. PA 130/80. EKG: R-R irregular, sin ondas P, QRS estrecho, FC ventricular de 125 lpm.\n\nPlantee el diagnóstico (con 3 hallazgos del EKG). ¿Cómo se clasifica según su duración? Mencione los 3 pilares de su manejo.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Fibrilación auricular con respuesta ventricular rápida.",
+     "w": 0.25
+    },
+    {
+     "t": "EKG: R-R irregular, ausencia de ondas P (ondas f), QRS estrecho (<0.12 s).",
+     "w": 0.5
+    },
+    {
+     "t": "Por duración: si cede en ≤7 días es paroxística; >7 días persistente; >12 meses persistente de larga duración; permanente si se acepta.",
+     "w": 0.5
+    },
+    {
+     "t": "Manejo: anticoagulación (profilaxis de tromboembolia), control de la frecuencia (betabloqueante o antagonista del calcio) y control del ritmo en pacientes seleccionados.",
+     "w": 0.75
+    }
+   ],
+   "explicacion": "La HTA es el principal factor asociado (65-70 %).",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 19-24"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-taq-k1",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "f": "FA en el EKG",
+   "b": "R-R irregular, sin P (ondas f), QRS estrecho.",
+   "fuente": "PPT Taller aplicativo de arritmias (sem. 6), pág. 8"
+  },
+  {
+   "id": "cd-taq-k2",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "f": "Flutter auricular en el EKG",
+   "b": "Ondas F en dientes de sierra (negativas en II, III, aVF), R-R regular, 2:1 o 3:1.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 16"
+  },
+  {
+   "id": "cd-taq-k3",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "f": "WPW en el EKG",
+   "b": "PR <120 ms, onda delta, QRS ancho. FA preexcitada: cardioversión eléctrica.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 14-15"
+  },
+  {
+   "id": "cd-taq-k4",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "f": "Criterio diagnóstico de TV",
+   "b": "Disociación AV (P disociadas, capturas, fusión).",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 29"
+  },
+  {
+   "id": "cd-taq-k5",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "f": "Torsade de pointes: tratamiento",
+   "b": "MgSO4 2 g IV, suspender fármacos que alargan el QT, marcapaso o isoproterenol si bradicardia.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 34"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-evp-itb",
+   "area": "cardio",
+   "tema": "Enfermedad vascular periférica",
+   "dif": 2,
+   "enunciado": "Varón de 66 años, fumador y diabético, con dolor en pantorrilla al caminar 150 metros que cede al detenerse. Su índice tobillo-brazo es 0.72. ¿Qué interpretas?",
+   "opciones": [
+    {
+     "t": "Enfermedad arterial periférica",
+     "por": "ITB <0.90 indica EAP."
+    },
+    {
+     "t": "Valor normal",
+     "por": "Lo normal es mayor de 0.90."
+    },
+    {
+     "t": "Isquemia crítica",
+     "por": "Se sugiere con ITB <0.40."
+    },
+    {
+     "t": "Insuficiencia venosa crónica",
+     "por": "El ITB evalúa arterias."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "ITB: método inicial no invasivo. <0.90 EAP; <0.40 isquemia crítica.",
+   "fuente": "PPT Enfermedad vascular periférica (sem. 6), pág. 18"
+  },
+  {
+   "id": "cd-evp-font",
+   "area": "cardio",
+   "tema": "Enfermedad vascular periférica",
+   "dif": 2,
+   "enunciado": "Mujer de 70 años con claudicación al caminar menos de 200 metros. ¿Qué estadio de Fontaine tiene?",
+   "opciones": [
+    {
+     "t": "IIb",
+     "por": "Claudicación moderada a severa (<200 m)."
+    },
+    {
+     "t": "IIa",
+     "por": "Claudicación leve (>200 m)."
+    },
+    {
+     "t": "III",
+     "por": "Dolor isquémico en reposo."
+    },
+    {
+     "t": "IV",
+     "por": "Úlceras o gangrena."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Fontaine: I asintomático; IIa claudicación >200 m; IIb <200 m; III dolor en reposo; IV úlcera o gangrena.",
+   "fuente": "PPT Enfermedad vascular periférica (sem. 6), pág. 11",
+   "contexto": "Clasificación de Fontaine: gradúa la enfermedad arterial periférica de I a IV según la distancia de claudicación, el dolor en reposo y las lesiones tróficas."
+  },
+  {
+   "id": "cd-evp-cil",
+   "area": "cardio",
+   "tema": "Enfermedad vascular periférica",
+   "dif": 2,
+   "enunciado": "Varón de 62 años con claudicación intermitente estable. Ya dejó de fumar y recibe aspirina y estatina. ¿Qué fármaco mejora la distancia de caminata?",
+   "opciones": [
+    {
+     "t": "Cilostazol",
+     "por": "Mejora la distancia en claudicación intermitente."
+    },
+    {
+     "t": "Warfarina",
+     "por": "No mejora la claudicación."
+    },
+    {
+     "t": "Furosemida",
+     "por": "No tiene papel."
+    },
+    {
+     "t": "Propranolol",
+     "por": "No mejora la caminata."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Además: ejercicio supervisado 30-45 min, 3-5 veces por semana.",
+   "fuente": "PPT Enfermedad vascular periférica (sem. 6), pág. 21-22"
+  },
+  {
+   "id": "cd-evp-ven",
+   "area": "cardio",
+   "tema": "Enfermedad vascular periférica",
+   "dif": 2,
+   "enunciado": "Mujer de 55 años con dolor moderado en la pierna que mejora al elevarla, edema unilateral, pierna caliente y pulsos normales. ¿Arterial o venosa?",
+   "opciones": [
+    {
+     "t": "Venosa",
+     "por": "Mejora con la elevación, edema y pulsos normales."
+    },
+    {
+     "t": "Arterial",
+     "por": "El dolor arterial mejora al bajar la pierna y hay pulsos disminuidos."
+    },
+    {
+     "t": "Linfática primaria",
+     "por": "No explica el cuadro agudo caliente."
+    },
+    {
+     "t": "Neuropática",
+     "por": "No da edema unilateral caliente."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Arterial: dolor intenso con la marcha, pie pálido y frío, pulsos disminuidos, úlceras interdigitales. Venosa: edema, pie cálido, úlceras maleolares.",
+   "fuente": "PPT Enfermedad vascular periférica (sem. 6), pág. 15"
+  },
+  {
+   "id": "cd-evp-c1",
+   "area": "cardio",
+   "tema": "Enfermedad vascular periférica",
+   "dif": 2,
+   "enunciado": "En relación con la enfermedad vascular periférica, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "Multiplica por 6 el riesgo de IAM o ACV",
+     "por": "Es un marcador de riesgo cardiovascular global."
+    },
+    {
+     "t": "Su base suele ser una vasculitis",
+     "por": "Su base es la aterosclerosis."
+    },
+    {
+     "t": "La arteriografía es el estudio inicial",
+     "por": "El inicial es el ITB."
+    },
+    {
+     "t": "Sin tratamiento no hay amputaciones",
+     "por": "En isquemia crítica llega al 30 % en 12 meses."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Enfermedad vascular periférica (sem. 6), pág. 8, 18-19 y 25"
+  },
+  {
+   "id": "cd-evp-rc1",
+   "area": "cardio",
+   "tema": "Enfermedad vascular periférica",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 68 años con HTA, dislipidemia, DM2 y nefropatía diabética en hemodiálisis. Desde hace 2 semanas presenta dolor en la pierna izquierda al caminar unos 10 metros, que antes no tenía. Pulso femoral izquierdo palpable, poplíteo ausente; pie izquierdo ligeramente frío, sin heridas.\n\nPlantee el diagnóstico y el estadio de Fontaine. Mencione el examen inicial y su punto de corte, los estudios de imagen y el tratamiento.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Enfermedad arterial periférica de miembro inferior izquierdo (obstrucción femoropoplítea), Fontaine IIb (claudicación <200 m).",
+     "w": 0.5
+    },
+    {
+     "t": "ITB: <0.90 EAP, <0.40 isquemia crítica.",
+     "w": 0.5
+    },
+    {
+     "t": "Imagen: Doppler arterial, angioTC o angioRM; arteriografía para planificar revascularización.",
+     "w": 0.5
+    },
+    {
+     "t": "Tratamiento: control de factores de riesgo, ejercicio, antiagregante, estatina, cilostazol; revascularización endovascular o bypass.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "Es el caso de la clase.",
+   "fuente": "PPT Enfermedad vascular periférica (sem. 6), pág. 3, 11 y 18-23"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-evp-k1",
+   "area": "cardio",
+   "tema": "Enfermedad vascular periférica",
+   "f": "ITB: puntos de corte",
+   "b": "<0.90 EAP; <0.40 isquemia crítica.",
+   "fuente": "PPT Enfermedad vascular periférica (sem. 6), pág. 18"
+  },
+  {
+   "id": "cd-evp-k2",
+   "area": "cardio",
+   "tema": "Enfermedad vascular periférica",
+   "f": "Fontaine",
+   "b": "I asintomático; IIa >200 m; IIb <200 m; III dolor en reposo; IV úlcera/gangrena.",
+   "fuente": "PPT Enfermedad vascular periférica (sem. 6), pág. 11"
+  },
+  {
+   "id": "cd-evp-k3",
+   "area": "cardio",
+   "tema": "Enfermedad vascular periférica",
+   "f": "Fármaco que mejora la claudicación",
+   "b": "Cilostazol.",
+   "fuente": "PPT Enfermedad vascular periférica (sem. 6), pág. 22"
+  }
+ ]
+}

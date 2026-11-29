@@ -1,0 +1,237 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-per-img",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "dif": 2,
+   "enunciado": "Mujer de 30 años con dolor torácico de 1 semana irradiado a hombros, que empeora en decúbito y al respirar y mejora al sentarse. Tuvo una infección respiratoria alta. Este es su EKG. ¿Diagnóstico?",
+   "opciones": [
+    {
+     "t": "Pericarditis aguda",
+     "por": "ST elevado difuso con depresión del PR."
+    },
+    {
+     "t": "IAM con elevación del ST",
+     "por": "Sería localizado a un territorio con cambios recíprocos."
+    },
+    {
+     "t": "Tromboembolismo pulmonar",
+     "por": "No explica el dolor postural ni el ST difuso."
+    },
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "El QRS no es ancho."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de la clase. La depresión del PR es relativamente específica de pericarditis.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 3 y 40-41",
+   "img": "img/ekg/pericarditis.jpg"
+  },
+  {
+   "id": "cd-per-crit",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "dif": 2,
+   "enunciado": "Varón de 25 años con dolor torácico pleurítico que mejora al inclinarse hacia adelante y roce pericárdico. ¿Cuántos criterios necesitas para diagnosticar pericarditis aguda?",
+   "opciones": [
+    {
+     "t": "Al menos 2 de 4",
+     "por": "Dolor típico, roce, ST difuso o PR descendido, derrame."
+    },
+    {
+     "t": "Los 4 criterios",
+     "por": "Basta con 2."
+    },
+    {
+     "t": "Solo el dolor torácico",
+     "por": "Se necesitan al menos 2."
+    },
+    {
+     "t": "Troponina elevada obligatoria",
+     "por": "Es un hallazgo de apoyo, no criterio."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Criterios: 1) dolor pericárdico, 2) roce, 3) ST difuso o PR descendido, 4) derrame pericárdico. Apoyo: PCR, VSG, leucocitos, imagen.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 16"
+  },
+  {
+   "id": "cd-per-tx",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "dif": 2,
+   "enunciado": "Mujer de 35 años con pericarditis aguda viral sin factores de mal pronóstico. ¿Qué tratamiento de primera línea indicas?",
+   "opciones": [
+    {
+     "t": "AAS o AINE más colchicina",
+     "por": "Más restricción de la actividad física."
+    },
+    {
+     "t": "Prednisona a dosis altas",
+     "por": "Es de segunda línea si hay contraindicación."
+    },
+    {
+     "t": "Antibiótico empírico",
+     "por": "Es viral."
+    },
+    {
+     "t": "Pericardiectomía",
+     "por": "Es la última línea en recurrencias."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Ibuprofeno 600-800 mg c/8 h o AAS 750-1000 mg c/8 h por 1-2 semanas; colchicina 0.5 mg (1 o 2 veces según peso) por 3 meses.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 17-18"
+  },
+  {
+   "id": "cd-per-beck",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "dif": 2,
+   "enunciado": "Varón de 50 años con cáncer de pulmón, disnea, PA 80/50, ingurgitación yugular y ruidos cardíacos apagados. ¿Qué diagnóstico y conducta?",
+   "opciones": [
+    {
+     "t": "Taponamiento cardíaco: pericardiocentesis urgente",
+     "por": "Tríada de Beck."
+    },
+    {
+     "t": "Pericarditis constrictiva: pericardiectomía electiva",
+     "por": "No es crónico ni calcificado."
+    },
+    {
+     "t": "Shock séptico: antibióticos",
+     "por": "Los ruidos apagados con yugulares altas orientan a taponamiento."
+    },
+    {
+     "t": "IAM: angioplastia",
+     "por": "No hay datos de infarto."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Tríada de Beck: hipotensión, ruidos apagados e ingurgitación yugular. EKG: bajo voltaje.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 21-23 y 27"
+  },
+  {
+   "id": "cd-per-const",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "dif": 2,
+   "enunciado": "Varón de 45 años con antecedente de pericarditis tuberculosa, ingurgitación yugular, signo de Kussmaul, edemas y golpe pericárdico. La Rx muestra calcificación pericárdica. ¿Qué tiene?",
+   "opciones": [
+    {
+     "t": "Pericarditis constrictiva",
+     "por": "Kussmaul, golpe pericárdico y calcificación."
+    },
+    {
+     "t": "Miocardiopatía dilatada",
+     "por": "Daría cardiomegalia sin calcificación pericárdica."
+    },
+    {
+     "t": "Taponamiento cardíaco agudo",
+     "por": "Es agudo, sin calcificación."
+    },
+    {
+     "t": "Estenosis mitral reumática",
+     "por": "Daría soplo diastólico y FA."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "El riesgo de constricción es alto (20-30 %) tras pericarditis bacteriana, sobre todo purulenta. Los antituberculosos reducen el riesgo de >80 % a <10 %.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 29-33 y 36"
+  },
+  {
+   "id": "cd-per-c1",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "dif": 2,
+   "enunciado": "En relación con las enfermedades del pericardio, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "En países endémicos la TB es la principal causa",
+     "por": "Así lo señala el PPT."
+    },
+    {
+     "t": "El derrame se ve en Rx con 50 mL",
+     "por": "Se necesitan al menos 200 mL."
+    },
+    {
+     "t": "La pericarditis recurrente aparece en 1 semana",
+     "por": "Requiere un intervalo libre de 4-6 semanas o más."
+    },
+    {
+     "t": "El derrame grande mide menos de 10 mm",
+     "por": "Grande es >20 mm."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Derrame por eco: pequeño <10 mm, moderado 10-20, grande >20, muy grande >25 mm.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 9, 15-16 y 25"
+  },
+  {
+   "id": "cd-per-rc1",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Mujer de 30 años con dolor torácico agudo de 1 semana, irradiado a hombros, que empeora en decúbito y al respirar y mejora al sentarse. Antecedente de infección respiratoria alta. Febrícula, roce pericárdico. EKG: elevación difusa del ST cóncava con depresión del PR.\n\nPlantee el diagnóstico con sus criterios. Mencione la etiología más probable y el tratamiento con dosis.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Pericarditis aguda: dolor pericárdico, roce, ST difuso con PR descendido (≥2 de 4 criterios).",
+     "w": 0.75
+    },
+    {
+     "t": "Etiología probable: viral (enterovirus, Coxsackie) por el antecedente respiratorio.",
+     "w": 0.25
+    },
+    {
+     "t": "AAS 750-1000 mg c/8 h o ibuprofeno 600-800 mg c/8 h por 1-2 semanas, con descenso gradual.",
+     "w": 0.5
+    },
+    {
+     "t": "Colchicina 0.5 mg c/24 h (<70 kg) o c/12 h (≥70 kg) por 3 meses; restricción de actividad física.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "Es el caso de la clase.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 3, 10, 16-18 y 41"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-per-k1",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "f": "Criterios de pericarditis aguda (2 de 4)",
+   "b": "Dolor pericárdico, roce, ST difuso o PR descendido, derrame nuevo.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 16"
+  },
+  {
+   "id": "cd-per-k2",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "f": "Tratamiento de pericarditis aguda",
+   "b": "AAS o AINE + colchicina (3 meses) + restricción de actividad.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 17-18"
+  },
+  {
+   "id": "cd-per-k3",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "f": "Tríada de Beck",
+   "b": "Hipotensión, ruidos cardíacos apagados, ingurgitación yugular. Pericardiocentesis urgente.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 22 y 27"
+  },
+  {
+   "id": "cd-per-k4",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "f": "Pericarditis constrictiva: signos",
+   "b": "Ingurgitación yugular, Kussmaul, pulso paradójico, golpe pericárdico, calcificación.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 31-32"
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-ei-duke",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "dif": 2,
+   "enunciado": "Varón de 45 años, usuario de drogas IV, con fiebre de 39 °C, 2 hemocultivos positivos para S. aureus y vegetación en la válvula tricúspide en el eco. ¿Cómo se clasifica según Duke?",
+   "opciones": [
+    {
+     "t": "Endocarditis definitiva",
+     "por": "Tiene 2 criterios mayores (hemocultivos y eco)."
+    },
+    {
+     "t": "Endocarditis posible",
+     "por": "Con 2 mayores ya es definitiva."
+    },
+    {
+     "t": "Descartada",
+     "por": "Cumple criterios mayores."
+    },
+    {
+     "t": "Bacteriemia sin endocarditis",
+     "por": "El eco demuestra compromiso endocárdico."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Mayores: hemocultivos positivos típicos y evidencia de compromiso endocárdico. Menores: predisposición, fiebre ≥38 °C, fenómenos vasculares e inmunológicos, microbiología no mayor.",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 24-25",
+   "contexto": "Criterios de Duke: combinan hemocultivos, ecocardiograma y datos clínicos para diagnosticar endocarditis. Definitiva: 2 mayores, 1 mayor + 3 menores, o 5 menores. Posible: 1 mayor + 1 menor, o 3 menores."
+  },
+  {
+   "id": "cd-ei-osler",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "dif": 2,
+   "enunciado": "Mujer de 50 años con endocarditis que presenta nódulos dolorosos en el pulpejo de los dedos. ¿Qué son y qué tipo de fenómeno representan?",
+   "opciones": [
+    {
+     "t": "Nódulos de Osler; fenómeno inmunitario",
+     "por": "Pápulas dolorosas en pulpejos."
+    },
+    {
+     "t": "Lesiones de Janeway; fenómeno vascular",
+     "por": "Son máculas indoloras en palmas y plantas."
+    },
+    {
+     "t": "Hemorragias en astilla; fenómeno vascular",
+     "por": "Son líneas rojo-marrón en el lecho ungueal."
+    },
+    {
+     "t": "Manchas de Roth; fenómeno vascular",
+     "por": "Están en la retina."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Inmunológicos: Osler, manchas de Roth, glomerulonefritis, factor reumatoide. Vasculares: Janeway, embolias, aneurismas micóticos, hemorragias conjuntivales.",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 14-17 y 25"
+  },
+  {
+   "id": "cd-ei-hc",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "dif": 2,
+   "enunciado": "Varón de 70 años con soplo nuevo y fiebre. Antes de iniciar antibiótico, ¿cómo tomas los hemocultivos?",
+   "opciones": [
+    {
+     "t": "Varias muestras antes del antibiótico",
+     "por": "Se toman antes de iniciar el antibiótico."
+    },
+    {
+     "t": "Una sola muestra tras la primera dosis",
+     "por": "El antibiótico reduce el rendimiento."
+    },
+    {
+     "t": "Solo urocultivo de chorro medio",
+     "por": "No reemplaza a los hemocultivos."
+    },
+    {
+     "t": "No hace falta si el eco es positivo",
+     "por": "Se necesitan para el agente y el antibiograma."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Agentes más frecuentes: S. aureus (31 %), estreptococos orales (17 %), estafilococo coagulasa negativo (11 %).",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 18"
+  },
+  {
+   "id": "cd-ei-eco",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "dif": 2,
+   "enunciado": "Mujer de 60 años con sospecha alta de endocarditis y un ecocardiograma transtorácico normal. ¿Qué haces?",
+   "opciones": [
+    {
+     "t": "Eco transesofágico y repetir en 5-7 días",
+     "por": "El eco se repite si es normal o no concluyente."
+    },
+    {
+     "t": "Descartar la endocarditis y dar de alta",
+     "por": "Un eco normal no la descarta."
+    },
+    {
+     "t": "Pedir solo una radiografía de tórax",
+     "por": "No evalúa vegetaciones."
+    },
+    {
+     "t": "Iniciar anticoagulación plena",
+     "por": "No es el tratamiento."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "El eco (TT y TE) es de primera línea: tamaño de vegetaciones, abscesos, perforación, fístulas.",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 20"
+  },
+  {
+   "id": "cd-ei-ries",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "dif": 2,
+   "enunciado": "¿Cuál de estos pacientes tiene ALTO riesgo de endocarditis según el PPT?",
+   "opciones": [
+    {
+     "t": "Varón de 60 años con prótesis valvular",
+     "por": "Junto con EI previa y cardiopatía congénita."
+    },
+    {
+     "t": "Mujer de 30 años con prolapso mitral sin soplo",
+     "por": "No está en el grupo de alto riesgo."
+    },
+    {
+     "t": "Varón de 55 años con HTA",
+     "por": "No es un factor de riesgo de EI."
+    },
+    {
+     "t": "Mujer de 70 años con estenosis aórtica degenerativa",
+     "por": "Es riesgo intermedio."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Alto: EI previa, prótesis o implantes, cardiopatía congénita, asistencia ventricular. Intermedio: reumática, degenerativa, anomalías congénitas valvulares, miocardiopatía hipertrófica.",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 12"
+  },
+  {
+   "id": "cd-ei-tx",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "dif": 2,
+   "enunciado": "Varón de 40 años con endocarditis de válvula nativa por estreptococo oral sensible a penicilina. ¿Qué tratamiento corresponde?",
+   "opciones": [
+    {
+     "t": "Penicilina G por 4 semanas",
+     "por": "Es el esquema estándar en válvula nativa."
+    },
+    {
+     "t": "Vancomicina IV por 7 días",
+     "por": "Duración insuficiente y no es de elección para estreptococo sensible."
+    },
+    {
+     "t": "Azitromicina oral por 5 días",
+     "por": "No es tratamiento de endocarditis."
+    },
+    {
+     "t": "Solo cirugía, sin antibiótico",
+     "por": "El antibiótico es obligatorio."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Estreptococos orales sensibles en válvula nativa: penicilina G, amoxicilina o ceftriaxona por 4 semanas (protésica 6). Enterococo: ampicilina + ceftriaxona o gentamicina. S. aureus sensible: (flu)cloxacilina; resistente: vancomicina.",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 27-30"
+  },
+  {
+   "id": "cd-ei-rc1",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 54 años con prolapso mitral conocido, con fiebre de 3 semanas, malestar y baja de peso tras una extracción dental. Examen: soplo holosistólico mitral nuevo, hemorragias en astilla en uñas, nódulos dolorosos en pulpejos. Hemocultivos: 3 positivos para Streptococcus viridans. Eco: vegetación de 12 mm en valva mitral.\n\nPlantee el diagnóstico y sustente con los criterios de Duke (mayores y menores). Indique el tratamiento antibiótico y su duración.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Endocarditis infecciosa de válvula nativa (mitral) por estreptococo oral.",
+     "w": 0.25
+    },
+    {
+     "t": "Mayores: hemocultivos positivos con germen típico; vegetación en el eco.",
+     "w": 0.5
+    },
+    {
+     "t": "Menores: predisposición (valvulopatía), fiebre ≥38 °C, fenómeno vascular (hemorragias en astilla), fenómeno inmunológico (nódulos de Osler). Con 2 mayores es definitiva.",
+     "w": 0.75
+    },
+    {
+     "t": "Penicilina G, amoxicilina o ceftriaxona IV por 4 semanas.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 14-16, 24-25 y 27",
+   "contexto": "Criterios de Duke: combinan hemocultivos, ecocardiograma y datos clínicos para diagnosticar endocarditis. Definitiva: 2 mayores, 1 mayor + 3 menores, o 5 menores. Posible: 1 mayor + 1 menor, o 3 menores."
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-ei-k1",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "f": "Duke: endocarditis definitiva",
+   "b": "2 mayores, o 1 mayor + 3 menores, o 5 menores.",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 24"
+  },
+  {
+   "id": "cd-ei-k2",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "f": "Fenómenos vasculares vs inmunológicos",
+   "b": "Vasculares: Janeway, embolias, aneurisma micótico, hemorragia conjuntival. Inmunológicos: Osler, Roth, glomerulonefritis, FR.",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 25"
+  },
+  {
+   "id": "cd-ei-k3",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "f": "Gérmenes más frecuentes en EI",
+   "b": "S. aureus 31 %, estreptococos orales 17 %, estafilococo coagulasa negativo 11 %.",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 18"
+  },
+  {
+   "id": "cd-ei-k4",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "f": "Válvula más afectada en EI",
+   "b": "Mitral 41 %, aórtica 38 %, tricúspide 12 %.",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 9"
+  }
+ ]
+}

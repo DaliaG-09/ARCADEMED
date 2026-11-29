@@ -1,0 +1,265 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-cc-cia",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "dif": 2,
+   "enunciado": "Mujer de 35 años con disnea y palpitaciones. Soplo sistólico de eyección pulmonar y desdoblamiento fijo del segundo ruido. EKG con rSR' en V1. ¿Qué sospechas?",
+   "opciones": [
+    {
+     "t": "Comunicación interauricular",
+     "por": "Desdoblamiento fijo del 2.° ruido."
+    },
+    {
+     "t": "Comunicación interventricular",
+     "por": "Da soplo holosistólico."
+    },
+    {
+     "t": "Ductus arterioso persistente",
+     "por": "Da soplo continuo en maquinaria."
+    },
+    {
+     "t": "Coartación aórtica",
+     "por": "Da HTA de miembros superiores."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La CIA es la cardiopatía congénita más hallada en adultos (ostium secundum el más común). Síntomas a los 30-40 años; FA en 10-15 %; ACV paradójico.",
+   "fuente": "PPT Cardiopatías congénitas acianóticas (sem. 7), pág. 9-15"
+  },
+  {
+   "id": "cd-cc-pca",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "dif": 2,
+   "enunciado": "Lactante de 6 meses con síndrome de Down y soplo continuo en maquinaria. ¿Diagnóstico?",
+   "opciones": [
+    {
+     "t": "Conducto arterioso persistente",
+     "por": "Soplo continuo de Gibson."
+    },
+    {
+     "t": "Tetralogía de Fallot",
+     "por": "Da cianosis y soplo eyectivo."
+    },
+    {
+     "t": "Comunicación interauricular",
+     "por": "Da desdoblamiento fijo."
+    },
+    {
+     "t": "Estenosis aórtica congénita",
+     "por": "Da soplo sistólico aórtico."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "PCA: cortocircuito de izquierda a derecha (aorta a pulmonar); el componente sistólico solo aparece con hipertensión pulmonar.",
+   "fuente": "PPT Cardiopatías congénitas acianóticas (sem. 7), pág. 30-32"
+  },
+  {
+   "id": "cd-cc-civ",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "dif": 2,
+   "enunciado": "Niño de 3 años con soplo holosistólico IV/VI y frémito en borde esternal izquierdo, sin cianosis. ¿Qué es más probable?",
+   "opciones": [
+    {
+     "t": "CIV pequeña",
+     "por": "Frémito y soplo holosistólico intenso."
+    },
+    {
+     "t": "Comunicación interauricular",
+     "por": "Su soplo es eyectivo pulmonar."
+    },
+    {
+     "t": "Tetralogía de Fallot",
+     "por": "Daría cianosis."
+    },
+    {
+     "t": "Transposición de grandes arterias",
+     "por": "Daría cianosis neonatal."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La CIV es la cardiopatía congénita más frecuente del RN (20 %). Las pequeñas cierran solas en 75-80 % hacia los 10 años.",
+   "fuente": "PPT Cardiopatías congénitas acianóticas (sem. 7), pág. 6 y 19-23"
+  },
+  {
+   "id": "cd-cc-coart",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "dif": 2,
+   "enunciado": "Adolescente de 15 años con HTA refractaria en brazos y pulsos femorales débiles. EKG con HVI. ¿Qué sospechas?",
+   "opciones": [
+    {
+     "t": "Coartación aórtica",
+     "por": "HTA secundaria refractaria con pulsos femorales débiles."
+    },
+    {
+     "t": "HTA esencial",
+     "por": "No explica los pulsos femorales débiles."
+    },
+    {
+     "t": "Feocromocitoma",
+     "por": "Daría crisis paroxísticas."
+    },
+    {
+     "t": "Estenosis pulmonar",
+     "por": "Daría HVD."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Cardiopatías congénitas acianóticas (sem. 7), pág. 38-40"
+  },
+  {
+   "id": "cd-cc-tof",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "dif": 2,
+   "enunciado": "Niño de 4 años con cianosis, hipocratismo digital y que se pone en cuclillas al jugar. Rx: corazón en forma de bota con flujo pulmonar disminuido. ¿Diagnóstico?",
+   "opciones": [
+    {
+     "t": "Tetralogía de Fallot",
+     "por": "Corazón en zueco con oligohemia."
+    },
+    {
+     "t": "Transposición de grandes arterias",
+     "por": "Daría hiperflujo pulmonar y corazón ovoide."
+    },
+    {
+     "t": "Comunicación interauricular",
+     "por": "Es acianótica."
+    },
+    {
+     "t": "Coartación aórtica",
+     "por": "Es acianótica."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Fallot: obstrucción del tracto de salida del VD, CIV, aorta cabalgada e hipertrofia del VD. Es la cardiopatía cianótica más frecuente del adulto.",
+   "fuente": "PPT Cardiopatías congénitas cianóticas (sem. 7), pág. 9-11 y 15-16"
+  },
+  {
+   "id": "cd-cc-tga",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "dif": 2,
+   "enunciado": "Recién nacido con cianosis intensa desde las primeras horas, que no mejora con oxígeno, sin soplos. Rx: corazón ovoide con pedículo estrecho e hiperflujo pulmonar. ¿Qué das primero?",
+   "opciones": [
+    {
+     "t": "Prostaglandina E1",
+     "por": "Mantiene el ductus abierto para que se mezcle la sangre."
+    },
+    {
+     "t": "Indometacina IV",
+     "por": "Cierra el ductus y sería fatal."
+    },
+    {
+     "t": "Furosemida IV",
+     "por": "No resuelve la mezcla."
+    },
+    {
+     "t": "Propranolol oral",
+     "por": "No es el tratamiento."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "TGA: circulaciones en paralelo; solo es compatible con la vida si hay mezcla (CIA, CIV o ductus). Luego septostomía con balón y cirugía de cambio arterial.",
+   "fuente": "PPT Cardiopatías congénitas cianóticas (sem. 7), pág. 20-30"
+  },
+  {
+   "id": "cd-cc-c1",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "dif": 2,
+   "enunciado": "En relación con las cardiopatías congénitas, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La CIV es la más frecuente",
+     "por": "20 % del total."
+    },
+    {
+     "t": "La CIA predomina en varones",
+     "por": "Predomina en mujeres (2:1)."
+    },
+    {
+     "t": "La PCA se asocia a síndrome de Turner",
+     "por": "El PPT la asocia a síndrome de Down."
+    },
+    {
+     "t": "La TGA es acianótica",
+     "por": "Es cianótica."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Cardiopatías congénitas acianóticas (sem. 7), pág. 6, 9 y 30"
+  },
+  {
+   "id": "cd-cc-rc1",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Niño de 4 años con cianosis desde el primer año, disnea de esfuerzo e hipocratismo digital; se pone en cuclillas para descansar. Soplo sistólico eyectivo en borde esternal izquierdo y 2.° ruido único. Rx: corazón en forma de bota, oligohemia pulmonar. Saturación 75 %.\n\nPlantee el diagnóstico. Mencione sus 4 componentes anatómicos. ¿Por qué hay cianosis? ¿Qué hallazgos esperas en el EKG y cuál es el tratamiento?",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Tetralogía de Fallot.",
+     "w": 0.25
+    },
+    {
+     "t": "Componentes: estenosis subvalvular pulmonar, CIV, aorta cabalgada, hipertrofia del VD.",
+     "w": 0.75
+    },
+    {
+     "t": "Cianosis por cortocircuito de derecha a izquierda cuando la obstrucción pulmonar supera la resistencia sistémica.",
+     "w": 0.5
+    },
+    {
+     "t": "EKG: eje a la derecha, HVD, T negativa en precordiales derechas. Tratamiento: corrección quirúrgica total (cierre de CIV y liberación del tracto de salida del VD); paliativa con fístula sistémico-pulmonar.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "",
+   "fuente": "PPT Cardiopatías congénitas cianóticas (sem. 7), pág. 10-17",
+   "nota": "* Corregido: el PPT pone 'HVI + inversión de la onda T' en el EKG del Fallot; la hipertrofia es del ventrículo derecho (HVD), como muestra la descripción del EKG en la misma lámina."
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-cc-k1",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "f": "CIA: signo clave",
+   "b": "Desdoblamiento fijo del 2.° ruido; rSR' en V1.",
+   "fuente": "PPT Cardiopatías congénitas acianóticas (sem. 7), pág. 12-13"
+  },
+  {
+   "id": "cd-cc-k2",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "f": "PCA: soplo",
+   "b": "Continuo en maquinaria (Gibson). Asociada a síndrome de Down.",
+   "fuente": "PPT Cardiopatías congénitas acianóticas (sem. 7), pág. 30-31"
+  },
+  {
+   "id": "cd-cc-k3",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "f": "Tetralogía de Fallot: 4 componentes",
+   "b": "Estenosis pulmonar, CIV, aorta cabalgada, HVD. Rx en bota.",
+   "fuente": "PPT Cardiopatías congénitas cianóticas (sem. 7), pág. 10 y 15"
+  },
+  {
+   "id": "cd-cc-k4",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "f": "TGA: primera medida",
+   "b": "Prostaglandina E1 (mantener el ductus).",
+   "fuente": "PPT Cardiopatías congénitas cianóticas (sem. 7), pág. 28"
+  }
+ ]
+}

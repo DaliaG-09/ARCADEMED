@@ -1,0 +1,258 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-isq-img",
+   "area": "cardio",
+   "tema": "Cardiopatía isquémica",
+   "dif": 2,
+   "enunciado": "Varón de 52 años con dolor torácico subesternal opresivo y persistente, disnea y diaforesis. En las 2 semanas previas tuvo dolor similar al subir 7 escalones que cedía en 5 minutos con reposo. Este es su EKG. ¿Cuál es el diagnóstico?",
+   "opciones": [
+    {
+     "t": "IAM con ST elevado inferior",
+     "por": "Elevación del ST en II, III y aVF con cambios recíprocos."
+    },
+    {
+     "t": "Pericarditis aguda viral",
+     "por": "Daría ST elevado difuso con PR descendido."
+    },
+    {
+     "t": "Angina estable de esfuerzo",
+     "por": "El dolor persistente con ST elevado no es angina estable."
+    },
+    {
+     "t": "IAM con ST elevado lateral",
+     "por": "Las laterales son I, aVL, V5 y V6."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de la clase: STEMI inferior, con cambios recíprocos leves en V1-V2 y en I y aVL.",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4), pág. 5 y 36-37",
+   "img": "img/ekg/iamcsti.jpg"
+  },
+  {
+   "id": "cd-isq-ccs",
+   "area": "cardio",
+   "tema": "Cardiopatía isquémica",
+   "dif": 2,
+   "enunciado": "Varón de 60 años con angina que aparece al caminar 1 o 2 cuadras en llano o subir un piso a paso normal. ¿Qué clase canadiense (CCS) tiene?",
+   "opciones": [
+    {
+     "t": "Clase III",
+     "por": "Limitación marcada: 100-200 m en llano o un piso."
+    },
+    {
+     "t": "Clase I",
+     "por": "Solo con esfuerzos mucho mayores de lo habitual."
+    },
+    {
+     "t": "Clase II",
+     "por": "Limitación leve: caminar rápido, subir rápido, frío."
+    },
+    {
+     "t": "Clase IV",
+     "por": "Angina con cualquier esfuerzo o en reposo."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Clasificación canadiense de la angina: I a IV según el esfuerzo que la provoca.",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4), pág. 20",
+   "contexto": "Clasificación canadiense (CCS): gradúa la angina estable de I a IV según la actividad que la desencadena."
+  },
+  {
+   "id": "cd-isq-tip",
+   "area": "cardio",
+   "tema": "Cardiopatía isquémica",
+   "dif": 2,
+   "enunciado": "Mujer de 58 años con dolor retroesternal opresivo que aparece al hacer esfuerzo y cede con reposo, pero no cede con nitroglicerina. ¿Cómo se clasifica el dolor?",
+   "opciones": [
+    {
+     "t": "Angina atípica (probable)",
+     "por": "Cumple 2 de las 3 características."
+    },
+    {
+     "t": "Angina típica",
+     "por": "Requiere las 3 características."
+    },
+    {
+     "t": "Dolor torácico no cardíaco",
+     "por": "Cumple más de una característica."
+    },
+    {
+     "t": "Infarto agudo de miocardio",
+     "por": "Cede con reposo y no hay datos de necrosis."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Angina típica: 1) malestar retroesternal característico, 2) provocado por esfuerzo o estrés, 3) cede con reposo o nitroglicerina. Atípica: 2 de 3. No cardíaco: 0-1.",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4), pág. 20"
+  },
+  {
+   "id": "cd-isq-lesion",
+   "area": "cardio",
+   "tema": "Cardiopatía isquémica",
+   "dif": 2,
+   "enunciado": "Varón de 64 años con dolor torácico de 30 minutos. El EKG muestra elevación del segmento ST en V1 a V4. ¿Qué indica este hallazgo?",
+   "opciones": [
+    {
+     "t": "Lesión transmural",
+     "por": "El ST elevado indica lesión transmural."
+    },
+    {
+     "t": "Lesión subendocárdica",
+     "por": "Esta da descenso del ST."
+    },
+    {
+     "t": "Isquemia subendocárdica",
+     "por": "Da ondas T altas y picudas."
+    },
+    {
+     "t": "Necrosis antigua con onda Q",
+     "por": "Se ve como ondas Q de necrosis."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Isquemia: T (picuda subendocárdica, negativa subepicárdica). Lesión: ST (descenso subendocárdica, elevación subepicárdica). Necrosis: ondas Q.",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4), pág. 26-29"
+  },
+  {
+   "id": "cd-isq-tx",
+   "area": "cardio",
+   "tema": "Cardiopatía isquémica",
+   "dif": 2,
+   "enunciado": "Varón de 66 años con angina estable y FEVI conservada. ¿Qué combinación forma parte del tratamiento farmacológico?",
+   "opciones": [
+    {
+     "t": "Betabloqueador, AAS y estatina",
+     "por": "Antianginoso, antiagregante y estatina."
+    },
+    {
+     "t": "Solo nitroglicerina sublingual",
+     "por": "Es para el alivio, no el tratamiento completo."
+    },
+    {
+     "t": "Warfarina y digoxina",
+     "por": "No son el tratamiento de la angina estable."
+    },
+    {
+     "t": "Antibiótico y corticoide",
+     "por": "No tienen papel."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Antianginosos (betabloqueantes, calcioantagonistas, nitratos), antiagregantes (AAS, clopidogrel), estatinas, IECA/ARA II si hay disfunción, HTA o DM. Revascularización: angioplastia con stent o bypass en multivaso o disfunción severa.",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4), pág. 32"
+  },
+  {
+   "id": "cd-isq-gold",
+   "area": "cardio",
+   "tema": "Cardiopatía isquémica",
+   "dif": 2,
+   "enunciado": "Mujer de 63 años con angina refractaria pese a tratamiento óptimo. ¿Cuál es el estudio estándar de oro para valorar sus coronarias?",
+   "opciones": [
+    {
+     "t": "Coronariografía",
+     "por": "Estándar de oro en angina refractaria o SCA."
+    },
+    {
+     "t": "Prueba de esfuerzo",
+     "por": "Es útil en angina estable, no es el estándar."
+    },
+    {
+     "t": "Ecocardiograma",
+     "por": "Evalúa función y motilidad, no la anatomía coronaria."
+    },
+    {
+     "t": "Radiografía de tórax",
+     "por": "No evalúa las coronarias."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "AngioTC coronaria se usa en riesgo intermedio.",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4), pág. 30-31"
+  },
+  {
+   "id": "cd-isq-c1",
+   "area": "cardio",
+   "tema": "Cardiopatía isquémica",
+   "dif": 2,
+   "enunciado": "En relación con la cardiopatía coronaria isquémica, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La HTA sistólica es el principal factor modificable",
+     "por": "Le siguen el LDL elevado y los riesgos dietéticos."
+    },
+    {
+     "t": "El sustrato principal es la vasculitis coronaria",
+     "por": "Es la aterosclerosis coronaria."
+    },
+    {
+     "t": "Las mujeres premenopáusicas tienen más riesgo",
+     "por": "Los varones tienen más riesgo antes de la menopausia."
+    },
+    {
+     "t": "El subepicardio es el primero en sufrir isquemia",
+     "por": "El primero es el subendocardio."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Remodelado positivo (efecto Glagov): la placa crece hacia fuera manteniendo la luz al inicio.",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4), pág. 10, 12, 14, 18 y 26"
+  },
+  {
+   "id": "cd-isq-rc1",
+   "area": "cardio",
+   "tema": "Cardiopatía isquémica",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 58 años, hipertenso y fumador crónico, con dolor torácico opresivo de 40 minutos irradiado a brazo izquierdo y mandíbula, náuseas y diaforesis. Troponina I 4.8 ng/mL (VN <0.04), CK-MB 38 U/L. EKG: elevación del ST de 3 mm en V1 a V4.\n\nPlantee el diagnóstico y localización. Explique qué representa la elevación del ST y qué pasará si no se trata. Mencione las pruebas iniciales y 3 medidas de tratamiento.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "IAM con elevación del ST de cara anterior (V1-V4).",
+     "w": 0.5
+    },
+    {
+     "t": "ST elevado = lesión subepicárdica (transmural); si no se reperfunde evoluciona a necrosis con ondas Q.",
+     "w": 0.5
+    },
+    {
+     "t": "Pruebas: EKG seriado, troponina ultrasensible y CPK-MB, radiografía, glucosa, perfil lipídico, creatinina, ecocardiograma; coronariografía.",
+     "w": 0.5
+    },
+    {
+     "t": "Tratamiento (3): reperfusión (angioplastia primaria), antiagregación (AAS + clopidogrel), estatina, betabloqueador, nitratos para el dolor.",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "Basado en el primer caso del taller de EKG patológico.",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4), pág. 23, 28-29 y 31-32; PPT Taller EKG patológico (sem. 6), pág. 4"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-isq-k1",
+   "area": "cardio",
+   "tema": "Cardiopatía isquémica",
+   "f": "Isquemia, lesión y necrosis en el EKG",
+   "b": "Isquemia: onda T. Lesión: ST (↓ subendocárdica, ↑ transmural). Necrosis: onda Q.",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4), pág. 26-29"
+  },
+  {
+   "id": "cd-isq-k2",
+   "area": "cardio",
+   "tema": "Cardiopatía isquémica",
+   "f": "Angina típica: 3 características",
+   "b": "Dolor retroesternal característico, provocado por esfuerzo/estrés, cede con reposo o nitroglicerina.",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4), pág. 20"
+  },
+  {
+   "id": "cd-isq-k3",
+   "area": "cardio",
+   "tema": "Cardiopatía isquémica",
+   "f": "Estándar de oro en cardiopatía isquémica",
+   "b": "Coronariografía (angina refractaria o SCA).",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4), pág. 31"
+  }
+ ]
+}

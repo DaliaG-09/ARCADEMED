@@ -1,0 +1,266 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-ic-fevi",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "dif": 2,
+   "enunciado": "Varón de 68 años con disnea, ortopnea y edemas. Eco: FEVI de 45 %. ¿Cómo se clasifica su insuficiencia cardíaca?",
+   "opciones": [
+    {
+     "t": "Ligeramente reducida",
+     "por": "FEVI 41-49 %."
+    },
+    {
+     "t": "FE reducida",
+     "por": "FEVI ≤40 %."
+    },
+    {
+     "t": "FE preservada",
+     "por": "FEVI ≥50 %."
+    },
+    {
+     "t": "FE mejorada tras tratamiento",
+     "por": "Requiere recuperación tras tratamiento."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 15 y 25"
+  },
+  {
+   "id": "cd-ic-nyha",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "dif": 2,
+   "enunciado": "Mujer de 72 años con IC que está cómoda en reposo pero se fatiga al caminar unos pocos metros en su casa. ¿Qué clase NYHA tiene?",
+   "opciones": [
+    {
+     "t": "Clase III",
+     "por": "Marcada limitación: actividad menor que la ordinaria."
+    },
+    {
+     "t": "Clase I",
+     "por": "Sin limitación."
+    },
+    {
+     "t": "Clase II",
+     "por": "Ligera limitación con actividad ordinaria."
+    },
+    {
+     "t": "Clase IV",
+     "por": "Síntomas en reposo."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 17",
+   "contexto": "NYHA: clasificación funcional de la insuficiencia cardíaca de I a IV según la limitación para la actividad física."
+  },
+  {
+   "id": "cd-ic-pil",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "dif": 2,
+   "enunciado": "Varón de 65 años con IC con FEVI de 30 %, estable. ¿Cuáles son los 4 pilares que reducen la mortalidad?",
+   "opciones": [
+    {
+     "t": "ARNI, betabloqueador, ARM e iSGLT2",
+     "por": "Sacubitrilo/valsartán, BB, espironolactona y dapagliflozina."
+    },
+    {
+     "t": "Furosemida, digoxina, nitratos e hidralazina",
+     "por": "La furosemida no reduce la mortalidad."
+    },
+    {
+     "t": "Amlodipino, verapamilo, AINE y furosemida",
+     "por": "El verapamilo y los AINE empeoran la IC."
+    },
+    {
+     "t": "Solo diuréticos y restricción de sal",
+     "por": "Controlan síntomas, no la mortalidad."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Cuatro pilares de la IC-FEr: iSGLT2 (dapagliflozina, empagliflozina), ARNI (sacubitrilo/valsartán), betabloqueadores (bisoprolol, carvedilol, metoprolol succinato) y ARM (espironolactona, eplerenona).",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 29"
+  },
+  {
+   "id": "cd-ic-dapa",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "dif": 2,
+   "enunciado": "Mujer de 60 años con IC-FEr y sin diabetes. ¿Está indicada la dapagliflozina?",
+   "opciones": [
+    {
+     "t": "Sí, con o sin diabetes",
+     "por": "Reduce mortalidad y hospitalizaciones en ambos casos."
+    },
+    {
+     "t": "No, solo en diabéticos",
+     "por": "Es una afirmación falsa del caso del PPT."
+    },
+    {
+     "t": "Solo si la FEVI es ≥50 %",
+     "por": "En IC-FEr está indicada."
+    },
+    {
+     "t": "Solo si tiene ERC terminal",
+     "por": "No es el criterio."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es una de las afirmaciones del caso de la clase.",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 29 y 35"
+  },
+  {
+   "id": "cd-ic-stev",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "dif": 2,
+   "enunciado": "Varón de 70 años con IC aguda, extremidades frías, oliguria y crépitos con ortopnea. ¿Qué perfil de Stevenson tiene?",
+   "opciones": [
+    {
+     "t": "Frío y húmedo (C)",
+     "por": "Hipoperfusión + congestión."
+    },
+    {
+     "t": "Caliente y seco (A)",
+     "por": "Sin congestión ni hipoperfusión."
+    },
+    {
+     "t": "Caliente y húmedo (B)",
+     "por": "Congestión sin hipoperfusión."
+    },
+    {
+     "t": "Frío y seco (L)",
+     "por": "Hipoperfusión sin congestión."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Perfil C: inotrópicos (dobutamina), vasopresores si hay hipotensión y diuréticos.",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 19",
+   "contexto": "Clasificación de Stevenson: ordena la IC aguda en 4 perfiles según congestión (seco o húmedo) e hipoperfusión (caliente o frío) para guiar el tratamiento."
+  },
+  {
+   "id": "cd-ic-dai",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "dif": 2,
+   "enunciado": "Mujer de 58 años con IC-FEr, FEVI 30 %, QRS de 150 ms con morfología de BRI y síntomas pese a tratamiento óptimo. ¿Qué terapia de dispositivo consideras?",
+   "opciones": [
+    {
+     "t": "Resincronización cardíaca",
+     "por": "FEVI ≤35 %, QRS ≥130 ms con BRI, sintomática."
+    },
+    {
+     "t": "Marcapaso unicameral",
+     "por": "No resincroniza los ventrículos."
+    },
+    {
+     "t": "Balón de contrapulsación permanente",
+     "por": "Es temporal en shock."
+    },
+    {
+     "t": "Ningún dispositivo",
+     "por": "Cumple criterios de TRC."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "DAI: FEVI ≤35 %, NYHA II-III, ritmo sinusal, expectativa de vida >1 año.",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 32"
+  },
+  {
+   "id": "cd-ic-c1",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "dif": 2,
+   "enunciado": "En relación con la insuficiencia cardíaca, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "El R3 puede sugerir disfunción sistólica severa",
+     "por": "Es una afirmación verdadera del caso del PPT."
+    },
+    {
+     "t": "El eco no es necesario para el diagnóstico",
+     "por": "El ecocardiograma es el estándar de oro."
+    },
+    {
+     "t": "Los diuréticos reducen la mortalidad",
+     "por": "Solo controlan la congestión."
+    },
+    {
+     "t": "Sacubitrilo/valsartán reduce la mortalidad en IC-FEp",
+     "por": "Es una afirmación falsa del caso del PPT."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "El hierro IV (carboximaltosa) mejora la capacidad funcional en déficit de hierro (ferritina <100, o 100-299 con saturación <20 %).",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 26, 30 y 35"
+  },
+  {
+   "id": "cd-ic-rc1",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 68 años con hipertensión y diabetes, con disnea progresiva de esfuerzo, ortopnea y edema de miembros inferiores. Examen: ingurgitación yugular, estertores bibasales y hepatomegalia. Eco: FEVI 35 %. BNP 720 pg/mL.\n\nClasifique la insuficiencia cardíaca por FEVI. ¿Qué clase NYHA es más probable? Mencione los 4 grupos farmacológicos que reducen la mortalidad y el papel de los diuréticos.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "IC con FE reducida (FEVI ≤40 %), con congestión izquierda y derecha.",
+     "w": 0.5
+    },
+    {
+     "t": "NYHA probablemente III (síntomas con actividad menor que la ordinaria, ortopnea).",
+     "w": 0.25
+    },
+    {
+     "t": "4 pilares: ARNI (sacubitrilo/valsartán), betabloqueador, ARM (espironolactona) e iSGLT2 (dapagliflozina), con o sin DM.",
+     "w": 1.0
+    },
+    {
+     "t": "Diuréticos de asa (furosemida) para la congestión: alivian síntomas, no reducen mortalidad.",
+     "w": 0.25
+    }
+   ],
+   "explicacion": "Es el caso de la clase.",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 15, 17, 29-30 y 35"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-ic-k1",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "f": "IC por FEVI",
+   "b": "Reducida ≤40 %; ligeramente reducida 41-49 %; preservada ≥50 %.",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 15"
+  },
+  {
+   "id": "cd-ic-k2",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "f": "4 pilares de la IC-FEr",
+   "b": "ARNI, betabloqueador, ARM e iSGLT2.",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 29"
+  },
+  {
+   "id": "cd-ic-k3",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "f": "Estándar de oro en IC",
+   "b": "Ecocardiografía.",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 26"
+  },
+  {
+   "id": "cd-ic-k4",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "f": "Criterios de TRC",
+   "b": "FEVI ≤35 %, QRS ≥130 ms con BRI, síntomas pese a tratamiento óptimo.",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 32"
+  }
+ ]
+}

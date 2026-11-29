@@ -1,0 +1,264 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-val-ea",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "dif": 2,
+   "enunciado": "Varón de 75 años con angina, síncope de esfuerzo y disnea. Soplo sistólico rudo romboidal en 2.° espacio intercostal derecho irradiado a cuello, con pulso parvus. ¿Diagnóstico?",
+   "opciones": [
+    {
+     "t": "Estenosis aórtica",
+     "por": "Angina, síncope y disnea con soplo eyectivo aórtico."
+    },
+    {
+     "t": "Insuficiencia mitral",
+     "por": "Daría soplo holosistólico irradiado a axila."
+    },
+    {
+     "t": "Estenosis mitral",
+     "por": "Daría soplo diastólico con chasquido de apertura."
+    },
+    {
+     "t": "Insuficiencia aórtica",
+     "por": "Daría soplo diastólico."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La EA es la valvulopatía primaria más frecuente que requiere cirugía o TAVI. Sin tratamiento el paciente sintomático fallece en 2-5 años.",
+   "fuente": "PPT Valvulopatía aórtica y mitral (sem. 6), pág. 15-17"
+  },
+  {
+   "id": "cd-val-im",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "dif": 2,
+   "enunciado": "Mujer de 60 años con disnea progresiva. Soplo holosistólico de alta frecuencia en ápex, irradiado a la axila, con frémito. ¿Qué valvulopatía es?",
+   "opciones": [
+    {
+     "t": "Insuficiencia mitral",
+     "por": "Soplo holosistólico irradiado a axila."
+    },
+    {
+     "t": "Estenosis aórtica",
+     "por": "Su soplo es eyectivo y se irradia a cuello."
+    },
+    {
+     "t": "Estenosis tricuspídea",
+     "por": "Su soplo es diastólico paraesternal."
+    },
+    {
+     "t": "Insuficiencia pulmonar",
+     "por": "Su soplo es diastólico en foco pulmonar."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "IM aguda isquémica: rotura de músculo papilar. Crónica: prolapso (Barlow), calcificación anular, funcional en miocardiopatía dilatada.",
+   "fuente": "PPT Valvulopatía aórtica y mitral (sem. 6), pág. 26-28"
+  },
+  {
+   "id": "cd-val-em",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "dif": 2,
+   "enunciado": "Mujer de 38 años con antecedente de fiebre reumática, disnea, hemoptisis y pómulos rojizos. Soplo diastólico con chasquido de apertura y FA en el EKG. ¿Diagnóstico?",
+   "opciones": [
+    {
+     "t": "Estenosis mitral",
+     "por": "La mayoría es reumática, 2/3 son mujeres."
+    },
+    {
+     "t": "Insuficiencia aórtica",
+     "por": "No da chasquido de apertura ni facies mitral."
+    },
+    {
+     "t": "Estenosis aórtica",
+     "por": "El soplo sería sistólico."
+    },
+    {
+     "t": "Prolapso de válvula mitral",
+     "por": "Daría clic mesosistólico."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Cuanto más cerca está el chasquido del 2.° ruido, más grave es la estenosis. EKG: P mitral (en M) y FA.",
+   "fuente": "PPT Valvulopatía aórtica y mitral (sem. 6), pág. 33-37"
+  },
+  {
+   "id": "cd-val-ia",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "dif": 2,
+   "enunciado": "Varón de 50 años con insuficiencia aórtica severa que ya tiene disnea de esfuerzo. Su FEVI es normal. ¿Qué indicas?",
+   "opciones": [
+    {
+     "t": "Cirugía valvular",
+     "por": "Indicada en sintomáticos, sin importar la función del VI."
+    },
+    {
+     "t": "Solo observación",
+     "por": "Tiene síntomas."
+    },
+    {
+     "t": "Betabloqueador como única medida",
+     "por": "No reemplaza la cirugía."
+    },
+    {
+     "t": "Valvuloplastia con balón",
+     "por": "No se usa en IA."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "IECA o dihidropiridinas pueden mejorar síntomas; tras la cirugía, IECA/ARA II y BB si persiste IC o HTA.",
+   "fuente": "PPT Valvulopatía aórtica y mitral (sem. 6), pág. 12"
+  },
+  {
+   "id": "cd-val-it",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "dif": 2,
+   "enunciado": "Varón de 66 años con valvulopatía mitral, ingurgitación yugular con onda v prominente, hepatomegalia pulsátil y soplo holosistólico que aumenta con la inspiración. ¿Qué tiene?",
+   "opciones": [
+    {
+     "t": "Insuficiencia tricuspídea",
+     "por": "Soplo que aumenta con la inspiración (Rivero Carvallo)."
+    },
+    {
+     "t": "Insuficiencia mitral aislada",
+     "por": "Su soplo no aumenta con la inspiración."
+    },
+    {
+     "t": "Estenosis aórtica",
+     "por": "Soplo eyectivo aórtico."
+    },
+    {
+     "t": "Pericarditis constrictiva",
+     "por": "No da soplo holosistólico."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "El 90 % de la IT es secundaria a dilatación del VD, muchas veces por valvulopatía izquierda.",
+   "fuente": "PPT Valvulopatía tricuspídea y pulmonar (sem. 6), pág. 8-10"
+  },
+  {
+   "id": "cd-val-ep",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "dif": 2,
+   "enunciado": "Niño de 8 años asintomático con soplo sistólico eyectivo en foco pulmonar, frémito y desdoblamiento del 2.° ruido. EKG con hipertrofia del VD. ¿Cuál es el tratamiento si es grave?",
+   "opciones": [
+    {
+     "t": "Valvuloplastia con balón",
+     "por": "Es el tratamiento de la estenosis pulmonar."
+    },
+    {
+     "t": "Anticoagulación crónica",
+     "por": "No trata la obstrucción."
+    },
+    {
+     "t": "Digoxina",
+     "por": "No es el tratamiento."
+    },
+    {
+     "t": "Prostaglandina E1",
+     "por": "Se usa en cardiopatías ductus-dependientes."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La estenosis pulmonar suele ser congénita; el eco es el estudio de elección.",
+   "fuente": "PPT Valvulopatía tricuspídea y pulmonar (sem. 6), pág. 31-32 y 41"
+  },
+  {
+   "id": "cd-val-c1",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "dif": 2,
+   "enunciado": "En relación con las valvulopatías, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La IM es la segunda valvulopatía más frecuente",
+     "por": "Así lo indica el PPT."
+    },
+    {
+     "t": "La EM es sobre todo degenerativa",
+     "por": "Es sobre todo reumática."
+    },
+    {
+     "t": "La EA congénita más frecuente es la tricúspide",
+     "por": "Es la válvula bicúspide."
+    },
+    {
+     "t": "La hipertensión pulmonar casi nunca causa IP",
+     "por": "Es la causa más frecuente de IP."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Valvulopatía aórtica y mitral (sem. 6), pág. 15 y 24; PPT Valvulopatía tricuspídea y pulmonar (sem. 6), pág. 34"
+  },
+  {
+   "id": "cd-val-rc1",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 76 años con disnea de esfuerzo, angina y un episodio de síncope al subir escaleras. Examen: pulso parvus, soplo sistólico eyectivo III/VI romboidal en 2.° espacio intercostal derecho irradiado a carótidas, 2.° ruido disminuido y 4.° ruido.\n\nPlantee el diagnóstico. ¿Cuál es la etiología más probable a su edad? ¿Qué estudio confirma y qué mide? ¿Cuál es el pronóstico sin tratamiento y la conducta?",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Estenosis aórtica severa sintomática (tríada: angina, síncope, disnea).",
+     "w": 0.5
+    },
+    {
+     "t": "Etiología: calcificación degenerativa (en jóvenes, válvula bicúspide congénita; también reumática).",
+     "w": 0.25
+    },
+    {
+     "t": "Ecocardiograma: gradiente medio, velocidad transvalvular máxima, área valvular, calcificación y función del VI.",
+     "w": 0.5
+    },
+    {
+     "t": "Sin tratamiento fallece en 2-5 años; reemplazo valvular quirúrgico o TAVI según riesgo.",
+     "w": 0.75
+    }
+   ],
+   "explicacion": "",
+   "fuente": "PPT Valvulopatía aórtica y mitral (sem. 6), pág. 15-19"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-val-k1",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "f": "Estenosis aórtica: tríada",
+   "b": "Angina, síncope, disnea. Soplo sistólico eyectivo en 2.° EID irradiado al cuello; pulso parvus.",
+   "fuente": "PPT Valvulopatía aórtica y mitral (sem. 6), pág. 16-17"
+  },
+  {
+   "id": "cd-val-k2",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "f": "Insuficiencia mitral: soplo",
+   "b": "Holosistólico apical irradiado a axila.",
+   "fuente": "PPT Valvulopatía aórtica y mitral (sem. 6), pág. 28"
+  },
+  {
+   "id": "cd-val-k3",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "f": "Estenosis mitral: claves",
+   "b": "Reumática, mujeres, soplo diastólico con chasquido de apertura, P mitral y FA.",
+   "fuente": "PPT Valvulopatía aórtica y mitral (sem. 6), pág. 33-36"
+  },
+  {
+   "id": "cd-val-k4",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "f": "Signo de Rivero Carvallo",
+   "b": "Los soplos derechos (tricuspídeos) aumentan con la inspiración.",
+   "fuente": "PPT Valvulopatía tricuspídea y pulmonar (sem. 6), pág. 10 y 16"
+  }
+ ]
+}

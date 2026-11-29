@@ -1,0 +1,298 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-bra-bav1",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "Varón de 66 años asintomático. En su tira de ritmo cada P va seguida de QRS y el PR mide 0.28 s de forma constante. ¿Qué tiene?",
+   "opciones": [
+    {
+     "t": "Bloqueo AV de primer grado",
+     "por": "PR >0.20 s constante; toda P conduce."
+    },
+    {
+     "t": "Mobitz I (Wenckebach)",
+     "por": "El PR se alarga progresivamente hasta una P bloqueada."
+    },
+    {
+     "t": "Mobitz II con PR fijo y P bloqueadas",
+     "por": "Hay P que no conducen con PR constante."
+    },
+    {
+     "t": "Bloqueo AV completo",
+     "por": "No hay relación entre P y QRS."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "BAV I: retraso en el nodo AV; suele ser asintomático.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 8; PPT Taller aplicativo de arritmias (sem. 6), pág. 13",
+   "img": "img/ekg/bav1.jpg"
+  },
+  {
+   "id": "cd-bra-mob1",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "Mujer de 70 años con mareos. En la tira de ritmo el PR se alarga en cada latido hasta que una P no se conduce, y luego el ciclo se repite. ¿Cuál es el diagnóstico?",
+   "opciones": [
+    {
+     "t": "BAV de segundo grado Mobitz I",
+     "por": "Fenómeno de Wenckebach: PR progresivo hasta la P bloqueada."
+    },
+    {
+     "t": "BAV de segundo grado Mobitz II",
+     "por": "El PR es constante antes de la P bloqueada."
+    },
+    {
+     "t": "BAV de primer grado",
+     "por": "Todas las P conducen."
+    },
+    {
+     "t": "Fibrilación auricular",
+     "por": "No hay P organizadas."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Mobitz I: la primera P conducida tras la bloqueada tiene el PR más corto del ciclo.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 9-10; PPT Taller aplicativo de arritmias (sem. 6), pág. 14",
+   "img": "img/ekg/mobitz1.jpg"
+  },
+  {
+   "id": "cd-bra-mob2",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "Varón de 72 años con síncope. En el trazado aparecen ondas P bloqueadas de forma súbita, con PR constante en los latidos conducidos. ¿Qué tiene y qué riesgo implica?",
+   "opciones": [
+    {
+     "t": "Mobitz II; riesgo de BAV completo",
+     "por": "PR constante con P que no conducen."
+    },
+    {
+     "t": "Mobitz I; es benigno y no progresa",
+     "por": "El PR no se alarga progresivamente."
+    },
+    {
+     "t": "BAV de primer grado sin riesgo",
+     "por": "Hay P que no conducen."
+    },
+    {
+     "t": "Bradicardia sinusal fisiológica",
+     "por": "Hay P sin QRS."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Mobitz II: relación P:QRS 3:1, 4:1. Puede progresar a bloqueo AV completo.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 11; PPT Taller aplicativo de arritmias (sem. 6), pág. 15",
+   "img": "img/ekg/mobitz2.jpg"
+  },
+  {
+   "id": "cd-bra-bav3",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "Mujer de 80 años con FC de 38 lpm y mareos. En el trazado las P y los QRS van cada uno a su ritmo, sin relación entre sí. ¿Diagnóstico?",
+   "opciones": [
+    {
+     "t": "Bloqueo AV de tercer grado",
+     "por": "Disociación AV: ninguna P conduce."
+    },
+    {
+     "t": "BAV de primer grado",
+     "por": "Todas las P conducen con PR largo."
+    },
+    {
+     "t": "Mobitz I",
+     "por": "El PR se alarga hasta bloquear."
+    },
+    {
+     "t": "Ritmo sinusal con extrasístoles",
+     "por": "Habría relación P-QRS."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "BAV completo: los ventrículos laten por un ritmo de escape. El PR cambia de forma desordenada.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 12-13 y 30; PPT Taller aplicativo de arritmias (sem. 6), pág. 16",
+   "img": "img/ekg/bav3.jpg"
+  },
+  {
+   "id": "cd-bra-brd",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "Varón de 55 años con EKG de control. QRS de 130 ms, rSR' en V1 y onda S ancha en DI y V6. ¿Qué trastorno es?",
+   "opciones": [
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "QRS ≥120 ms, rSR' en V1-V2, S ancha en DI y V6."
+    },
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "Daría QS o rS en V1 y R mellada en V6."
+    },
+    {
+     "t": "Hemibloqueo anterior izquierdo",
+     "por": "No ensancha el QRS."
+    },
+    {
+     "t": "Hipertrofia ventricular izquierda",
+     "por": "No da rSR' en V1."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Consejo del PPT: QRS positivo en V1 con onda S en DI y V6 orienta a BRD.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 16 y 19",
+   "img": "img/ekg/brd.jpg"
+  },
+  {
+   "id": "cd-bra-bri",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "Mujer de 68 años con dolor torácico agudo. Su EKG muestra QRS de 140 ms, QS en V1 y R mellada sin Q en V6, con ST y T opuestos al QRS. ¿Qué es y qué debes descartar?",
+   "opciones": [
+    {
+     "t": "BRI; descartar infarto agudo",
+     "por": "Un BRI en contexto agudo obliga a descartar infarto."
+    },
+    {
+     "t": "Bloqueo de rama derecha; es benigno",
+     "por": "La morfología es de rama izquierda."
+    },
+    {
+     "t": "Hemibloqueo posterior; observar",
+     "por": "El QRS es ancho y la morfología es de BRI."
+    },
+    {
+     "t": "Pericarditis; dar AINE",
+     "por": "No es el patrón de pericarditis."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "BRI: QRS >120 ms, QS o rS en V1, R mellada sin Q en I, aVL, V5-V6, ST-T opuestos al QRS. Se asocia a daño miocárdico significativo.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 20-22",
+   "img": "img/ekg/bri.jpg"
+  },
+  {
+   "id": "cd-bra-hba",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "Mujer de 60 años con este EKG: ritmo sinusal 79 lpm, PR 0.14 s, QRS 0.08 s, eje −75°, qR en I y aVL, rS en II, III y aVF. ¿Qué trastorno de conducción tiene?",
+   "opciones": [
+    {
+     "t": "Hemibloqueo anterior izquierdo",
+     "por": "Eje izquierdo marcado sin QRS ancho, qR en laterales y rS en inferiores."
+    },
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "El QRS mediría ≥120 ms."
+    },
+    {
+     "t": "Hemibloqueo posterior izquierdo",
+     "por": "Daría eje derecho, rS en I-aVL y qR en inferiores."
+    },
+    {
+     "t": "Bloqueo AV de primer grado",
+     "por": "El PR es normal."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el EKG del caso del PPT (bloqueo fascicular anterior izquierdo).",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 25 y 31-32",
+   "nota": "* Corregido: el PPT dice que el hemibloqueo posterior tiene 'desviación del eje a la izquierda (120° o más)'; el eje es a la derecha (+120°). Y en el anterior, la desviación es de −45° o más.",
+   "img": "img/ekg/hba.jpg"
+  },
+  {
+   "id": "cd-bra-trat",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "Varón de 78 años con bradicardia de 35 lpm, hipotensión y mareo, sin riesgo inmediato de asistolia. ¿Qué das primero?",
+   "opciones": [
+    {
+     "t": "Atropina IV",
+     "por": "Bradicardia con hipotensión y FC <40: atropina."
+    },
+    {
+     "t": "Adenosina IV",
+     "por": "Es para taquicardias por reentrada."
+    },
+    {
+     "t": "Amiodarona IV",
+     "por": "Empeora la bradicardia."
+    },
+    {
+     "t": "Observar sin tratamiento",
+     "por": "Tiene signos de mala tolerancia."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Algoritmo: si hay riesgo de asistolia o shock, atropina 0.5-1 mg, estimulación percutánea o dopamina y considerar estimulación transvenosa.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 43"
+  },
+  {
+   "id": "cd-bra-c1",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "En relación con las bradiarritmias, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La disfunción sinusal es causa frecuente de marcapaso",
+     "por": "Es una de las principales causas de implante."
+    },
+    {
+     "t": "La bradicardia sinusal siempre es patológica",
+     "por": "Es fisiológica en deportistas y durante el sueño."
+    },
+    {
+     "t": "Las pausas sinusales de 1 s indican marcapaso",
+     "por": "Las de ≥3 s en sintomáticos lo justifican."
+    },
+    {
+     "t": "La incompetencia cronotrópica es FC >100 en reposo",
+     "por": "Es no alcanzar el 80 % de la FC máxima esperada en esfuerzo."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Disfunción del nodo sinusal: bradicardia persistente, pausas, bloqueo sinoauricular, incompetencia cronotrópica, síndrome bradi-taqui.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 38-42"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-bra-k1",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "f": "BAV I, Mobitz I, Mobitz II, BAV III",
+   "b": "I: PR >0.20 fijo. Mobitz I: PR se alarga hasta bloquear. Mobitz II: P bloqueadas con PR fijo. III: disociación AV.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 8-13"
+  },
+  {
+   "id": "cd-bra-k2",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "f": "Bloqueo de rama derecha",
+   "b": "QRS ≥120 ms, rSR' en V1-V2, S ancha en DI y V6.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 16"
+  },
+  {
+   "id": "cd-bra-k3",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "f": "Bloqueo de rama izquierda",
+   "b": "QRS >120 ms, QS/rS en V1, R mellada sin Q en V6, ST-T opuestos. En contexto agudo: descartar IMA.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 20-21"
+  },
+  {
+   "id": "cd-bra-k4",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "f": "Hemibloqueos",
+   "b": "Anterior: eje ≤−45°, qR en I-aVL, rS en inferiores. Posterior: eje ≥+120°, rS en I-aVL, qR en inferiores. QRS no ancho.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 25-26 (corregido)"
+  }
+ ]
+}

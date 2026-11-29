@@ -1,0 +1,162 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-sh-def",
+   "area": "cardio",
+   "tema": "Shock cardiogénico",
+   "dif": 2,
+   "enunciado": "Varón de 64 años con IAM anterior extenso, PAS de 82 mmHg por más de 30 minutos, extremidades frías, oliguria de 20 mL/h y estertores. ¿Qué tiene?",
+   "opciones": [
+    {
+     "t": "Shock cardiogénico",
+     "por": "Bajo gasto con hipoperfusión: PAS ≤90 >30 min y diuresis ≤30 mL/h."
+    },
+    {
+     "t": "Shock séptico",
+     "por": "No hay foco infeccioso y hay congestión pulmonar."
+    },
+    {
+     "t": "Shock hipovolémico",
+     "por": "Tendría yugulares planas y sin estertores."
+    },
+    {
+     "t": "IC crónica compensada",
+     "por": "Tiene hipotensión e hipoperfusión."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "El shock cardiogénico es la principal causa de muerte en el IAM. Lo desarrolla el 5-8 % de los IAMCEST.",
+   "fuente": "PPT Shock cardiogénico (sem. 6), pág. 7 y 19"
+  },
+  {
+   "id": "cd-sh-tx",
+   "area": "cardio",
+   "tema": "Shock cardiogénico",
+   "dif": 2,
+   "enunciado": "Mujer de 70 años en shock cardiogénico con hipotensión (PAM <65 mmHg) y resistencias periféricas bajas. Según el algoritmo del PPT, ¿qué vasoactivo inicias?",
+   "opciones": [
+    {
+     "t": "Noradrenalina",
+     "por": "Shock hipotensivo: vasopresor con noradrenalina."
+    },
+    {
+     "t": "Nitroprusiato",
+     "por": "Baja aún más la presión."
+    },
+    {
+     "t": "Furosemida sola",
+     "por": "No corrige la hipotensión."
+    },
+    {
+     "t": "Betabloqueador",
+     "por": "Está contraindicado en shock."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Si el gasto sigue bajo: añadir inotrópico (dobutamina o milrinona). Shock normotensivo con bajo gasto: inotrópico primero.",
+   "fuente": "PPT Shock cardiogénico (sem. 6), pág. 14 y 16"
+  },
+  {
+   "id": "cd-sh-dob",
+   "area": "cardio",
+   "tema": "Shock cardiogénico",
+   "dif": 2,
+   "enunciado": "Varón de 60 años en shock cardiogénico ya con noradrenalina, con PA recuperada pero bajo gasto persistente. ¿Qué fármaco añades?",
+   "opciones": [
+    {
+     "t": "Dobutamina",
+     "por": "Inotrópico positivo (β1), 2-20 µg/kg/min."
+    },
+    {
+     "t": "Fenilefrina",
+     "por": "Es un vasoconstrictor puro."
+    },
+    {
+     "t": "Esmolol",
+     "por": "Es un betabloqueador."
+    },
+    {
+     "t": "Adenosina",
+     "por": "Es antiarrítmico para TSV."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Dobutamina 2-20 µg/kg/min; milrinona 0.375-0.75; levosimendán 0.05-0.2; noradrenalina 0.2-1 µg/kg/min.",
+   "fuente": "PPT Shock cardiogénico (sem. 6), pág. 16"
+  },
+  {
+   "id": "cd-sh-caus",
+   "area": "cardio",
+   "tema": "Shock cardiogénico",
+   "dif": 2,
+   "enunciado": "Mujer de 52 años operada de prolapso mitral con regurgitación severa. Tras la extubación presenta edema agudo de pulmón, hipoperfusión severa y cambios en el EKG. ¿Qué diagnóstico planteas?",
+   "opciones": [
+    {
+     "t": "Shock cardiogénico",
+     "por": "Edema pulmonar con hipoperfusión tras cirugía cardíaca."
+    },
+    {
+     "t": "Neumonía nosocomial",
+     "por": "No explica la hipoperfusión aguda."
+    },
+    {
+     "t": "Crisis de ansiedad posquirúrgica",
+     "por": "Hay hipoperfusión severa."
+    },
+    {
+     "t": "TEP masivo sin congestión",
+     "por": "Tiene edema pulmonar."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el caso de la clase. Causas de shock cardiogénico: isquemia aguda, defecto mecánico (IM aguda, rotura de pared, taponamiento), falla contráctil, TEP, falla del VD, disección aórtica.",
+   "fuente": "PPT Shock cardiogénico (sem. 6), pág. 3 y 8"
+  },
+  {
+   "id": "cd-sh-c1",
+   "area": "cardio",
+   "tema": "Shock cardiogénico",
+   "dif": 2,
+   "enunciado": "En relación con el shock cardiogénico, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "Tiene una mortalidad cercana al 80 %",
+     "por": "Aun con tratamiento óptimo."
+    },
+    {
+     "t": "Es más frecuente en varones jóvenes",
+     "por": "Es más frecuente en mayores, diabéticos y mujeres."
+    },
+    {
+     "t": "Su incidencia está aumentando",
+     "por": "Disminuye por la angioplastia primaria."
+    },
+    {
+     "t": "El lactato no se mide",
+     "por": "El lactato es parte de la evaluación."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Evaluación: hemograma, metabólico, gases, lactato, BNP, enzimas, Rx, EKG, eco y coronariografía.",
+   "fuente": "PPT Shock cardiogénico (sem. 6), pág. 9, 11 y 19"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-sh-k1",
+   "area": "cardio",
+   "tema": "Shock cardiogénico",
+   "f": "Criterios clínicos de shock cardiogénico",
+   "b": "PAS ≤90 >30 min o soporte para mantenerla, diuresis ≤30 mL/h o extremidades frías.",
+   "fuente": "PPT Shock cardiogénico (sem. 6), pág. 7"
+  },
+  {
+   "id": "cd-sh-k2",
+   "area": "cardio",
+   "tema": "Shock cardiogénico",
+   "f": "Vasoactivos en shock cardiogénico",
+   "b": "Hipotensión: noradrenalina. Bajo gasto: dobutamina o milrinona.",
+   "fuente": "PPT Shock cardiogénico (sem. 6), pág. 14 y 16"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "preguntas": [
+  {
+   "id": "cd-mc-mch",
+   "area": "cardio",
+   "tema": "Miocardiopatías",
+   "dif": 2,
+   "enunciado": "Varón de 22 años, deportista, con síncope durante el ejercicio y soplo meso-telesistólico en borde esternal izquierdo. Eco: septo de 18 mm. Su padre murió súbitamente joven. ¿Diagnóstico?",
+   "opciones": [
+    {
+     "t": "Miocardiopatía hipertrófica",
+     "por": "Pared del VI ≥15 mm sin causa de carga, hereditaria."
+    },
+    {
+     "t": "Corazón de atleta fisiológico",
+     "por": "El septo ≥15 mm con síncope y antecedente familiar no es fisiológico."
+    },
+    {
+     "t": "Miocardiopatía dilatada",
+     "por": "Daría VI dilatado con FEVI baja."
+    },
+    {
+     "t": "Estenosis aórtica",
+     "por": "No explica la hipertrofia septal familiar."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "MCH: autosómica dominante, 1/500. Hipertrofia septal asimétrica en 70 %. Muerte súbita 1-2 %.",
+   "fuente": "PPT Miocardiopatía hipertrófica (sem. 7), pág. 12-17"
+  },
+  {
+   "id": "cd-mc-hvi",
+   "area": "cardio",
+   "tema": "Miocardiopatías",
+   "dif": 2,
+   "enunciado": "Varón de 65 años hipertenso con este EKG: ondas R altas en V5-V6 y S profundas en V1-V2, con descenso del ST en laterales. ¿Qué tiene?",
+   "opciones": [
+    {
+     "t": "Hipertrofia ventricular izquierda",
+     "por": "R alta en V5-V6 y S profunda en V1-V2."
+    },
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "Daría rSR' en V1."
+    },
+    {
+     "t": "Hipertrofia ventricular derecha",
+     "por": "Daría R alta en V1."
+    },
+    {
+     "t": "Pericarditis",
+     "por": "Daría ST elevado difuso."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el EKG del caso de la clase.",
+   "fuente": "PPT Miocardiopatía hipertrófica (sem. 7), pág. 24-25",
+   "img": "img/ekg/hvi.jpg"
+  },
+  {
+   "id": "cd-mc-mcd",
+   "area": "cardio",
+   "tema": "Miocardiopatías",
+   "dif": 2,
+   "enunciado": "Mujer de 30 años que, al mes de dar a luz, presenta disnea y edemas. Eco: VI dilatado con FEVI de 30 %, sin enfermedad coronaria. ¿Qué tiene?",
+   "opciones": [
+    {
+     "t": "Miocardiopatía periparto",
+     "por": "Dilatación y disfunción sistólica tras el parto."
+    },
+    {
+     "t": "Miocardiopatía hipertrófica",
+     "por": "La pared estaría engrosada sin dilatación."
+    },
+    {
+     "t": "Miocardiopatía restrictiva",
+     "por": "Tendría FEVI casi normal."
+    },
+    {
+     "t": "Pericarditis constrictiva",
+     "por": "No da VI dilatado con FEVI baja."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "MCD: dilatación y disfunción sistólica (FEVI <50 %) no explicada por carga ni enfermedad coronaria. Causas adquiridas: fármacos, tóxicos, endocrinas, periparto.",
+   "fuente": "PPT Miocardiopatía dilatada, no dilatada y restrictiva; EKG hipertrofias (sem. 7), pág. 7-10"
+  },
+  {
+   "id": "cd-mc-mavd",
+   "area": "cardio",
+   "tema": "Miocardiopatías",
+   "dif": 2,
+   "enunciado": "Varón de 24 años con palpitaciones y síncope. EKG con extrasístoles ventriculares de morfología de BRI. La resonancia muestra reemplazo fibroadiposo del VD. ¿Diagnóstico?",
+   "opciones": [
+    {
+     "t": "Miocardiopatía arritmogénica del VD",
+     "por": "Reemplazo fibroadiposo del VD en jóvenes."
+    },
+    {
+     "t": "Miocardiopatía hipertrófica",
+     "por": "Afecta sobre todo al septo del VI."
+    },
+    {
+     "t": "Miocardiopatía dilatada idiopática",
+     "por": "No muestra reemplazo fibroadiposo del VD."
+    },
+    {
+     "t": "Tetralogía de Fallot",
+     "por": "Es congénita cianótica."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Miocardiopatía dilatada, no dilatada y restrictiva; EKG hipertrofias (sem. 7), pág. 15-16"
+  },
+  {
+   "id": "cd-mc-rest",
+   "area": "cardio",
+   "tema": "Miocardiopatías",
+   "dif": 2,
+   "enunciado": "Varón de 70 años con amiloidosis, signos de IC derecha, FEVI casi normal y disfunción diastólica marcada. ¿Qué miocardiopatía es y qué estudio la distingue de la pericarditis constrictiva?",
+   "opciones": [
+    {
+     "t": "Restrictiva; resonancia magnética",
+     "por": "La RM diferencia restrictiva de constrictiva."
+    },
+    {
+     "t": "Dilatada; ecocardiograma",
+     "por": "La FEVI estaría baja."
+    },
+    {
+     "t": "Hipertrófica; prueba de esfuerzo",
+     "por": "No es el patrón."
+    },
+    {
+     "t": "Arritmogénica; Holter",
+     "por": "No es el patrón."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Restrictiva: 5 % de las miocardiopatías, rigidez por infiltración o fibrosis.",
+   "fuente": "PPT Miocardiopatía dilatada, no dilatada y restrictiva; EKG hipertrofias (sem. 7), pág. 17-20"
+  },
+  {
+   "id": "cd-mc-rc1",
+   "area": "cardio",
+   "tema": "Miocardiopatías",
+   "dif": 2,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 19 años, futbolista, que se desmaya durante un partido. Refiere disnea y dolor torácico con el esfuerzo. Su tío murió súbitamente a los 30 años. Soplo meso-telesistólico en borde esternal izquierdo. Eco: hipertrofia septal asimétrica de 19 mm.\n\nPlantee el diagnóstico y sustente con el criterio diagnóstico. ¿Cuál es su herencia? Mencione 3 estudios que solicitaría y qué buscaría en cada uno.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Miocardiopatía hipertrófica (forma obstructiva por el síncope).",
+     "w": 0.25
+    },
+    {
+     "t": "Criterio: pared del VI ≥15 mm no explicada por condiciones de carga.",
+     "w": 0.5
+    },
+    {
+     "t": "Herencia autosómica dominante; mutaciones del sarcómero en 60 %; cribado familiar.",
+     "w": 0.5
+    },
+    {
+     "t": "Estudios: EKG (HVI, ondas Q, T negativas), eco (hipertrofia septal asimétrica), resonancia (fibrosis y extensión de la hipertrofia).",
+     "w": 0.75
+    }
+   ],
+   "explicacion": "",
+   "fuente": "PPT Miocardiopatía hipertrófica (sem. 7), pág. 9-17"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "cd-mc-k1",
+   "area": "cardio",
+   "tema": "Miocardiopatías",
+   "f": "Criterio de MCH en adultos",
+   "b": "Pared del VI ≥15 mm no explicada por carga.",
+   "fuente": "PPT Miocardiopatía hipertrófica (sem. 7), pág. 15"
+  },
+  {
+   "id": "cd-mc-k2",
+   "area": "cardio",
+   "tema": "Miocardiopatías",
+   "f": "Miocardiopatía dilatada: definición",
+   "b": "Dilatación y disfunción sistólica (FEVI <50 %) sin causa de carga ni coronaria.",
+   "fuente": "PPT Miocardiopatía dilatada, no dilatada y restrictiva; EKG hipertrofias (sem. 7), pág. 7"
+  },
+  {
+   "id": "cd-mc-k3",
+   "area": "cardio",
+   "tema": "Miocardiopatías",
+   "f": "MAVD",
+   "b": "Reemplazo fibroadiposo del VD; jóvenes con síncope o TV con morfología de BRI.",
+   "fuente": "PPT Miocardiopatía dilatada, no dilatada y restrictiva; EKG hipertrofias (sem. 7), pág. 15-16"
+  }
+ ]
+}
