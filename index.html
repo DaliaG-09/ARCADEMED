@@ -86,6 +86,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:4px soli
 .ctx{background:#fff3a8;border:3px solid var(--ink);border-radius:10px;padding:9px 12px;font-size:14px;margin-bottom:12px;font-weight:500}
 .q{font-size:19px;font-weight:700;margin:6px 0 14px;text-wrap:pretty}
 .qimg{max-width:100%;border-radius:12px;border:3px solid var(--ink);margin-bottom:12px}
+.ekgwrap{overflow-x:auto;border:3px solid var(--ink);border-radius:12px;margin-bottom:12px;background:#fff5f6;-webkit-overflow-scrolling:touch}.ekgwrap svg{display:block}
 .opts{display:flex;flex-direction:column;gap:12px}
 .opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:#fff;border:3px solid var(--ink);border-radius:12px;padding:10px 12px;box-shadow:4px 4px 0 var(--ink);font-weight:600}
 .opt:not([disabled]):hover{background:#fff6bd}
@@ -1669,6 +1670,7 @@ function vHome(){
     questsHtml()+
     '<div><p class="label">MODOS <span class="press">&gt; PRESS START</span></p><div class="actions">'+
       '<button class="btn act gold" data-act="plan"><b>PLAN AL '+esc(examNow().n.toUpperCase())+'</b><span>'+(function(){ const d = daysTo(examNow().f); return d > 0 ? 'Faltan '+d+(d === 1 ? ' día' : ' días')+'. Qué hacer hoy, tema por tema' : d === 0 ? 'Es hoy. Repaso final' : 'Plan y hojas de repaso'; })()+'</span></button>'+
+      '<button class="btn act gold" data-act="ekg"><b>LABORATORIO DE EKG</b><span>10 trazados para leer: 7 dibujados al azar y 3 reales de tus PPT</span></button>'+
       '<button class="btn act gold" data-act="quick"><b>RONDA RÁPIDA</b><span>10 preguntas: casi todas de opción múltiple y 2 de respuesta corta, con vidas</span></button>'+
       '<button class="btn act" data-act="setup" data-area="all"><b>RONDA A MEDIDA</b><span>Elige área, tema y cantidad</span></button>'+
       '<button class="btn act" data-act="reto"><b>RETO CONTRARRELOJ</b><span>12 preguntas de opción múltiple, 20 segundos cada una, 3 vidas y bonus por rapidez</span></button>'+
@@ -1769,6 +1771,7 @@ function vPlay(){
       '<div class="row" style="margin-bottom:10px"><span class="pill" style="color:'+a.c+'">'+esc(a.n)+'</span><span class="src grow">'+esc(q.tema)+'</span>'+(isrc ? '<span class="tagrc">'+({caso:'CASO', concepto:'CONCEPTO', escala:'ESCALA', lista:'LISTA'}[q.sub] || 'RESPUESTA CORTA')+'</span>' : '')+(q.demo ? '<span class="demo">DEMO</span>' : '')+'</div>'+
       (q.contexto ? '<div class="ctx">'+nl(q.contexto)+'</div>' : '')+
       (q.img ? '<img class="qimg" alt="Imagen de la pregunta" src="'+esc(q.img)+'">' : '')+
+      (q.svg ? '<div class="ekgwrap">'+q.svg+'</div><p class="src" style="margin:-6px 0 10px">Cuadrito = 0.04 s · cuadrado grande = 0.20 s · desliza si no entra entero</p>' : '')+
       (isrc || V.modo === 'sim' ? '<div class="row" style="margin-bottom:6px"><span class="src">Vale '+fmt(ptsOf(q))+' puntos</span></div>' : '')+
       (q.enunciado.includes('\n\n') ? '<p class="case">'+nl(q.enunciado.split('\n\n').slice(0,-1).join('\n\n'))+'</p>' : '')+'<p class="q">'+nl(q.enunciado.split('\n\n').pop())+'</p>'+
       (isrc ? rcBody(q) : '<div class="opts">'+opts+'</div>'+fb)+
@@ -2816,6 +2819,7 @@ function render(){
 /* Evita repetir el mismo caso o la misma idea en una ronda: mismo enunciado, misma serie de caso (n-aga-1-*), o misma respuesta en el mismo tema. */
 const normT = t => String(t || '').toLowerCase().replace(/[^a-z0-9áéíóúñ]+/g, ' ').trim();
 function dupKeys(q){
+  if(q.gen) return ['g:' + q.id.replace(/-\d+$/, '')];   // trazados generados: solo se repite el mismo tipo
   const k = ['e:' + normT(q.enunciado).slice(0, 90)];
   const m = /^(.*-\d+)-[a-z_0-9]+$/.exec(q.id); if(m) k.push('s:' + m[1]);
   k.push('b:' + q.id.replace(/^[vw]-/, ''));   // la viñeta v-/w- y su pregunta original cuentan como la misma
@@ -2833,6 +2837,7 @@ function sinRepetidas(ids, qs){
   return out;
 }
 function startRound(ids, modo, redo){
+  ids.forEach(id => { if(/^ekg-g-/.test(id)) ekgNuevo(id); });
   if(!ids.length){ toast('No hay preguntas con ese filtro.'); return; }
   const qs = allQ();
   if(!redo && modo !== 'sim') ids = sinRepetidas(ids, qs);   // el simulacro ya viene sin repetidas y con su estructura
@@ -3023,6 +3028,9 @@ function rate(r){
 const OPT = {area:'all', tema:'all', n:'10', src:'todas', modo:'practica', tipo:'mixto', mezcla:'examen', pct:'50'};
 const A = {
   home: () => go({name:'home'}),
+  ekg: () => { const qs = allQ(), gen = shuffle(qs.filter(q => q.gen)), real = shuffle(qs.filter(q => q.img && q.area === 'cardio')), tipos = new Set(), ids = [];
+    for(const q of gen){ const t = q.id.replace(/-\d+$/, ''); if(!tipos.has(t)){ tipos.add(t); ids.push(q.id); } if(ids.length >= 7) break; }
+    ids.push(...real.slice(0, 3).map(q => q.id)); startRound(shuffle(ids), 'practica'); },
   quick: () => startRound(pool({area:'all', tema:'all', n:10, src:'todas', tipo:'mixto', mezcla:'libre', pct:'80'}).map(q => q.id), 'boss'),
   sim: d => { const m = (d && d.m) || 'examen'; const ids = simIds(m); if(ids.length < (m === 'examen' ? 11 : m === 'parcial' ? 15 : m === 'final' ? 15 : m === 'om' ? 12 : 6)){ toast('Aún no hay suficientes preguntas para este simulacro.'); } SIM_M = m; S.simSeen = S.simSeen || {}; const sv = S.simSeen; ids.forEach(id => { sv[id] = (sv[id] || 0) + 1; }); save(); startRound(ids, 'sim'); },
   plan: () => go({name:'plan'}),
@@ -3229,6 +3237,103 @@ document.addEventListener('keydown', e => {
     else if(V.flipped && '1234'.includes(e.key) && e.key.length === 1) rate(['again','hard','good','easy']['1234'.indexOf(e.key)]);
   }
 });
+/* ---------- Laboratorio de EKG: trazados de DII dibujados con código (25 mm/s, 10 mm/mV) ---------- */
+const EKG_MM = 5, EKG_PXS = 25 * EKG_MM;            // 5 px por mm; 125 px por segundo
+const g_ = (t, c, s, a) => a * Math.exp(-0.5 * ((t - c) / s) ** 2);
+const rnd = (a, b) => a + Math.random() * (b - a), rint = (a, b) => Math.floor(rnd(a, b + 1));
+// Un latido: P (si hay), QRS estrecho o ancho, T. Opciones: st (mV de elevación), tinv, qnec, delta, wide
+function ekgBeat(t, b){
+  let v = 0;
+  if(b.p != null) v += g_(t, b.p, 0.02, 0.17);
+  const r = b.r; if(r == null) return v;
+  if(b.wide){
+    v += g_(t, r, 0.028, 1.05) + g_(t, r + 0.075, 0.022, -0.55) + g_(t, r + 0.34, 0.05, -0.35);
+  } else {
+    if(b.delta) v += g_(t, r - 0.032, 0.034, 0.5);
+    v += g_(t, r - 0.026, 0.008, b.qnec ? -0.55 : -0.08) + g_(t, r, 0.009, b.qnec ? 0.55 : 1.15) + g_(t, r + 0.026, 0.009, -0.28);
+    if(b.st) v += b.st / (1 + Math.exp(-(t - r - 0.04) / 0.008)) / (1 + Math.exp((t - r - 0.26) / 0.03));
+    v += g_(t, r + (b.st ? 0.26 : 0.30), 0.045, b.tinv ? -0.35 : (b.st ? 0.45 : (b.tsmall ? 0.12 : 0.3)));
+  }
+  return v;
+}
+function ekgSvg(dur, fn){
+  const W = Math.round(dur * EKG_PXS), H = 32 * EKG_MM, base = H * 0.62;
+  let gr = '';
+  for(let x = 0; x <= W; x += EKG_MM) gr += '<line x1="'+x+'" y1="0" x2="'+x+'" y2="'+H+'" stroke="'+(x % (5*EKG_MM) ? '#f6c9cf' : '#e58a96')+'" stroke-width="'+(x % (5*EKG_MM) ? 0.6 : 1.2)+'"/>';
+  for(let y = 0; y <= H; y += EKG_MM) gr += '<line x1="0" y1="'+y+'" x2="'+W+'" y2="'+y+'" stroke="'+(y % (5*EKG_MM) ? '#f6c9cf' : '#e58a96')+'" stroke-width="'+(y % (5*EKG_MM) ? 0.6 : 1.2)+'"/>';
+  let d = '';
+  for(let x = 0; x <= W; x++){ const t = x / EKG_PXS, y = base - fn(t) * 10 * EKG_MM; d += (x ? 'L' : 'M') + x + ' ' + y.toFixed(1); }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Trazado de EKG"><rect width="'+W+'" height="'+H+'" fill="#fff5f6"/>'+gr+
+    '<path d="'+d+'" fill="none" stroke="#14110f" stroke-width="1.6" stroke-linejoin="round"/><text x="6" y="14" font-size="11" font-family="monospace" fill="#7a2030">DII · 25 mm/s · 10 mm/mV</text></svg>';
+}
+const sumBeats = (beats, extra) => t => { let v = extra ? extra(t) : 0; for(const b of beats){ if(Math.abs(t - (b.r != null ? b.r : b.p)) < 0.7) v += ekgBeat(t, b); } return v; };
+const sinus = (dur, hr, pr, o) => { const rr = 60 / hr, out = []; for(let r = rnd(0.35, 0.35 + rr); r < dur - 0.2; r += rr) out.push(Object.assign({p: r - pr, r}, o || {})); return out; };
+const EKG_FT = 'PPT Taller aplicativo de arritmias (sem. 6)', EKG_FC = 'PPT EKG: trastornos de la conducción (sem. 5)', EKG_FQ = 'PPT Taquiarritmias y bradiarritmias (sem. 5)', EKG_FN = 'PPT Electrocardiograma I (sem. 4)', EKG_FI = 'PPT Cardiopatía coronaria isquémica (sem. 4)';
+// Cada tipo: nombre, cómo se dibuja, por qué es así, distractores parecidos y fuente
+const EKG_TIPOS = {
+  sinus: {n: 'Ritmo sinusal normal', mk: () => { const hr = rint(64, 92); return {hr, f: sumBeats(sinus(6, hr, 0.16))}; }, why: x => 'P antes de cada QRS, PR 0.16 s (4 cuadritos), QRS estrecho y R-R regular. FC ≈ '+x.hr+' lpm.', por: 'P sinusal, PR y QRS normales, FC 60-100.', dis: ['bradi','taqui','bav1'], src: EKG_FN+', pág. 22'},
+  bradi: {n: 'Bradicardia sinusal', mk: () => { const hr = rint(40, 54); return {hr, f: sumBeats(sinus(6, hr, 0.16))}; }, why: x => 'Ritmo sinusal (P antes de cada QRS, PR normal) con FC ≈ '+x.hr+' lpm, menor de 60.', por: 'Ritmo sinusal con FC menor de 60.', dis: ['sinus','bav1','bav3'], src: EKG_FT+', pág. 11'},
+  taqui: {n: 'Taquicardia sinusal', mk: () => { const hr = rint(108, 140); return {hr, f: sumBeats(sinus(6, hr, 0.14))}; }, why: x => 'P antes de cada QRS, R-R regular y FC ≈ '+x.hr+' lpm (100-150). La P puede acercarse a la T previa.', por: 'Ritmo sinusal con FC 100-150.', dis: ['tsv','flutter','fa'], src: EKG_FT+', pág. 7'},
+  fa: {n: 'Fibrilación auricular', mk: () => { const out = []; for(let r = rnd(0.3, 0.6); r < 5.8; r += rnd(0.38, 0.95)) out.push({r}); const ph = [rnd(0,6), rnd(0,6), rnd(0,6)]; return {f: sumBeats(out, t => 0.04*Math.sin(2*Math.PI*6.3*t+ph[0]) + 0.03*Math.sin(2*Math.PI*8.1*t+ph[1]) + 0.025*Math.sin(2*Math.PI*5.2*t+ph[2]))}; },
+    why: () => 'R-R irregularmente irregular, sin ondas P (línea de base con ondas f), QRS estrecho.', por: 'R-R irregular, sin P, con ondas f.', dis: ['flutter','sinus','tsv'], src: EKG_FT+', pág. 8'},
+  flutter: {n: 'Flutter auricular', mk: () => { const k = Math.random() < 0.5 ? 2 : 4, out = [], f0 = rnd(0.05, 0.15); for(let i = 0; f0 + i*0.2 < 5.8; i++){ if(i % k === 1) out.push({r: f0 + i*0.2 + 0.1, tsmall: true}); } return {k, f: sumBeats(out, t => { const ph = (((t - f0) / 0.2) % 1 + 1) % 1; return -0.36 * (ph < 0.7 ? ph / 0.7 : (1 - ph) / 0.3) + 0.18; })}; },
+    why: x => 'Ondas F en dientes de sierra a 300/min (una cada cuadrado grande), negativas en DII, con conducción '+x.k+':1 y R-R regular (FC ≈ '+(300/x.k)+').', por: 'Ondas F en serrucho, R-R regular.', dis: ['fa','taqui','tsv'], src: EKG_FQ+', pág. 16; '+EKG_FT+', pág. 9'},
+  tsv: {n: 'Taquicardia supraventricular paroxística', mk: () => { const hr = rint(170, 200), out = []; for(let r = 0.3; r < 5.9; r += 60/hr) out.push({r}); return {hr, f: sumBeats(out)}; },
+    why: x => 'Taquicardia regular de QRS estrecho a ≈ '+x.hr+' lpm sin ondas P visibles (están dentro del QRS o la T). Típica de la reentrada intranodal.', por: 'QRS estrecho regular a 140-220 sin P visibles.', dis: ['taqui','flutter','tv'], src: EKG_FT+', pág. 10; '+EKG_FQ+', pág. 13'},
+  bav1: {n: 'Bloqueo AV de primer grado', mk: () => { const hr = rint(60, 78), pr = rnd(0.28, 0.36); return {hr, pr, f: sumBeats(sinus(6, hr, pr))}; },
+    why: x => 'Cada P conduce, pero el PR mide ≈ '+x.pr.toFixed(2)+' s ('+Math.round(x.pr/0.04)+' cuadritos), mayor de 0.20 s y constante.', por: 'PR >0.20 s fijo y toda P conduce.', dis: ['mob1','sinus','mob2'], src: EKG_FC+', pág. 8; '+EKG_FT+', pág. 13'},
+  mob1: {n: 'BAV de 2.º grado Mobitz I (Wenckebach)', mk: () => { const out = [], prs = [0.16, 0.26, 0.34]; let p = rnd(0.15, 0.3), i = 0; while(p < 5.9){ const k = i % 4; out.push(k < 3 ? {p, r: p + prs[k]} : {p}); p += 0.8; i++; } return {f: sumBeats(out)}; },
+    why: () => 'El PR se alarga latido a latido (0.16 → 0.26 → 0.34 s) hasta que una P no conduce; luego el ciclo se repite (4:3).', por: 'PR progresivo hasta una P bloqueada.', dis: ['mob2','bav1','bav3'], src: EKG_FC+', pág. 9-10; '+EKG_FT+', pág. 14'},
+  mob2: {n: 'BAV de 2.º grado Mobitz II', mk: () => { const out = [], n = Math.random() < 0.5 ? 3 : 4; let p = rnd(0.15, 0.3), i = 0; while(p < 5.9){ out.push(i % n === n - 1 ? {p} : {p, r: p + 0.18}); p += 0.75; i++; } return {n, f: sumBeats(out)}; },
+    why: x => 'El PR es constante (0.18 s) y de pronto una P no conduce (relación '+x.n+':'+(x.n-1)+'). Puede progresar a bloqueo completo.', por: 'PR fijo con P bloqueadas súbitas.', dis: ['mob1','bav3','bav1'], src: EKG_FC+', pág. 11; '+EKG_FT+', pág. 15'},
+  bav3: {n: 'Bloqueo AV de tercer grado (completo)', mk: () => { const out = [], hv = [33, 35, 36, 37][rint(0, 3)]; for(let p = rnd(0.1, 0.4); p < 5.95; p += 0.7) out.push({p}); for(let r = rnd(0.4, 0.9); r < 5.8; r += 60/hv) out.push({r, wide: true}); return {hv, f: sumBeats(out)}; },
+    why: x => 'Las P van a su ritmo (≈ 86/min, regulares) y los QRS anchos a otro (≈ '+x.hv+'/min, ritmo de escape), sin relación entre ellos: disociación AV.', por: 'P y QRS sin relación (disociación AV).', dis: ['mob2','bradi','mob1'], src: EKG_FC+', pág. 12-13; '+EKG_FT+', pág. 16'},
+  tv: {n: 'Taquicardia ventricular', mk: () => { const hr = rint(150, 190), out = []; for(let r = 0.3; r < 5.8; r += 60/hr) out.push({r, wide: true}); return {hr, f: sumBeats(out)}; },
+    why: x => 'Taquicardia regular de QRS ancho (>0.12 s) a ≈ '+x.hr+' lpm, sin P delante de los QRS.', por: 'QRS ancho, regular y rápido, sin P.', dis: ['tsv','fv','flutter'], src: EKG_FQ+', pág. 27-30'},
+  fv: {n: 'Fibrilación ventricular', mk: () => { const ph = [rnd(0,6), rnd(0,6), rnd(0,6)], fr = [rnd(4.2,5.2), rnd(5.5,6.8), rnd(2.4,3.2)]; return {f: t => (0.45 + 0.25*Math.sin(2*Math.PI*0.4*t + ph[2])) * (Math.sin(2*Math.PI*fr[0]*t + ph[0]) + 0.6*Math.sin(2*Math.PI*fr[1]*t + ph[1])) + 0.15*Math.sin(2*Math.PI*fr[2]*t)}; },
+    why: () => 'Ondas irregulares, rápidas y caóticas, de forma y voltaje variables, sin QRS reconocibles. Equivale a paro: desfibrilar.', por: 'Actividad caótica sin QRS.', dis: ['tv','fa','flutter'], src: EKG_FQ+', pág. 32-33'},
+  esv: {n: 'Extrasístole ventricular', mk: () => { const hr = rint(66, 80), rr = 60/hr, out = []; let r = rnd(0.35, 0.6), i = 0, k = rint(2, 3); while(r < 5.8){ if(i === k){ out.push({r: r - rr*0.4, wide: true}); r += rr*0.6 + rr; } else { out.push({p: r - 0.16, r}); r += rr; } i++; } return {f: sumBeats(out)}; },
+    why: () => 'Sobre un ritmo sinusal aparece un latido adelantado, con QRS ancho y sin P previa, seguido de una pausa compensadora.', por: 'Latido prematuro ancho sin P en un ritmo sinusal.', dis: ['tv','bav3','mob2'], src: EKG_FQ+', pág. 27; '+EKG_FN+', pág. 32'},
+  wpw: {n: 'Preexcitación (Wolff-Parkinson-White)', mk: () => { const hr = rint(66, 85); return {hr, f: sumBeats(sinus(6, hr, 0.10, {delta: true}))}; },
+    why: () => 'PR corto (≈ 0.10 s, menos de 3 cuadritos) y empastamiento inicial del QRS (onda delta) que lo ensancha.', por: 'PR corto con onda delta.', dis: ['bav1','sinus','esv'], src: EKG_FQ+', pág. 14'},
+  stemi: {n: 'Elevación del ST (lesión subepicárdica)', grp: 'isq', mk: () => { const hr = rint(70, 95); return {hr, f: sumBeats(sinus(6, hr, 0.16, {st: rnd(0.25, 0.4)}))}; },
+    why: () => 'El segmento ST está elevado sobre la línea de base y se une a la T: lesión subepicárdica (transmural). En dolor torácico agudo sugiere IAM con elevación del ST.', por: 'ST elevado.', dis: ['tinv','qnec','stinf'], src: EKG_FI+', pág. 28'},
+  tinv: {n: 'T negativa (isquemia subepicárdica)', grp: 'isq', mk: () => { const hr = rint(64, 90); return {hr, f: sumBeats(sinus(6, hr, 0.16, {tinv: true}))}; },
+    why: () => 'Onda T invertida y simétrica con ST isoeléctrico: isquemia subepicárdica.', por: 'T negativa simétrica.', dis: ['stemi','qnec','stinf'], src: EKG_FI+', pág. 26-27'},
+  qnec: {n: 'Onda Q patológica (necrosis)', grp: 'isq', mk: () => { const hr = rint(64, 90); return {hr, f: sumBeats(sinus(6, hr, 0.16, {qnec: true}))}; },
+    why: () => 'Q profunda y ancha (≥0.04 s y mayor del 25 % de la R) con R de menor voltaje: necrosis.', por: 'Q profunda y ancha con R pequeña.', dis: ['stemi','tinv','stinf'], src: EKG_FI+', pág. 29; '+EKG_FN+', pág. 32'},
+};
+const EKG_NOPICK = {stinf: {n: 'Descenso del ST (lesión subendocárdica)', por: 'Daría ST por debajo de la línea de base.'}};
+function ekgPregunta(tipo, k){
+  const T = EKG_TIPOS[tipo], x = T.mk(), svg = ekgSvg(6, x.f);
+  const opts = [{t: T.n, por: T.por}].concat(T.dis.map(d => { const o = EKG_TIPOS[d] || EKG_NOPICK[d]; return {t: o.n, por: 'Con '+o.n.charAt(0).toLowerCase()+o.n.slice(1)+' verías: '+o.por.charAt(0).toLowerCase()+o.por.slice(1)}; }));
+  const isq = T.grp === 'isq';
+  return {id: 'ekg-g-'+tipo+'-'+k, area: 'cardio', tema: 'EKG: lectura de trazados', dif: 2, gen: true, svg,
+    enunciado: isq ? 'Paciente con dolor torácico. Mira el trazado de DII. ¿Qué alteración muestra?' : 'Mira el trazado de DII. ¿Cuál es el ritmo?',
+    opciones: opts, correcta: 0, explicacion: T.why(x)+' Recuerda: cada cuadrito es 0.04 s y cada cuadrado grande 0.20 s.',
+    fuente: 'Trazado dibujado por ArcadeMed con los criterios de: '+T.src};
+}
+function ekgPreguntaFC(k){
+  const n = [3, 4, 5, 6][rint(0, 3)], hr = Math.round(300 / n), rr = n * 0.2, out = [];
+  for(let r = 0.6; r < 5.9; r += rr) out.push({p: r - 0.16, r});
+  const opts = [hr, Math.round(300/(n+1)), Math.round(300/(n-1)), hr * 2].map(v => ({t: v+' lpm', por: v === hr ? 'Correcto.' : 'Cuenta los cuadrados grandes entre dos R: 300 ÷ número de cuadrados.'}));
+  return {id: 'ekg-g-fc-'+k, area: 'cardio', tema: 'EKG: lectura de trazados', dif: 1, gen: true, svg: ekgSvg(6, sumBeats(out)),
+    enunciado: 'Ritmo sinusal regular en DII. ¿Cuál es la frecuencia cardíaca?', opciones: opts, correcta: 0,
+    explicacion: 'Entre dos R hay '+n+' cuadrados grandes: 300 ÷ '+n+' = '+hr+' lpm (secuencia 300-150-100-75-60-50). Con ritmo irregular se cuentan los QRS en 6 segundos (30 cuadrados grandes) y se multiplica por 10.',
+    fuente: 'Trazado dibujado por ArcadeMed con los criterios del '+EKG_FN+', pág. 16-19'};
+}
+function ekgGenerar(){
+  const out = [];
+  Object.keys(EKG_TIPOS).forEach(t => { for(let k = 1; k <= 3; k++) out.push(ekgPregunta(t, k)); });
+  for(let k = 1; k <= 4; k++) out.push(ekgPreguntaFC(k));
+  return out;
+}
+function ekgNuevo(id){ // vuelve a dibujar el trazado para que no sea siempre el mismo
+  const m = /^ekg-g-(.+)-(\d+)$/.exec(id); if(!m) return;
+  const q = m[1] === 'fc' ? ekgPreguntaFC(m[2]) : (EKG_TIPOS[m[1]] ? ekgPregunta(m[1], m[2]) : null);
+  if(!q) return; const i = BANCO.preguntas.findIndex(x => x.id === id); if(i >= 0) BANCO.preguntas[i] = q;
+}
+
 /* ---------- carga de preguntas desde datos/ y service worker ---------- */
 async function cargarDatos(){
   try{
@@ -3238,7 +3343,7 @@ async function cargarDatos(){
       const d = await (await fetch('datos/' + f, {cache:'no-cache'})).json();
       ps.push(...(d.preguntas || [])); ts.push(...(d.tarjetas || []));
     }
-    if(ps.length || ts.length){ BANCO.preguntas = ps; BANCO.tarjetas = ts; }
+    if(ps.length || ts.length){ BANCO.preguntas = ps.concat(ekgGenerar()); BANCO.tarjetas = ts; }
   }catch(e){ errorCarga = true; }
   cargando = false; if(V.name === 'home') render();
 }

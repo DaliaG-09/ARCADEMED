@@ -314,6 +314,35 @@
    ],
    "explicacion": "La HTA es el principal factor asociado (65-70 %).",
    "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 19-24"
+  },
+  {
+   "id": "cd-taq-fl2",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 2,
+   "enunciado": "Varón de 70 años con palpitaciones. Tira de DII y DIII; la flecha marca el momento de un masaje del seno carotídeo. ¿Qué arritmia se ve?",
+   "opciones": [
+    {
+     "t": "Flutter auricular",
+     "por": "Ondas F en serrucho, negativas en cara inferior, que se ven mejor al frenar el nodo AV."
+    },
+    {
+     "t": "Fibrilación auricular",
+     "por": "Las ondas serían irregulares y caóticas."
+    },
+    {
+     "t": "Taquicardia ventricular",
+     "por": "El QRS sería ancho."
+    },
+    {
+     "t": "Taquicardia sinusal",
+     "por": "Habría P sinusales positivas en DII."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Al bloquear el nodo AV (masaje carotídeo o adenosina) se ven mejor las ondas F.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 16",
+   "img": "img/ekg/flutter2.jpg"
   }
  ],
  "tarjetas": [

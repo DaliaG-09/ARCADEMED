@@ -259,6 +259,122 @@
    "correcta": 0,
    "explicacion": "Disfunción del nodo sinusal: bradicardia persistente, pausas, bloqueo sinoauricular, incompetencia cronotrópica, síndrome bradi-taqui.",
    "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 38-42"
+  },
+  {
+   "id": "cd-bra-brd2",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "Varón de 63 años con EPOC, EKG de control. Fíjate en V1, DI y V6. ¿Qué trastorno muestra?",
+   "opciones": [
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "QRS ancho, positivo en V1 (rSR') y S empastada en DI y V6."
+    },
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "Daría QS en V1 y R mellada en V6."
+    },
+    {
+     "t": "Hemibloqueo anterior izquierdo",
+     "por": "No ensancha el QRS."
+    },
+    {
+     "t": "Fibrilación auricular",
+     "por": "El ritmo es regular con P."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Consejo del PPT: QRS positivo en V1 con onda S en DI y V6 orienta a bloqueo de rama derecha.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 18-19",
+   "img": "img/ekg/brd2.jpg"
+  },
+  {
+   "id": "cd-bra-bri2",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "Mujer de 71 años hipertensa. Mira V1 y V6 en este EKG. ¿Qué trastorno de conducción tiene?",
+   "opciones": [
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "QS profunda en V1, R ancha sin Q en I y V6, ST-T opuestos."
+    },
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "Daría rSR' en V1."
+    },
+    {
+     "t": "Hemibloqueo posterior",
+     "por": "No ensancha el QRS y da eje derecho."
+    },
+    {
+     "t": "Bloqueo AV de primer grado",
+     "por": "Solo alarga el PR."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "BRI: QRS ≥0.12 s, R ancha con muesca y sin Q en I, aVL, V5 y V6. En contexto agudo hay que descartar infarto.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 21-22",
+   "img": "img/ekg/bri2.jpg"
+  },
+  {
+   "id": "cd-bra-bri3",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "Varón de 68 años con disnea de esfuerzo. Observa el ancho del QRS y V1. ¿Qué tiene?",
+   "opciones": [
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "QRS muy ancho, rS/QS en V1 y T opuestas al QRS."
+    },
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "V1 sería positivo (rSR')."
+    },
+    {
+     "t": "Hipertrofia ventricular derecha",
+     "por": "Daría R alta en V1."
+    },
+    {
+     "t": "Ritmo sinusal normal",
+     "por": "El QRS está claramente ensanchado."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 21-23",
+   "img": "img/ekg/bri3.jpg"
+  },
+  {
+   "id": "cd-bra-hbp",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 2,
+   "enunciado": "Mujer de 58 años. En este EKG las flechas azules señalan los QRS de DI y aVL, y las naranjas los de cara inferior. El QRS no está ensanchado. ¿Qué trastorno es?",
+   "opciones": [
+    {
+     "t": "Hemibloqueo posterior izquierdo",
+     "por": "rS en DI y aVL, qR en II, III y aVF, eje a la derecha."
+    },
+    {
+     "t": "Hemibloqueo anterior izquierdo",
+     "por": "Es lo contrario: qR en DI-aVL y rS en inferiores."
+    },
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "El QRS sería ancho."
+    },
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "El QRS sería ancho con rSR' en V1."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Hemibloqueo posterior: eje ≥+120°, rS en I y aVL, qR en II, III y aVF, sin ensanchamiento del QRS.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 26-27",
+   "img": "img/ekg/hbp.jpg"
   }
  ],
  "tarjetas": [
