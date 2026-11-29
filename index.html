@@ -3033,7 +3033,7 @@ function rate(r){
 const OPT = {area:'all', tema:'all', n:'10', src:'todas', modo:'practica', tipo:'mixto', mezcla:'examen', pct:'50'};
 const A = {
   home: () => go({name:'home'}),
-  ekg: () => { const qs = allQ(), gen = shuffle(qs.filter(q => q.gen)), real = shuffle(qs.filter(q => q.img && q.area === 'cardio')), tipos = new Set(), ids = [];
+  ekg: () => { const qs = allQ(), gen = shuffle(qs.filter(q => q.gen && /^ekg-g-/.test(q.id))), real = shuffle(qs.filter(q => q.img && q.area === 'cardio')), tipos = new Set(), ids = [];
     for(const q of gen){ const t = q.id.replace(/-\d+$/, ''); if(!tipos.has(t)){ tipos.add(t); ids.push(q.id); } if(ids.length >= 7) break; }
     ids.push(...real.slice(0, 3).map(q => q.id)); startRound(shuffle(ids), 'practica'); },
   quick: () => startRound(pool({area:'all', tema:'all', n:10, src:'todas', tipo:'mixto', mezcla:'libre', pct:'80'}).map(q => q.id), 'boss'),
