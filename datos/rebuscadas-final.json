@@ -1,0 +1,672 @@
+{
+ "preguntas": [
+  {
+   "id": "r-asm-falso",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 3,
+   "enunciado": "Un equipo revisa el manejo escalonado del asma según GINA en adultos. ¿Cuál de los siguientes enunciados es FALSO?",
+   "opciones": [
+    {
+     "t": "Una vez controlada el asma por 3 meses, se puede suspender por completo el corticoide inhalado y dejar solo el rescate",
+     "por": "Es falso: en adultos no se suspende el ICS; se baja 25-50 % cada 2-3 meses."
+    },
+    {
+     "t": "El uso de 3 o más inhaladores de SABA al año aumenta el riesgo de exacerbaciones graves e incluso de muerte por asma",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "En la vía 1 de GINA, el inhalador de rescate preferido es el ICS-formoterol a dosis baja, en lugar del salbutamol solo",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "Antes de escalar al siguiente paso se revisan la técnica inhalatoria, la adherencia y los factores de riesgo modificables",
+     "por": "Es verdadero."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Truco del examen: la alternativa falsa suele tener 'por completo', 'únicamente' o 'siempre'.",
+   "fuente": "PPT Asma bronquial (sem. 1), pág. 31, 35, 38 y 45",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-epoc-falso",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 3,
+   "enunciado": "Sobre el diagnóstico y seguimiento de la EPOC según GOLD, ¿cuál de los siguientes enunciados es FALSO?",
+   "opciones": [
+    {
+     "t": "Basta un cociente FEV1/FVC menor de 0.7 antes del broncodilatador para confirmar la EPOC",
+     "por": "Es falso: el cociente debe medirse después del broncodilatador."
+    },
+    {
+     "t": "El grado espirométrico (GOLD 1 a 4) y el grupo ABE se evalúan por separado en cada paciente",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "Con eosinófilos menores de 100/µL el corticoide inhalado aporta poco beneficio en la EPOC",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La espirometría de control se repite al menos una vez al año para seguir la evolución",
+     "por": "Es verdadero."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2), pág. 11, 21, 29 y 43",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-ple-tb",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 3,
+   "enunciado": "Varón de 30 años con derrame pleural linfocitario y ADA alto. Para confirmar TB pleural se compara la biopsia pleural cerrada con la toracoscopía. Según el PPT, ¿cuál es la rentabilidad diagnóstica aproximada de cada una en TB?",
+   "opciones": [
+    {
+     "t": "Biopsia 70 % y toracoscopía 95 %",
+     "por": "Son los valores del PPT."
+    },
+    {
+     "t": "Biopsia 95 % y toracoscopía 70 %",
+     "por": "Están invertidos."
+    },
+    {
+     "t": "Ambas cerca del 50 %",
+     "por": "No son los valores del PPT."
+    },
+    {
+     "t": "Biopsia 30 % y toracoscopía 60 %",
+     "por": "No son los valores del PPT."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La toracoscopía permite ver la pleura y tomar biopsias dirigidas.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2), pág. 26",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-tb-falso",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 3,
+   "enunciado": "Sobre la terapia preventiva de TB (TPTB) según la NTS MINSA 2023, ¿cuál de los siguientes enunciados es FALSO?",
+   "opciones": [
+    {
+     "t": "En menores de 5 años contactos de TB pulmonar, la TPTB se indica solo si el PPD es positivo",
+     "por": "Es falso: se indica sin importar el PPD."
+    },
+    {
+     "t": "La rifapentina con isoniazida se administra una vez por semana durante 3 meses, en 12 dosis",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "Con los esquemas que contienen isoniazida se añade piridoxina mientras dure el tratamiento",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La rifampicina sola, diaria por 4 meses, es una de las opciones aceptadas de TPTB",
+     "por": "Es verdadero."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2), pág. 23-24",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-epid-falso",
+   "area": "neumo",
+   "tema": "EPID",
+   "dif": 3,
+   "enunciado": "Sobre la relación entre el tabaco y la EPID, ¿cuál de los siguientes enunciados es FALSO?",
+   "opciones": [
+    {
+     "t": "La sarcoidosis y la alveolitis alérgica extrínseca son más frecuentes en fumadores",
+     "por": "Es falso: son menos frecuentes en fumadores."
+    },
+    {
+     "t": "La neumonía intersticial descamativa es una de las EPID que se asocian al tabaquismo",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La histiocitosis X de células de Langerhans se asocia claramente al tabaquismo",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La bronquiolitis respiratoria con enfermedad intersticial se asocia al tabaquismo",
+     "por": "Es verdadero."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3), pág. 15",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-sdra-falso",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "dif": 3,
+   "enunciado": "Sobre la definición de Berlín del SDRA, ¿cuál de los siguientes enunciados es FALSO?",
+   "opciones": [
+    {
+     "t": "Una PaO2/FiO2 de 150 con PEEP de 10 cmH2O corresponde a SDRA leve",
+     "por": "Es falso: 100-200 es moderado."
+    },
+    {
+     "t": "El cuadro debe iniciar dentro de los 7 días de un evento conocido",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La gravedad se mide con PEEP de al menos 5 cmH2O",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "Las opacidades bilaterales no deben explicarse del todo por falla cardíaca",
+     "por": "Es verdadero."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Leve 200-300, moderado 100-200, severo <100.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3), pág. 14",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-sa-rera",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "dif": 3,
+   "enunciado": "Varón de 48 años en polisomnografía. Se registra un evento en el que aumenta el esfuerzo respiratorio y termina en un microdespertar, sin llegar a cumplir criterio de apnea ni de hipopnea. ¿Cómo se llama?",
+   "opciones": [
+    {
+     "t": "RERA",
+     "por": "Despertar relacionado con esfuerzo respiratorio."
+    },
+    {
+     "t": "Hipopnea obstructiva",
+     "por": "Requiere caída del flujo ≥30 % con desaturación o arousal."
+    },
+    {
+     "t": "Apnea central",
+     "por": "No hay esfuerzo respiratorio en la apnea central."
+    },
+    {
+     "t": "Apnea obstructiva",
+     "por": "Requiere caída del flujo ≥90 % por ≥10 s."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "El RDI suma apneas, hipopneas y RERAs por hora.",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 16-17",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-sa-cpap",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "dif": 3,
+   "enunciado": "Mujer de 60 años con SAHOS grave que usa CPAP. ¿Qué uso define una buena adherencia según el PPT?",
+   "opciones": [
+    {
+     "t": "4 horas por noche en el 70 % de las noches",
+     "por": "Ideal: 6 horas o más."
+    },
+    {
+     "t": "2 horas por noche todas las noches",
+     "por": "Es insuficiente."
+    },
+    {
+     "t": "Solo los fines de semana",
+     "por": "No es adherencia."
+    },
+    {
+     "t": "8 horas por noche en el 30 % de las noches",
+     "por": "No cumple el porcentaje de noches."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 21",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-nac-falso",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 3,
+   "enunciado": "Sobre las recomendaciones ATS/IDSA para la NAC en adultos, ¿cuál de los siguientes enunciados es FALSO?",
+   "opciones": [
+    {
+     "t": "Se recomienda mantener la categoría HCAP para decidir la cobertura de amplio espectro",
+     "por": "Es falso: se recomienda abandonarla."
+    },
+    {
+     "t": "No se usan corticoides de rutina en la NAC, salvo en el shock séptico refractario",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "El antibiótico se inicia igual aunque la procalcitonina inicial salga baja",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "No se repite la radiografía de rutina si el paciente mejora en 5 a 7 días",
+     "por": "Es verdadero."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1), pág. 23, 27, 29 y 31",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-bq-tcar",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "dif": 3,
+   "enunciado": "En una TCAR de tórax, ¿cuál de los siguientes hallazgos NO es propio de las bronquiectasias?",
+   "opciones": [
+    {
+     "t": "Bronquios que se estrechan hacia la periferia",
+     "por": "Lo típico es la falta de estrechamiento."
+    },
+    {
+     "t": "Relación broncoarterial mayor de 1.5",
+     "por": "Es propio."
+    },
+    {
+     "t": "Quistes en el extremo distal de los bronquios",
+     "por": "Es propio."
+    },
+    {
+     "t": "Impactación de moco dentro de la vía aérea",
+     "por": "Es propio."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1), pág. 34",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-per-inces",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "dif": 3,
+   "enunciado": "Mujer de 34 años con pericarditis aguda viral que, pese a AINE y colchicina, sigue con dolor pericárdico y PCR elevada a las 8 semanas, sin haber tenido remisión. ¿Cómo se clasifica?",
+   "opciones": [
+    {
+     "t": "Pericarditis incesante",
+     "por": "Dura más de 4-6 semanas pero menos de 3 meses sin remisión."
+    },
+    {
+     "t": "Pericarditis recurrente",
+     "por": "Requiere un intervalo libre de síntomas de 4-6 semanas."
+    },
+    {
+     "t": "Pericarditis crónica",
+     "por": "Dura más de 3 meses."
+    },
+    {
+     "t": "Pericarditis constrictiva",
+     "por": "Es fibrosis con fisiología restrictiva, no persistencia del dolor."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Aguda; incesante (>4-6 semanas y <3 meses sin remisión); recurrente (nuevo episodio tras intervalo libre de 4-6 semanas o más); crónica (>3 meses).",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 16",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-per-const",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "dif": 3,
+   "enunciado": "Según el PPT, ¿tras qué tipo de pericarditis es MÁS alto el riesgo de evolucionar a pericarditis constrictiva?",
+   "opciones": [
+    {
+     "t": "Bacteriana purulenta (20-30 %)",
+     "por": "Es el grupo de riesgo alto."
+    },
+    {
+     "t": "Viral o idiopática (<1 %)",
+     "por": "Riesgo bajo, menor de 1 %."
+    },
+    {
+     "t": "Inmunomediada (2-5 %)",
+     "por": "Riesgo intermedio, 2-5 %."
+    },
+    {
+     "t": "Neoplásica (2-5 %)",
+     "por": "Riesgo intermedio, 2-5 %."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 29",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-ei-coxiella",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "dif": 3,
+   "enunciado": "Según los criterios de Duke modificados (ESC 2023) del PPT, ¿qué dato de laboratorio cuenta como criterio MAYOR aunque no crezca nada en los hemocultivos?",
+   "opciones": [
+    {
+     "t": "IgG anti-Coxiella fase I >1:800",
+     "por": "O un hemocultivo positivo para C. burnetii."
+    },
+    {
+     "t": "PCR mayor de 100 mg/L",
+     "por": "Los marcadores inflamatorios no son criterio."
+    },
+    {
+     "t": "Factor reumatoide positivo",
+     "por": "Es un criterio menor inmunológico."
+    },
+    {
+     "t": "Procalcitonina mayor de 2 ng/mL",
+     "por": "No es criterio de Duke."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La fiebre Q (C. burnetii) causa endocarditis con hemocultivos negativos.",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 25",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-ic-hierro",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "dif": 3,
+   "enunciado": "Varón de 70 años con IC-FEr y fatiga. Ferritina 180 ng/mL con saturación de transferrina de 15 %. Según el PPT, ¿qué indicas?",
+   "opciones": [
+    {
+     "t": "Hierro IV (carboximaltosa férrica)",
+     "por": "Déficit de hierro: ferritina 100-299 con saturación <20 %."
+    },
+    {
+     "t": "Nada, la ferritina es normal",
+     "por": "Con ferritina 100-299 se mira la saturación."
+    },
+    {
+     "t": "Sulfato ferroso oral como primera opción",
+     "por": "El PPT indica hierro IV."
+    },
+    {
+     "t": "Transfusión de glóbulos rojos",
+     "por": "No hay anemia grave descrita."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Déficit de hierro: ferritina <100, o 100-299 con saturación <20 %. Mejora la capacidad funcional y reduce hospitalizaciones.",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 30",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-ic-falso",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "dif": 3,
+   "enunciado": "Sobre el tratamiento de la insuficiencia cardíaca, ¿cuál de los siguientes enunciados es FALSO?",
+   "opciones": [
+    {
+     "t": "Los diuréticos de asa reducen la mortalidad y por eso son uno de los cuatro pilares",
+     "por": "Es falso: solo controlan la congestión."
+    },
+    {
+     "t": "La dapagliflozina reduce hospitalizaciones y muerte cardiovascular con o sin diabetes",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La espironolactona se usa con FEVI ≤35 % si no hay hiperpotasemia ni ERC avanzada",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "En la IC con FE preservada los iSGLT2 reducen las hospitalizaciones por IC",
+     "por": "Es verdadero."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6), pág. 29-31",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-et-grave",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "dif": 3,
+   "enunciado": "Mujer de 50 años con estenosis tricuspídea reumática. ¿Qué hallazgo del eco indica estenosis GRAVE según el PPT?",
+   "opciones": [
+    {
+     "t": "Gradiente medio mayor de 5 mmHg",
+     "por": "Junto con área <1 cm² y hemipresión >190 ms."
+    },
+    {
+     "t": "Área valvular mayor de 2 cm²",
+     "por": "Indicaría estenosis leve o ausente."
+    },
+    {
+     "t": "Gradiente medio menor de 2 mmHg",
+     "por": "Es poco significativo."
+    },
+    {
+     "t": "Tiempo de hemipresión menor de 100 ms",
+     "por": "Lo grave es >190 ms."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Tratamiento de la grave: quirúrgico; la comisurotomía es preferible a la sustitución.",
+   "fuente": "PPT Valvulopatía tricuspídea y pulmonar (sem. 6), pág. 20-21",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-civ-cierre",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "dif": 3,
+   "enunciado": "Niña de 2 años con CIV muscular pequeña, asintomática. Los padres preguntan si se cerrará sola. Según el PPT, ¿qué probabilidad hay?",
+   "opciones": [
+    {
+     "t": "75-80 % hacia los 10 años",
+     "por": "Las pequeñas suelen cerrar solas."
+    },
+    {
+     "t": "10-15 % hacia los 10 años",
+     "por": "Es la cifra de las CIV grandes."
+    },
+    {
+     "t": "Nunca cierran solas",
+     "por": "Las pequeñas sí cierran."
+    },
+    {
+     "t": "100 % antes del año",
+     "por": "No es la cifra del PPT."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Cardiopatías congénitas acianóticas (sem. 7), pág. 19",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-tga-clin",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "dif": 3,
+   "enunciado": "Recién nacido con cianosis que no cambia con el esfuerzo y FR de 70, sin tirajes, quejido ni aleteo. Segundo ruido único y fuerte, sin soplos. ¿Qué sospechas?",
+   "opciones": [
+    {
+     "t": "Transposición de grandes arterias",
+     "por": "Taquipnea sin dificultad respiratoria, S2 único por aorta anterior."
+    },
+    {
+     "t": "Tetralogía de Fallot",
+     "por": "Suele tener soplo eyectivo por la estenosis pulmonar."
+    },
+    {
+     "t": "Comunicación interauricular",
+     "por": "Es acianótica."
+    },
+    {
+     "t": "Síndrome de distrés respiratorio del RN",
+     "por": "Tendría tirajes y quejido."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Cardiopatías congénitas cianóticas (sem. 7), pág. 24",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-mch-ninos",
+   "area": "cardio",
+   "tema": "Miocardiopatías",
+   "dif": 3,
+   "enunciado": "Niño de 10 años con hipertrofia del VI en el eco. ¿Qué criterio confirma miocardiopatía hipertrófica en niños según el PPT?",
+   "opciones": [
+    {
+     "t": "Espesor con z mayor de 2",
+     "por": "En niños se usa la puntuación z."
+    },
+    {
+     "t": "Espesor de 15 mm o más",
+     "por": "Es el criterio del adulto."
+    },
+    {
+     "t": "Espesor de 13 a 14 mm",
+     "por": "En adultos obliga a buscar otros datos."
+    },
+    {
+     "t": "FEVI menor de 50 %",
+     "por": "Es un criterio de disfunción sistólica."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Miocardiopatía hipertrófica (sem. 7), pág. 15",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-mcd-diam",
+   "area": "cardio",
+   "tema": "Miocardiopatías",
+   "dif": 3,
+   "enunciado": "Mujer de 45 años con disfunción sistólica. ¿Qué diámetro telediastólico del VI define dilatación en mujeres según el PPT?",
+   "opciones": [
+    {
+     "t": "Mayor de 52 mm",
+     "por": "En varones es mayor de 58 mm."
+    },
+    {
+     "t": "Mayor de 58 mm",
+     "por": "Es el corte para varones."
+    },
+    {
+     "t": "Mayor de 40 mm",
+     "por": "Es un valor normal."
+    },
+    {
+     "t": "Mayor de 70 mm",
+     "por": "No es el corte del PPT."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "MCD: dilatación (DTDVI >58 mm varón, >52 mujer) y FEVI <50 %.",
+   "fuente": "PPT Miocardiopatía dilatada, no dilatada y restrictiva (sem. 7), pág. 7",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-tv-criterio",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 3,
+   "enunciado": "Taquicardia de QRS ancho con morfología de bloqueo de rama izquierda. ¿Qué duración del QRS sugiere taquicardia ventricular según el PPT?",
+   "opciones": [
+    {
+     "t": "Mayor de 160 ms",
+     "por": "Con morfología de BRD el corte es >140 ms."
+    },
+    {
+     "t": "Mayor de 100 ms",
+     "por": "Es el corte del intervalo R-nadir de S."
+    },
+    {
+     "t": "Mayor de 120 ms",
+     "por": "Define QRS ancho, no TV."
+    },
+    {
+     "t": "Menor de 120 ms",
+     "por": "Sería QRS estrecho."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Otros criterios: disociación AV, concordancia precordial, ausencia de RS, intervalo R-nadir S >100 ms.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 29",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-hta-acv",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "dif": 3,
+   "enunciado": "Varón de 68 años con ACV isquémico hace 24 horas y PA de 160/95. Según la tabla del PPT, ¿cuándo se inicia el antihipertensivo y con qué meta?",
+   "opciones": [
+    {
+     "t": "Tras ≥72 h, meta <140/90",
+     "por": "Con IECA + tiazida."
+    },
+    {
+     "t": "De inmediato, meta <120/80",
+     "por": "Bajar bruscamente en la fase aguda es peligroso."
+    },
+    {
+     "t": "Nunca, por riesgo de hipoperfusión",
+     "por": "Sí se trata tras la fase aguda."
+    },
+    {
+     "t": "A los 6 meses, con meta <150/90",
+     "por": "No es lo del PPT."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Hipertensión arterial (sem. 4), pág. 24",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-evp-ruth",
+   "area": "cardio",
+   "tema": "Enfermedad vascular periférica",
+   "dif": 3,
+   "enunciado": "Varón de 72 años con dolor isquémico en reposo en el pie. ¿Qué estadio corresponde en Fontaine y en Rutherford?",
+   "opciones": [
+    {
+     "t": "Fontaine III, Rutherford 4",
+     "por": "Dolor isquémico en reposo."
+    },
+    {
+     "t": "Fontaine IIb, Rutherford 3",
+     "por": "Es claudicación severa."
+    },
+    {
+     "t": "Fontaine IV, Rutherford 5",
+     "por": "Es pérdida tisular menor."
+    },
+    {
+     "t": "Fontaine III, Rutherford 6",
+     "por": "Rutherford 6 es pérdida tisular mayor."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Rutherford: 0 asintomático; 1-3 claudicación leve, moderada, severa; 4 dolor en reposo; 5 pérdida tisular menor; 6 mayor.",
+   "fuente": "PPT Enfermedad vascular periférica (sem. 6), pág. 11",
+   "estilo": "p2"
+  }
+ ],
+ "tarjetas": []
+}

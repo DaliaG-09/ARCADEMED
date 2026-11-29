@@ -1,0 +1,465 @@
+{
+ "preguntas": [
+  {
+   "id": "p2-melasma",
+   "area": "derma",
+   "tema": "Discromías de la piel",
+   "dif": 3,
+   "enunciado": "Mujer de 39 años con manchas oscuras en el rostro desde hace un año, que aparecieron durante el embarazo y empeoran con el sol. Máculas hiperpigmentadas marrón claro, simétricas, de bordes irregulares, en mejillas, frente y labio superior, sin descamación. ¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    {
+     "t": "Melasma",
+     "por": "Embarazo, sol, máculas simétricas centrofaciales."
+    },
+    {
+     "t": "Lentigo solar",
+     "por": "Son máculas pequeñas en zonas fotoexpuestas de adultos mayores, no ligadas al embarazo."
+    },
+    {
+     "t": "Dermatitis de contacto pigmentada",
+     "por": "Tendría antecedente de contacto y prurito o eritema previo."
+    },
+    {
+     "t": "Nevo melanocítico",
+     "por": "Es una lesión única, no máculas simétricas."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Melasma: hiperpigmentación adquirida simétrica en zonas fotoexpuestas de la cara, más frecuente en mujeres, ligada a embarazo, anticonceptivos y sol.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 1 · PPT Discromías de la piel (sem. 14)",
+   "parcial2": true
+  },
+  {
+   "id": "p2-granuloma",
+   "area": "derma",
+   "tema": "Métodos diagnósticos en dermatología",
+   "dif": 3,
+   "enunciado": "En un examen dermatoscópico se observan orificios foliculares dilatados, halos perifoliculares blanquecinos, estructuras de pigmentación, tapones queratósicos foliculares y vasos ramificados elongados o lineales. ¿A qué patología corresponde este patrón?",
+   "opciones": [
+    {
+     "t": "Granuloma facial",
+     "por": "Es el patrón dermatoscópico descrito para el granuloma facial."
+    },
+    {
+     "t": "Enfermedad de Darier",
+     "por": "Muestra áreas amarillo-marronáceas poligonales rodeadas de halo blanquecino."
+    },
+    {
+     "t": "Eritema multiforme",
+     "por": "No tiene un patrón folicular así."
+    },
+    {
+     "t": "Dermatosis pigmentada purpúrica",
+     "por": "Muestra puntos y glóbulos rojos-cobrizos sobre fondo anaranjado."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Respuesta según la literatura de dermatoscopía (Lallas A, et al. Dermatology 2013); este detalle no aparece en el texto del PPT, así que es una pregunta 'rebuscada'.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 2 · complemento: Lallas A. Dermatology. 2013;227:35-8",
+   "parcial2": true
+  },
+  {
+   "id": "p2-rosacea",
+   "area": "derma",
+   "tema": "Acné y rosácea",
+   "dif": 3,
+   "enunciado": "Mujer de 35 años con pápulas eritematosas en forma de bóveda, pústulas pequeñas, eritema y telangiectasias en mejillas y barbilla; no presenta comedones ni prurito. ¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    {
+     "t": "Rosácea pápulopustulosa",
+     "por": "Pápulas y pústulas sobre eritema, sin comedones."
+    },
+    {
+     "t": "Acné",
+     "por": "Tendría comedones."
+    },
+    {
+     "t": "Rosácea eritematotelangiectásica",
+     "por": "Solo eritema y telangiectasias, sin pápulas ni pústulas."
+    },
+    {
+     "t": "Rosácea glandular (fimatosa)",
+     "por": "Engrosamiento cutáneo y fimas (rinofima)."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Clave: la ausencia de comedones descarta acné; la presencia de pápulas y pústulas define el subtipo pápulopustuloso.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 3 · PPT Acné y rosácea (sem. 14)",
+   "parcial2": true
+  },
+  {
+   "id": "p2-molusco",
+   "area": "derma",
+   "tema": "Enfermedades virales de la piel",
+   "dif": 3,
+   "enunciado": "Sobre el diagnóstico y manejo del molusco contagioso según el estado inmunológico, ¿cuál de los siguientes enunciados es FALSO?",
+   "opciones": [
+    {
+     "t": "El curetaje o la crioterapia son solo para inmunocompetentes, y los inmunosuprimidos solo reciben tratamiento sistémico",
+     "por": "Es falso: los procedimientos físicos también se usan en inmunosuprimidos."
+    },
+    {
+     "t": "El diagnóstico estándar es clínico y la biopsia queda restringida a los casos con duda diagnóstica",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "En un niño o adulto inmunocompetente, la vigilancia activa es una opción de manejo válida y aceptable",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La dermatoscopia es una herramienta de apoyo útil, dirigida sobre todo a casos de presentación atípica",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Pregunta tipo FALSO: las alternativas verdaderas parafrasean el PPT; la falsa agrega la palabra 'únicamente/exclusivamente'. En el inmunosuprimido además hay que descartar coinfección o diseminación.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 4 · PPT Enfermedades virales de la piel (sem. 15)",
+   "parcial2": true
+  },
+  {
+   "id": "p2-child",
+   "area": "gastro",
+   "tema": "Cirrosis hepática",
+   "dif": 3,
+   "enunciado": "Varón de 58 años con cirrosis, aumento del perímetro abdominal y edemas. Bilirrubina 2.8 mg/dL, albúmina 2.9 g/dL, INR 1.8, ascitis leve-moderada parcialmente controlada con diuréticos, sin encefalopatía. ¿Cuál es su Child-Pugh?",
+   "opciones": [
+    {
+     "t": "Child-Pugh B, 9 puntos",
+     "por": "2 + 2 + 2 + 2 + 1 = 9."
+    },
+    {
+     "t": "Child-Pugh A, 6 puntos",
+     "por": "Suma mal: todas las variables menos la encefalopatía valen 2."
+    },
+    {
+     "t": "Child-Pugh B, 8 puntos",
+     "por": "Falta un punto."
+    },
+    {
+     "t": "Child-Pugh C, 10 puntos",
+     "por": "Sobra un punto: no tiene encefalopatía."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Bilirrubina 2-3 = 2; albúmina 2.8-3.5 = 2; INR 1.7-2.3 = 2; ascitis leve-moderada controlada = 2; sin encefalopatía = 1. Total 9: clase B.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 6 · PPT Cirrosis hepática (sem. 13), lám. 11",
+   "parcial2": true
+  },
+  {
+   "id": "p2-gastritisB",
+   "area": "gastro",
+   "tema": "Gastritis aguda y crónica",
+   "dif": 3,
+   "enunciado": "Biopsia gástrica de un paciente con dispepsia crónica: infiltrado inflamatorio crónico con muchos linfocitos organizados en folículos linfoides, glándulas respetadas y mucosa sin atrofia. ¿Cuál es el diagnóstico anatomopatológico?",
+   "opciones": [
+    {
+     "t": "Gastritis infecciosa superficial (tipo B)",
+     "por": "Folículos linfoides sin atrofia: H. pylori en fase superficial."
+    },
+    {
+     "t": "Gastritis autoinmune (tipo A)",
+     "por": "Afecta cuerpo y fondo con atrofia y destrucción de células parietales."
+    },
+    {
+     "t": "Gastritis crónica con atrofia glandular incipiente",
+     "por": "El informe dice que no hay atrofia."
+    },
+    {
+     "t": "Gastritis atrófica por H. pylori",
+     "por": "Requiere pérdida de glándulas."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Los folículos linfoides son típicos de H. pylori. Si se respetan las glándulas, es superficial; si se pierden, es atrófica.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 7 · PPT Gastritis aguda y crónica (sem. 12)",
+   "parcial2": true
+  },
+  {
+   "id": "p2-fundo",
+   "area": "gastro",
+   "tema": "ERGE (reflujo gastroesofágico)",
+   "dif": 3,
+   "enunciado": "Mujer de 30 años con ERGE grave demostrada por pH-impedanciometría y esofagitis erosiva refractaria a IBP a dosis máximas, que no quiere depender de medicación. Se plantea fundoplicatura laparoscópica. ¿Qué condición es una contraindicación?",
+   "opciones": [
+    {
+     "t": "Gastroparesia no controlada",
+     "por": "Es contraindicación, junto con hernia hiatal gigante e íleo."
+    },
+    {
+     "t": "Esófago de Barrett en la biopsia",
+     "por": "Es una indicación, no una contraindicación."
+    },
+    {
+     "t": "Edad menor de 30 años",
+     "por": "Los jóvenes que necesitarían IBP de por vida son buenos candidatos."
+    },
+    {
+     "t": "Esofagitis erosiva que no cicatriza",
+     "por": "Es una indicación de cirugía."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Indicaciones: ERGE complicada (esofagitis grave, estenosis, Barrett), refractaria, jóvenes con supresión ácida de por vida. Contraindicaciones: hernia hiatal gigante, íleo, gastroparesia no controlada, ausencia de peristalsis.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 8 · PPT ERGE (sem. 12)",
+   "parcial2": true
+  },
+  {
+   "id": "p2-dispepsia",
+   "area": "gastro",
+   "tema": "Dispepsia y síndrome de intestino irritable",
+   "dif": 3,
+   "enunciado": "Mujer de 40 años con 8 meses de saciedad precoz y plenitud posprandial 4 días por semana, sin pirosis, epigastralgia ni alarmas. H. pylori erradicado (control negativo), síntomas iguales. Endoscopía con biopsias normal. ¿Diagnóstico?",
+   "opciones": [
+    {
+     "t": "Dispepsia funcional: distrés posprandial",
+     "por": "Plenitud posprandial y saciedad precoz ≥3 días/semana."
+    },
+    {
+     "t": "Dispepsia orgánica por gastritis no detectada",
+     "por": "La endoscopía con biopsias es normal."
+    },
+    {
+     "t": "Dispepsia asociada a H. pylori persistente",
+     "por": "Se erradicó y los síntomas no cambiaron."
+    },
+    {
+     "t": "Dispepsia funcional: dolor epigástrico",
+     "por": "Requiere dolor o ardor epigástrico."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Roma IV: distrés posprandial (plenitud, saciedad precoz, ≥3 días/semana) vs dolor epigástrico (dolor o ardor, ≥1 día/semana). Si los síntomas persisten tras erradicar H. pylori, es funcional.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 9 · PPT Trastornos funcionales del aparato digestivo (sem. 12)",
+   "parcial2": true
+  },
+  {
+   "id": "p2-kdigo",
+   "area": "nefro",
+   "tema": "Enfermedad renal crónica",
+   "dif": 3,
+   "enunciado": "Varón de 65 años con HTA y DM2, cansancio y edema leve. Creatinina 2.0 mg/dL, TFG 35 mL/min/1.73 m², cociente albúmina/creatinina 520 mg/g, estables desde hace 6 meses. ¿Categoría KDIGO?",
+   "opciones": [
+    {
+     "t": "ERC G3b A3",
+     "por": "TFG 30-44 y ACR >300."
+    },
+    {
+     "t": "ERC G3a A2",
+     "por": "G3a es 45-59 y A2 es 30-300."
+    },
+    {
+     "t": "ERC G4 A3",
+     "por": "G4 es 15-29."
+    },
+    {
+     "t": "ERC G3b A2",
+     "por": "El ACR de 520 es A3."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "G3b = 30-44; A3 = >300 mg/g.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 10 · PPT Enfermedad renal crónica (sem. 11)",
+   "parcial2": true
+  },
+  {
+   "id": "p2-gnrp",
+   "area": "nefro",
+   "tema": "Síndrome nefrítico",
+   "dif": 3,
+   "enunciado": "Adulto joven con insuficiencia renal de instalación en semanas, ANCA positivo y biopsia con glomerulonefritis crescéntica sin depósitos inmunes en la inmunofluorescencia. ¿Qué tipo de GNRP es?",
+   "opciones": [
+    {
+     "t": "GNRP tipo III (pauciinmune)",
+     "por": "ANCA + sin depósitos."
+    },
+    {
+     "t": "GNRP tipo I (Goodpasture)",
+     "por": "Daría depósito lineal de IgG anti-MBG."
+    },
+    {
+     "t": "GNRP tipo II (inmunocomplejos)",
+     "por": "Daría depósitos granulares."
+    },
+    {
+     "t": "GNRP tipo IV por vía clásica del complemento",
+     "por": "No es una categoría de la clasificación."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "GNRP: I anti-MBG (lineal), II inmunocomplejos (granular: lupus, posinfecciosa, IgA), III pauciinmune (ANCA, vasculitis).",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 12 · PPT Glomerulopatías (sem. 9-10)",
+   "parcial2": true
+  },
+  {
+   "id": "p2-tbprim",
+   "area": "nefro",
+   "tema": "Tuberculosis renal y de vías urinarias",
+   "dif": 3,
+   "enunciado": "Mujer de 20 años, contacto estrecho de un familiar con TB pulmonar bacilífera. M. tuberculosis ingresó por vía respiratoria, pero no tiene tos, fiebre, baja de peso ni molestias urinarias. ¿Cómo se caracteriza habitualmente esta infección primaria?",
+   "opciones": [
+    {
+     "t": "Infección primaria pulmonar o ganglionar, a menudo silente",
+     "por": "La primoinfección suele ser subclínica."
+    },
+    {
+     "t": "Enfermedad fulminante que destruye la corteza renal en semanas",
+     "por": "La TB renal es tardía, años después."
+    },
+    {
+     "t": "Infección localizada en ganglios mesentéricos urinarios",
+     "por": "No existe esa localización."
+    },
+    {
+     "t": "Reactivación inmediata mediada por anticuerpos",
+     "por": "La inmunidad frente a TB es celular, y la reactivación es tardía."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La TB renal aparece años después por diseminación hematógena desde el foco primario.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 13 · PPT Tuberculosis renal y de vías urinarias (sem. 11)",
+   "parcial2": true
+  },
+  {
+   "id": "p2-sirs",
+   "area": "gastro",
+   "tema": "Pancreatitis aguda y crónica",
+   "dif": 3,
+   "tipo": "rc",
+   "sub": "directa",
+   "enunciado": "Desarrolle los criterios clínicos y bioquímicos que permiten identificar el síndrome de respuesta inflamatoria sistémica (SIRS) y explique su importancia en la predicción de gravedad en pancreatitis aguda.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "FC >90 lpm.",
+     "w": 0.25
+    },
+    {
+     "t": "FR >20 rpm o PaCO2 <32 mmHg.",
+     "w": 0.25
+    },
+    {
+     "t": "Temperatura >38 °C (o <36 °C).",
+     "w": 0.25
+    },
+    {
+     "t": "Leucocitos >12 000 o <4 000/µL.",
+     "w": 0.25
+    },
+    {
+     "t": "SIRS en el primer día tiene alta sensibilidad para predecir pancreatitis grave; si persiste >48 h refleja inflamación que puede llevar a falla multiorgánica.",
+     "w": 1.0
+    }
+   ],
+   "explicacion": "Es la pregunta directa del Parcial 2.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 5 (solucionario oficial)",
+   "parcial2": true
+  },
+  {
+   "id": "p2-nefrotico",
+   "area": "nefro",
+   "tema": "Síndrome nefrótico",
+   "dif": 3,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Escolar de 7 años con atopia, con edema generalizado (anasarca) de inicio brusco, proteinuria masiva (>40 mg/m²/hora), albúmina 1.8 g/dL y presión arterial normal. Se inicia corticoide empírico.\n\nSustente el diagnóstico que plantearía y el régimen terapéutico inicial recomendado en niños.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "Síndrome nefrótico (proteinuria nefrótica, hipoalbuminemia, edema) por enfermedad de cambios mínimos.",
+     "w": 0.5
+    },
+    {
+     "t": "Sustento: niño escolar, inicio brusco, PA normal, sin hematuria; es la causa más frecuente de nefrótico pediátrico.",
+     "w": 0.5
+    },
+    {
+     "t": "Prednisona oral 2 mg/kg/día por 4-6 semanas.",
+     "w": 0.5
+    },
+    {
+     "t": "Luego descenso progresivo; alta tasa de remisión (corticosensible).",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "Es la pregunta de caso del Parcial 2.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 15 (solucionario oficial)",
+   "parcial2": true
+  },
+  {
+   "id": "x-gas-p2",
+   "area": "nefro",
+   "tema": "Gases arteriales (casos)",
+   "dif": 3,
+   "tipo": "rc",
+   "sub": "caso",
+   "enunciado": "Varón de 65 años traído a emergencia por disnea de inicio brusco. Gasometría: pH 7.10; pCO2 55 mmHg; HCO3 16 mEq/L; Na 136 mEq/L; Cl 100 mEq/L.\n\nInterpreta y justifica el estado ácido-base: ¿cuál es el trastorno primario? Halla el anion gap si corresponde. ¿El trastorno está compensado? Sustenta e interpreta.",
+   "pts": 2,
+   "puntos": [
+    {
+     "t": "pH muy bajo con pCO2 alta y HCO3 bajo: acidosis respiratoria y metabólica a la vez.",
+     "w": 0.5
+    },
+    {
+     "t": "Anion gap = 136 − (100 + 16) = 20: elevado.",
+     "w": 0.5
+    },
+    {
+     "t": "Winter: pCO2 esperada = 1.5 × 16 + 8 = 32 ± 2; la real (55) es mucho mayor: no compensado, hay acidosis respiratoria añadida.",
+     "w": 0.5
+    },
+    {
+     "t": "Conclusión: acidosis metabólica con anion gap elevado más acidosis respiratoria (trastorno mixto).",
+     "w": 0.5
+    }
+   ],
+   "explicacion": "Es la pregunta de gases del Parcial 2.",
+   "fuente": "Parcial 2 real (27/11/2026, secciones B, E, H), pregunta 5 (solucionario oficial)",
+   "parcial2": true
+  }
+ ],
+ "tarjetas": []
+}
