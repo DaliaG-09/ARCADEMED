@@ -141,7 +141,7 @@
     }
    ],
    "correcta": 0,
-   "explicacion": "",
+   "explicacion": "Esta es la falsa: su sensibilidad es 42-52 %.",
    "fuente": "PPT Tuberculosis renal y de vías urinarias (sem. 10-11), lám. 17",
    "estilo": "p2"
   },
@@ -344,7 +344,7 @@
     }
    ],
    "correcta": 0,
-   "explicacion": "",
+   "explicacion": "Esta es la falsa: se hace a las 6-8 semanas.",
    "fuente": "PPT Enfermedad úlcero péptica (sem. 12), lám. 18",
    "estilo": "p2"
   },
@@ -402,7 +402,7 @@
     }
    ],
    "correcta": 0,
-   "explicacion": "",
+   "explicacion": "Esta es la falsa: eso describe al piógeno.",
    "fuente": "PPT Abscesos y quistes hepáticos (sem. 13), lám. 36 y 40",
    "estilo": "p2"
   },
@@ -431,7 +431,7 @@
     }
    ],
    "correcta": 0,
-   "explicacion": "",
+   "explicacion": "Alternativa para alérgicos (o levofloxacino + claritromicina).",
    "fuente": "PPT Gastritis aguda y crónica (sem. 12), lám. 24",
    "estilo": "p2"
   },
@@ -547,7 +547,7 @@
     }
    ],
    "correcta": 0,
-   "explicacion": "",
+   "explicacion": "No es un uso de la lámpara de Wood.",
    "fuente": "PPT Métodos diagnósticos en dermatología (sem. 14), lám. 18",
    "estilo": "p2"
   },
@@ -576,7 +576,7 @@
     }
    ],
    "correcta": 0,
-   "explicacion": "",
+   "explicacion": "Cara completa con muchas papulopústulas y escasos nódulos.",
    "fuente": "PPT Acné y rosácea (sem. 14), lám. 12",
    "estilo": "p2"
   },
@@ -634,7 +634,7 @@
     }
    ],
    "correcta": 0,
-   "explicacion": "",
+   "explicacion": "Solo en cuadros muy extensos o con angioedema.",
    "fuente": "PPT Urticaria aguda y crónica (sem. 14), lám. 15",
    "estilo": "p2"
   },
@@ -663,7 +663,7 @@
     }
    ],
    "correcta": 0,
-   "explicacion": "",
+   "explicacion": "Esta es la falsa: se reservan para casos severos o extensos.",
    "fuente": "PPT Micosis en dermatología (sem. 15), lám. 30",
    "estilo": "p2"
   }

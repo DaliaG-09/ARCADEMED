@@ -37,12 +37,12 @@
    "enunciado": "¿Cuál es la forma más frecuente de tuberculosis intestinal?",
    "opciones": [
     {
-     "t": "La ulcerativa (60 %), con lesiones superficiales",
+     "t": "La ulcerativa (60 %), superficial",
      "por": "Es considerada un proceso virulento.",
      "full": "La ulcerativa (60 %), con lesiones superficiales de la mucosa y alta mortalidad"
     },
     {
-     "t": "La hipertrófica (10 %)",
+     "t": "La hipertrófica (10 %), con masa en ciego",
      "por": "Son áreas de fibrosis y cicatrización con apariencia de carcinoma."
     },
     {
@@ -50,7 +50,7 @@
      "por": "Es la segunda en frecuencia."
     },
     {
-     "t": "La peritoneal seca (5 %)",
+     "t": "La peritoneal seca o plástica (5 %)",
      "por": "Es una forma peritoneal, no una forma intestinal."
     }
    ],

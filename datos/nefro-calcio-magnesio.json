@@ -71,15 +71,15 @@
      "full": "Hipoparatiroidismo (por ejemplo tras una cirugía de cuello); también puede deberse a hipomagnesemia"
     },
     {
-     "t": "Deficiencia de vitamina D",
+     "t": "Deficiencia de vitamina D por mala absorción",
      "por": "Cursa con PTH alta, porque la glándula intenta compensar."
     },
     {
-     "t": "Enfermedad renal crónica",
+     "t": "Enfermedad renal crónica avanzada (estadio 5)",
      "por": "Cursa con PTH alta y fósforo alto."
     },
     {
-     "t": "Pseudohipoparatiroidismo",
+     "t": "Pseudohipoparatiroidismo (resistencia a PTH)",
      "por": "Es resistencia a la PTH: la PTH está alta."
     }
    ],

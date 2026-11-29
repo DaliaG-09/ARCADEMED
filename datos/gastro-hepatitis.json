@@ -98,15 +98,15 @@
      "full": "Replicación viral, en infectados con cepa salvaje"
     },
     {
-     "t": "Inmunidad por vacunación",
+     "t": "Inmunidad adquirida por la vacunación",
      "por": "La vacuna produce solo anti-HBs."
     },
     {
-     "t": "Exposición previa al virus",
+     "t": "Exposición previa al virus, ya resuelta",
      "por": "La exposición la indica el anti-HBc."
     },
     {
-     "t": "Infección aguda reciente",
+     "t": "Infección aguda reciente (ventana)",
      "por": "La infección aguda se marca con IgM anti-HBc."
     }
    ],

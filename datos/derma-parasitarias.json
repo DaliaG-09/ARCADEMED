@@ -274,15 +274,15 @@
      "full": "Crema en todo el cuerpo por 8-14 horas; repetir a los 7 días"
     },
     {
-     "t": "Solo sobre las lesiones, por 1 hora",
+     "t": "Solo sobre las lesiones visibles, por 1 hora",
      "por": "No es el esquema indicado."
     },
     {
-     "t": "Una vez al mes en todo el cuerpo",
+     "t": "Una vez al mes en todo el cuerpo, sin repetir dosis",
      "por": "No es el esquema."
     },
     {
-     "t": "Solo en cuero cabelludo, por 8 horas",
+     "t": "Solo en el cuero cabelludo, durante 8 horas",
      "por": "Es para pediculosis, no el esquema de sarna."
     }
    ],
@@ -298,20 +298,20 @@
    "enunciado": "¿Cuándo se prefiere ivermectina oral en escabiosis?",
    "opciones": [
     {
-     "t": "Casos extensos, costrosos, brotes o mala adherencia",
+     "t": "Extensos, costrosos, brotes o mala adherencia",
      "por": "La ivermectina 200 μg/kg está indicada en casos extensos, costrosos o brotes institucionales, o con mala adherencia al tratamiento tópico.",
      "full": "Escabiosis extensa, costrosa, en brotes o con mala adherencia al tópico"
     },
     {
-     "t": "Solo en lesiones únicas y localizadas",
+     "t": "Solo en lesiones únicas y muy localizadas",
      "por": "La primera línea es permetrina tópica."
     },
     {
-     "t": "En lactantes menores de 2 meses",
+     "t": "En lactantes menores de 2 meses de edad",
      "por": "No es la indicación."
     },
     {
-     "t": "Como primera línea en todos los casos",
+     "t": "Como primera línea en todos los casos de sarna",
      "por": "Sí está indicada en esos casos."
     }
    ],
@@ -361,15 +361,15 @@
      "full": "Extracción mecánica de larvas; ivermectina si hay múltiples"
     },
     {
-     "t": "Permetrina 5 % en todo el cuerpo",
+     "t": "Permetrina al 5 % en todo el cuerpo durante 8 horas",
      "por": "Es para escabiosis."
     },
     {
-     "t": "Antimoniales por vía intralesional",
+     "t": "Antimoniales por vía intralesional semanal",
      "por": "Son para leishmaniasis."
     },
     {
-     "t": "Solo antihistamínicos orales",
+     "t": "Solo antihistamínicos orales y observar",
      "por": "No tratan la larva."
     }
    ],
@@ -390,15 +390,15 @@
      "full": "Antihistamínicos orales"
     },
     {
-     "t": "Ketoconazol oral",
+     "t": "Ketoconazol oral por 2 semanas",
      "por": "No alivia el prurito."
     },
     {
-     "t": "Isotretinoína oral",
+     "t": "Isotretinoína oral a dosis baja",
      "por": "No se usa en el manejo sintomático."
     },
     {
-     "t": "Mupirocina siempre",
+     "t": "Mupirocina tópica en todos los casos",
      "por": "Solo si hay sobreinfección bacteriana."
     }
    ],

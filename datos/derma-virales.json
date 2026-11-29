@@ -42,15 +42,15 @@
      "full": "Genotipos 16, 18, 31 y 33"
     },
     {
-     "t": "Los tipos 6 y 11 de VPH",
+     "t": "Los tipos 6 y 11 de VPH (bajo riesgo)",
      "por": "Producen verrugas genitales benignas."
     },
     {
-     "t": "Los tipos 1, 2 y 4 de VPH",
+     "t": "Los tipos 1, 2 y 4 de VPH (verrugas)",
      "por": "Producen verrugas plantares."
     },
     {
-     "t": "Los tipos 2 y 7 de VPH",
+     "t": "Los tipos 2 y 7 de VPH (del carnicero)",
      "por": "No son los oncogénicos descritos."
     }
    ],
@@ -158,11 +158,11 @@
      "full": "Papilomas exofíticos sésiles que pueden extenderse a vagina, uretra o ano"
     },
     {
-     "t": "Pápulas umbilicadas perladas de 2-5 mm",
+     "t": "Pápulas umbilicadas perladas de 2 a 5 mm",
      "por": "Son del molusco."
     },
     {
-     "t": "Placas anulares con borde activo",
+     "t": "Placas anulares con un borde activo y descamativo",
      "por": "Son de tiña corporis."
     },
     {
@@ -362,15 +362,15 @@
      "full": "Células gigantes epiteliales multinucleadas"
     },
     {
-     "t": "Hifas ramificadas y tabicadas",
+     "t": "Hifas ramificadas y tabicadas en la muestra",
      "por": "Se ven con KOH en micosis."
     },
     {
-     "t": "Cuerpos de inclusión de molusco",
+     "t": "Cuerpos de inclusión de molusco contagioso",
      "por": "No es lo que muestra el Tzanck."
     },
     {
-     "t": "Acantólisis sin células gigantes",
+     "t": "Acantólisis aislada sin células gigantes",
      "por": "No es el hallazgo descrito."
     }
    ],
@@ -420,15 +420,15 @@
      "full": "Reactivación del virus varicela zóster latente en ganglios de raíces dorsales"
     },
     {
-     "t": "Primoinfección por herpes simple 2",
+     "t": "Primoinfección por el virus herpes simple 2",
      "por": "No es la causa."
     },
     {
-     "t": "Reactivación del virus del papiloma",
+     "t": "Reactivación del virus del papiloma humano",
      "por": "No es la causa del herpes zóster."
     },
     {
-     "t": "Infección por un poxvirus",
+     "t": "Infección por un poxvirus (molusco contagioso)",
      "por": "Es la causa del molusco, no del zóster."
     }
    ],
@@ -589,20 +589,20 @@
    "enunciado": "¿Qué vacuna contra el zóster es más eficaz?",
    "opciones": [
     {
-     "t": "Shingrix (recombinante), con 97 % de eficacia",
+     "t": "Shingrix (recombinante), 97 % de eficacia",
      "por": "Shingrix, aprobada en 2017, es más eficaz que la vacuna viva Zostavax, que reduce el zóster 51 % y la neuralgia posherpética 67 %.",
      "full": "Shingrix (recombinante con adyuvante), eficacia de 97 %"
     },
     {
-     "t": "Zostavax (vacuna viva atenuada)",
+     "t": "Zostavax (vacuna de virus vivo atenuado)",
      "por": "Es menos eficaz."
     },
     {
-     "t": "Vacuna BCG intradérmica",
+     "t": "Vacuna BCG por vía intradérmica en adultos",
      "por": "No previene zóster."
     },
     {
-     "t": "Vacuna antineumocócica conjugada",
+     "t": "Vacuna antineumocócica conjugada de 20 serotipos",
      "por": "No previene zóster."
     }
    ],

@@ -537,15 +537,15 @@
      "por": "Escabiosis costrosa o brotes se tratan con ivermectina oral; es de muy alta carga parasitaria y muy contagiosa."
     },
     {
-     "t": "Solo emolientes.",
+     "t": "Solo emolientes y observación.",
      "por": "No elimina el ácaro."
     },
     {
-     "t": "Corticoide tópico.",
+     "t": "Corticoide tópico de alta potencia.",
      "por": "No trata la infestación."
     },
     {
-     "t": "Antibiótico oral.",
+     "t": "Antibiótico oral de amplio espectro por 7 días.",
      "por": "Se usa solo para sobreinfección bacteriana."
     },
     {
@@ -598,19 +598,19 @@
    "enunciado": "Se quiere estudiar un paciente con ampollas y evaluar la etiología por la citología de la base de la ampolla. ¿Qué prueba usas y qué hallazgo apoya herpes?",
    "opciones": [
     {
-     "t": "Test de Tzanck; células gigantes epiteliales multinucleadas.",
+     "t": "Test de Tzanck; células gigantes multinucleadas.",
      "por": "Orienta a herpes simple o zóster, pero no los distingue entre sí."
     },
     {
-     "t": "Luz de Wood; fluorescencia verde.",
+     "t": "Luz de Wood; fluorescencia verde amarillenta.",
      "por": "Sirve para dermatofitos, no para herpes."
     },
     {
-     "t": "KOH; hifas.",
+     "t": "KOH al 10 %; hifas tabicadas y esporas.",
      "por": "Es para micosis."
     },
     {
-     "t": "Prueba de parche.",
+     "t": "Prueba de parche; reacción eccematosa a las 48 h.",
      "por": "Es para dermatitis de contacto."
     },
     {

@@ -40,15 +40,15 @@
      "por": "La insulina y los agonistas β2 (salbutamol) meten el potasio a la célula; el sodio sérico no cambia pero el potasio sí baja, aunque el cuerpo no lo haya perdido."
     },
     {
-     "t": "Diarrea y uso de laxantes",
+     "t": "Diarrea crónica y el uso frecuente de laxantes",
      "por": "Es una pérdida por el tubo digestivo, no una redistribución."
     },
     {
-     "t": "Diuréticos de asa o tiazidas",
+     "t": "Diuréticos de asa o tiazidas en dosis altas",
      "por": "Es una pérdida por la orina, no una redistribución."
     },
     {
-     "t": "Baja ingesta de potasio",
+     "t": "Baja ingesta de potasio en la dieta diaria",
      "por": "Es un déficit de aporte, no una redistribución."
     }
    ],
@@ -68,15 +68,15 @@
      "por": "En el hiperaldosteronismo primario la aldosterona está alta de forma autónoma, retiene sodio (hipertensión) y elimina potasio. La renina baja porque el volumen alto la frena."
     },
     {
-     "t": "Síndrome de Bartter",
+     "t": "Síndrome de Bartter (tubulopatía)",
      "por": "En Bartter la presión es normal o baja, y renina y aldosterona están altas."
     },
     {
-     "t": "Síndrome de Liddle",
+     "t": "Síndrome de Liddle (canal ENaC)",
      "por": "En Liddle hay hipertensión con potasio bajo, pero la aldosterona está suprimida (no alta)."
     },
     {
-     "t": "Ingesta de diuréticos",
+     "t": "Ingesta encubierta de diuréticos",
      "por": "Con diuréticos, la renina está alta por la pérdida de volumen."
     }
    ],

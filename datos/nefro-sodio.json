@@ -333,19 +333,19 @@
    "enunciado": "Mujer de 76 años, 46 kg, Na⁺ 112 mEq/L, tratada con NaCl 3 % (513 mEq/L). Con ACT = 0.45 × peso, el sodio sube unos 18 mEq/L por litro infundido. ¿Qué volumen se necesita para subir 8 mEq/L en 24 horas?",
    "opciones": [
     {
-     "t": "≈ 440 mL en 24 horas (≈ 18 mL/h)",
+     "t": "≈ 440 mL/24 h (≈ 18 mL/h)",
      "por": "8 / 18.2 = 0.44 L (con 18.5 sale unos 433 mL). Es la misma meta de 8 mEq/L en 24 horas."
     },
     {
-     "t": "1000 mL en 24 horas",
+     "t": "1000 mL en 24 horas (≈ 42 mL/h)",
      "por": "Subiría 18 mEq/L, demasiado."
     },
     {
-     "t": "≈ 2200 mL en 24 horas",
+     "t": "≈ 2200 mL en 24 horas (≈ 92 mL/h)",
      "por": "Dividiste al revés (18.2/8)."
     },
     {
-     "t": "≈ 150 mL en 24 horas",
+     "t": "≈ 150 mL en 24 horas (≈ 6 mL/h)",
      "por": "Subiría menos de 3 mEq/L."
     }
    ],
@@ -449,19 +449,19 @@
    "enunciado": "Varón de 76 años, 68 kg, Na⁺ 168 mEq/L, deshidratado y febril. Usarás dextrosa 5 % + 1 ampolla de NaCl 20 % (Na⁺ de la mezcla 68 mEq/L). ACT = 0.5 × peso. ¿Cuánto cambia el Na⁺ por litro infundido?",
    "opciones": [
     {
-     "t": "≈ −2.9 mEq/L (baja)",
+     "t": "≈ −2.9 mEq/L",
      "por": "ACT = 0.5 × 68 = 34. (68 − 168)/(34+1) = −2.86."
     },
     {
-     "t": "≈ −4.8 mEq/L",
+     "t": "≈ −4.8 mEq/L (baja)",
      "por": "Usaste dextrosa 5 % sola (sin sodio)."
     },
     {
-     "t": "≈ −0.4 mEq/L",
+     "t": "≈ −0.4 mEq/L (casi no cambia)",
      "por": "Usaste NaCl 0.9 % (154 mEq/L) en lugar de la mezcla con 68."
     },
     {
-     "t": "≈ +2.9 mEq/L",
+     "t": "≈ +2.9 mEq/L (sube)",
      "por": "El sodio baja, no sube: el signo es negativo."
     }
    ],
@@ -483,15 +483,15 @@
      "por": "Se controla el sodio de forma seriada y se valora la mejoría de los síntomas neurológicos."
     },
     {
-     "t": "20 mEq/L en las primeras 24 horas",
+     "t": "Hasta 20 mEq/L durante las primeras 24 horas",
      "por": "Bajar el sodio tan rápido hace entrar agua a las neuronas y causa edema cerebral."
     },
     {
-     "t": "Corregir completamente en 1 hora",
+     "t": "Corregir por completo en la primera hora",
      "por": "Es muy rápido y peligroso."
     },
     {
-     "t": "No existe límite de descenso",
+     "t": "No existe un límite para el descenso",
      "por": "Sí hay un límite de seguridad."
     }
    ],

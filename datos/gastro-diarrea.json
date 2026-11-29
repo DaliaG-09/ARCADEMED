@@ -260,15 +260,15 @@
      "full": "Diarrea acuosa osmótica, por ejemplo malabsorción de carbohidratos, celiaquía, laxantes osmóticos o antiácidos"
     },
     {
-     "t": "Diarrea secretora",
+     "t": "Diarrea secretora (cólera, tumores)",
      "por": "Persiste con el ayuno, con síntomas nocturnos y brecha osmótica menor de 50 mOsm/kg."
     },
     {
-     "t": "Diarrea grasa (esteatorrea)",
+     "t": "Diarrea grasa o esteatorrea de origen pancreático",
      "por": "Se confirma con grasa fecal elevada y es característica de los trastornos malabsortivos."
     },
     {
-     "t": "Diarrea inflamatoria",
+     "t": "Diarrea inflamatoria (EII, invasiva)",
      "por": "Se acompaña de fiebre, sangre y moco, con calprotectina fecal elevada."
     }
    ],

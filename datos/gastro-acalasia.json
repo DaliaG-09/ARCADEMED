@@ -104,15 +104,15 @@
      "full": "Manometría esofágica de alta resolución: presión del EEI aumentada con relajación incompleta y ausencia de peristalsis"
     },
     {
-     "t": "Esofagograma con bario",
+     "t": "Esofagograma con bario (trago de bario)",
      "por": "Sugiere el diagnóstico, pero no es el estándar de oro."
     },
     {
-     "t": "Endoscopía digestiva alta",
+     "t": "Endoscopía digestiva alta con biopsia",
      "por": "Sirve para descartar cáncer o pseudoacalasia, no para confirmar."
     },
     {
-     "t": "pH-metría de 24 horas",
+     "t": "pH-metría o impedancia de 24 horas",
      "por": "Mide reflujo ácido y no evalúa la relajación del EEI."
     }
    ],

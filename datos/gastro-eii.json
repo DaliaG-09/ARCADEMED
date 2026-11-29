@@ -181,19 +181,19 @@
    "enunciado": "¿Qué imagen radiológica se asocia a la colitis ulcerosa crónica y cuál es el estudio de elección?",
    "opciones": [
     {
-     "t": "Colon sin haustras en 'tubo de plomo'; colonoscopía con biopsia",
+     "t": "Colon sin haustras en 'tubo de plomo'; colonoscopía",
      "por": "La TAC solo se usa para evaluar complicaciones."
     },
     {
-     "t": "Mucosa en 'empedrado'; enterorresonancia",
+     "t": "Mucosa en 'empedrado' con fístulas; enterorresonancia",
      "por": "Son hallazgos del Crohn."
     },
     {
-     "t": "Pico de pájaro en el esófago; la manometría",
+     "t": "Imagen en pico de pájaro del esófago; manometría",
      "por": "Es la imagen de la acalasia."
     },
     {
-     "t": "Doble burbuja; la ecografía",
+     "t": "Signo de la doble burbuja en el abdomen; ecografía",
      "por": "Es el signo de la atresia duodenal."
     }
    ],
@@ -270,15 +270,15 @@
      "full": "Mesalazina (5-ASA), por vía tópica en supositorios, enemas o espuma durante 4 a 6 semanas"
     },
     {
-     "t": "Infliximab como primera línea",
+     "t": "Infliximab endovenoso como primera línea",
      "por": "Los biológicos se reservan para formas moderadas a graves o refractarias."
     },
     {
-     "t": "Ciclosporina intravenosa",
+     "t": "Ciclosporina intravenosa en dosis plena",
      "por": "Es terapia de rescate en CU grave corticorrefractaria."
     },
     {
-     "t": "Colectomía de entrada",
+     "t": "Colectomía total de entrada sin tratamiento",
      "por": "Solo se opera en urgencia o refractariedad."
     }
    ],
