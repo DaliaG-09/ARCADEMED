@@ -1,0 +1,672 @@
+{
+ "preguntas": [
+  {
+   "id": "r-nf-akin",
+   "area": "nefro",
+   "tema": "Injuria renal aguda",
+   "dif": 3,
+   "enunciado": "Un residente compara RIFLE, AKIN y KDIGO para clasificar la injuria renal aguda. ¿Qué agregó AKIN respecto a RIFLE?",
+   "opciones": [
+    {
+     "t": "Cambio de creatinina en 48 horas",
+     "por": "Y redujo las categorías a 3 estadios."
+    },
+    {
+     "t": "Usar solo la diuresis como criterio de etapa",
+     "por": "Mantiene creatinina y diuresis."
+    },
+    {
+     "t": "Medir cistatina C en lugar de creatinina",
+     "por": "No es lo que agregó."
+    },
+    {
+     "t": "Aumentar a 5 categorías con pérdida y ERC",
+     "por": "RIFLE tiene 5; AKIN las redujo a 3."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "AKIN mantiene la lógica de RIFLE pero exige el cambio dentro de 48 horas y reduce a AKI-I, II y III (luego unificados en KDIGO).",
+   "fuente": "PPT Injuria renal aguda (sem. 9), lám. 10",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-nf-lupus",
+   "area": "nefro",
+   "tema": "Glomerulopatías secundarias",
+   "dif": 3,
+   "enunciado": "Mujer de 26 años con LES y biopsia renal: proliferación en más del 50 % de los glomérulos con depósitos subendoteliales extensos en 'asas de alambre'. ¿Qué clase ISN/RPS es?",
+   "opciones": [
+    {
+     "t": "Clase IV (difusa)",
+     "por": "Proliferación en la mayoría de glomérulos con asas de alambre."
+    },
+    {
+     "t": "Clase III (focal)",
+     "por": "Afecta a menos del 50 % de los glomérulos."
+    },
+    {
+     "t": "Clase V (membranosa)",
+     "por": "Da depósitos subepiteliales y nefrótico."
+    },
+    {
+     "t": "Clase II (mesangial)",
+     "por": "Solo proliferación mesangial."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Clases: I mínima mesangial; II proliferativa mesangial; III focal (<50 %); IV difusa; V membranosa; VI esclerosante avanzada.",
+   "fuente": "PPT Glomerulopatías II: secundarias (sem. 9), lám. 12-14",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-nf-k",
+   "area": "nefro",
+   "tema": "Potasio",
+   "dif": 3,
+   "enunciado": "Varón de 70 años en hemodiálisis con K⁺ de 9.4 mEq/L. Según el PPT, ¿qué trazado esperas en el EKG con ese valor?",
+   "opciones": [
+    {
+     "t": "Onda sinusoidal o asistolia",
+     "por": "Por encima de 9 mEq/L."
+    },
+    {
+     "t": "Solo ondas T picudas",
+     "por": "Aparecen alrededor de 6 mEq/L."
+    },
+    {
+     "t": "Onda U prominente",
+     "por": "Es de hipopotasemia."
+    },
+    {
+     "t": "Descenso del ST con T aplanada",
+     "por": "Es de hipopotasemia."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Hiperpotasemia: ~6 T picudas; más alto, QRS ancho; >9 onda sinusoidal o asistolia.",
+   "fuente": "PPT Potasio (sem. 9), lám. 22",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-nf-ca",
+   "area": "nefro",
+   "tema": "Calcio y magnesio",
+   "dif": 3,
+   "enunciado": "Mujer de 68 años con cáncer de mama y calcio sérico de 16 mg/dL, confusa. Según el PPT, ¿qué añades al suero salino y al diurético de asa?",
+   "opciones": [
+    {
+     "t": "Bifosfonato y calcitonina",
+     "por": "Es la hipercalcemia severa (>15)."
+    },
+    {
+     "t": "Solo aumentar el volumen de suero salino",
+     "por": "Es el manejo de la moderada."
+    },
+    {
+     "t": "Gluconato de calcio endovenoso",
+     "por": "Empeora la hipercalcemia."
+    },
+    {
+     "t": "Hidroclorotiazida por vía oral",
+     "por": "Retiene calcio."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Moderada (11.5-15): salino y diurético de asa. Severa (>15): añadir bifosfonatos (pamidronato, zoledronato) y calcitonina.",
+   "fuente": "PPT Calcio y magnesio (sem. 9)",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-nf-tbc",
+   "area": "nefro",
+   "tema": "Tuberculosis renal y de vías urinarias",
+   "dif": 3,
+   "enunciado": "Sobre el diagnóstico de la TB renal, ¿cuál de los siguientes enunciados es FALSO?",
+   "opciones": [
+    {
+     "t": "La baciloscopía en orina tiene sensibilidad mayor del 90 % y basta para descartarla",
+     "por": "Es falso: su sensibilidad es 42-52 %."
+    },
+    {
+     "t": "El cultivo es lento pero muy sensible y es el único que permite obtener el antibiograma",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La PCR es rápida y sensible, pero no logra diferenciar la enfermedad activa de la latente",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La histopatología del tejido renal muestra granulomas con necrosis caseosa característica",
+     "por": "Es verdadero."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Tuberculosis renal y de vías urinarias (sem. 10-11), lám. 17",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-nf-mb",
+   "area": "nefro",
+   "tema": "Glomerulopatías primarias",
+   "dif": 3,
+   "enunciado": "Biopsia renal de un varón de 55 años con síndrome nefrótico: depósitos granulares de IgG y C3 a lo largo de la membrana basal. ¿Diagnóstico y qué causas secundarias buscas?",
+   "opciones": [
+    {
+     "t": "Membranosa; buscar LES, VHB, VHC, AINE, cáncer",
+     "por": "Son las formas secundarias."
+    },
+    {
+     "t": "Cambios mínimos; buscar linfoma de Hodgkin asociado",
+     "por": "Cambios mínimos no tiene depósitos en IF."
+    },
+    {
+     "t": "Nefropatía IgA; buscar infección respiratoria reciente",
+     "por": "Daría depósitos mesangiales de IgA."
+    },
+    {
+     "t": "GNRP tipo I; buscar anticuerpos anti-MBG (Goodpasture)",
+     "por": "Daría depósito lineal."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "En las formas secundarias de membranosa el complemento puede estar bajo.",
+   "fuente": "PPT Glomerulopatías I: primarias (sem. 9), lám. 16",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-nf-cm-adulto",
+   "area": "nefro",
+   "tema": "Síndrome nefrótico",
+   "dif": 3,
+   "enunciado": "Varón de 30 años con enfermedad de cambios mínimos. ¿Qué esquema y tasa de remisión indica el PPT para ADULTOS?",
+   "opciones": [
+    {
+     "t": "Prednisona 1 mg/kg/día por 8-16 semanas; remisión 70-80 %",
+     "por": "Es el esquema del adulto."
+    },
+    {
+     "t": "Prednisona 2 mg/kg/día por 4-6 semanas; remisión 90 %",
+     "por": "Es el esquema pediátrico."
+    },
+    {
+     "t": "Ciclofosfamida oral de inicio, sin pasar por corticoide",
+     "por": "No es la primera línea."
+    },
+    {
+     "t": "Solo IECA sin corticoide",
+     "por": "No induce remisión."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "En niños: 2 mg/kg/día por 4-6 semanas (pregunta del Parcial 2). En adultos responden más lento.",
+   "fuente": "PPT Síndrome nefrótico (sem. 10), lám. 21",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-nf-hemat",
+   "area": "nefro",
+   "tema": "Síndrome nefrítico",
+   "dif": 3,
+   "enunciado": "Varón de 25 años con hematuria glomerular recurrente. Según el PPT, ¿cuál es la causa más frecuente de hematuria glomerular entre los 15 y 40 años?",
+   "opciones": [
+    {
+     "t": "Nefropatía IgA",
+     "por": "Es la primera de la lista de 15 a 40 años."
+    },
+    {
+     "t": "GN postinfecciosa",
+     "por": "Es la primera en menores de 15."
+    },
+    {
+     "t": "Nefropatía membranosa",
+     "por": "Da nefrótico, no hematuria aislada."
+    },
+    {
+     "t": "Cambios mínimos",
+     "por": "Da nefrótico sin hematuria."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Menores de 15: GN postinfecciosa, IgA, membrana basal delgada... De 15 a 40: IgA, membrana basal delgada, lúpica...",
+   "fuente": "PPT Síndrome nefrítico (sem. 10), lám. 10",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-gs-forrest",
+   "area": "gastro",
+   "tema": "Hemorragia digestiva alta y baja",
+   "dif": 3,
+   "enunciado": "Varón de 62 años con HDA. En la endoscopía la úlcera tiene un vaso visible no sangrante. Según Forrest, ¿cómo se clasifica y cuál es su riesgo de resangrado?",
+   "opciones": [
+    {
+     "t": "Forrest IIA; resangrado 43 %",
+     "por": "Vaso visible: alto riesgo, requiere terapia endoscópica."
+    },
+    {
+     "t": "Forrest IB; resangrado 55 %",
+     "por": "Es sangrado en napa."
+    },
+    {
+     "t": "Forrest IIB; resangrado 22 %",
+     "por": "Es coágulo adherido."
+    },
+    {
+     "t": "Forrest III; resangrado 5 %",
+     "por": "Es fondo limpio."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "IA pulsátil e IB en napa (55 %); IIA vaso visible (43 %); IIB coágulo (22 %); IIC mácula plana (10 %); III fondo limpio (5 %).",
+   "fuente": "PPT Enfermedad úlcero péptica (sem. 12), lám. 14",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-gs-chicago",
+   "area": "gastro",
+   "tema": "Acalasia (trastornos motores del esófago)",
+   "dif": 3,
+   "enunciado": "Mujer de 45 años con acalasia. La manometría de alta resolución muestra contracciones prematuras (espásticas). Según Chicago, ¿qué tipo es y cómo responde?",
+   "opciones": [
+    {
+     "t": "Tipo III; peor respuesta",
+     "por": "Requiere miotomía más larga."
+    },
+    {
+     "t": "Tipo I; sin presurización esofágica, mejor pronóstico",
+     "por": "Es aperistalsis sin presurización."
+    },
+    {
+     "t": "Tipo II; panpresurización, el de peor pronóstico",
+     "por": "Es el de mejor pronóstico."
+    },
+    {
+     "t": "Tipo II; contracciones prematuras con mala respuesta",
+     "por": "El de peor respuesta es el tipo III."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Chicago: I sin presurización; II panpresurización; III contracciones prematuras (espásticas).",
+   "fuente": "PPT Trastornos motores del esófago (sem. 12), lám. 11 y 13",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-gs-hbv",
+   "area": "gastro",
+   "tema": "Hepatitis viral aguda y crónica",
+   "dif": 3,
+   "enunciado": "Varón de 35 años con HBsAg positivo, IgM anti-HBc positivo y HBeAg positivo. ¿Cómo interpretas el perfil?",
+   "opciones": [
+    {
+     "t": "Hepatitis B aguda con replicación",
+     "por": "IgM anti-HBc = aguda; HBeAg = replicación."
+    },
+    {
+     "t": "Inmunidad adquirida por vacunación previa completa",
+     "por": "Solo tendría anti-HBs."
+    },
+    {
+     "t": "Infección pasada ya resuelta con inmunidad natural",
+     "por": "Tendría anti-HBs y anti-HBc IgG."
+    },
+    {
+     "t": "Portador inactivo crónico con baja infectividad",
+     "por": "Tendría anti-HBe y sin IgM."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "HBsAg: infección. Anti-HBc: exposición. Anti-HBs: inmunidad. HBeAg: replicación. IgM anti-HBc: aguda. Anti-HBe: menor infectividad.",
+   "fuente": "PPT Hepatitis viral aguda y crónica (sem. 12), lám. 31",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-gs-hp",
+   "area": "gastro",
+   "tema": "Enfermedad ulcero péptica",
+   "dif": 3,
+   "enunciado": "Sobre la erradicación de H. pylori según el PPT, ¿cuál de los siguientes enunciados es FALSO?",
+   "opciones": [
+    {
+     "t": "El control de erradicación se hace a los 7 días de terminar el tratamiento",
+     "por": "Es falso: se hace a las 6-8 semanas."
+    },
+    {
+     "t": "La cuadriterapia con bismuto es una opción de primera línea en pacientes no alérgicos",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La cuadriterapia concomitante usa IBP, amoxicilina, metronidazol y claritromicina juntos",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La terapia dual con IBP a dosis alta y amoxicilina es otra opción de primera línea",
+     "por": "Es verdadero."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Enfermedad úlcero péptica (sem. 12), lám. 18",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-gs-reyn",
+   "area": "gastro",
+   "tema": "Colecistitis, colangitis y coledocolitiasis",
+   "dif": 3,
+   "enunciado": "Varón de 74 años con dolor en hipocondrio derecho, fiebre e ictericia, que ahora está confuso y con PA 80/50. ¿Cómo se llama este cuadro?",
+   "opciones": [
+    {
+     "t": "Péntada de Reynolds",
+     "por": "Charcot más hipotensión y confusión."
+    },
+    {
+     "t": "Tríada de Charcot",
+     "por": "Solo dolor, fiebre e ictericia."
+    },
+    {
+     "t": "Signo de Murphy",
+     "por": "Es de colecistitis."
+    },
+    {
+     "t": "Signo de Courvoisier",
+     "por": "Vesícula palpable no dolorosa en cáncer."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La péntada indica colangitis grave: drenaje biliar urgente.",
+   "fuente": "PPT Colecistitis, colangitis y coledocolitiasis (sem. 13), lám. 19",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-gs-abs",
+   "area": "gastro",
+   "tema": "Abscesos hepáticos (piógeno y amebiano)",
+   "dif": 3,
+   "enunciado": "Sobre las diferencias entre absceso hepático amebiano y piógeno, ¿cuál de los siguientes enunciados es FALSO?",
+   "opciones": [
+    {
+     "t": "El amebiano suele ser múltiple, en mayores de 50 años y con hemocultivo positivo",
+     "por": "Es falso: eso describe al piógeno."
+    },
+    {
+     "t": "El amebiano suele ser único, en el lóbulo derecho y en varones jóvenes de zona endémica",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "El piógeno se asocia a foco biliar, diabetes y edad mayor de 50 años con lesiones múltiples",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La serología antiamebiana positiva en un paciente de zona endémica favorece el amebiano",
+     "por": "Es verdadero."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Abscesos y quistes hepáticos (sem. 13), lám. 36 y 40",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-gs-gast-alerg",
+   "area": "gastro",
+   "tema": "Gastritis aguda y crónica",
+   "dif": 3,
+   "enunciado": "Mujer de 40 años con gastritis crónica por H. pylori y alergia a la penicilina. Según el PPT, ¿qué esquema corresponde?",
+   "opciones": [
+    {
+     "t": "IBP + metronidazol + tetraciclina",
+     "por": "Alternativa para alérgicos (o levofloxacino + claritromicina)."
+    },
+    {
+     "t": "IBP + amoxicilina + claritromicina",
+     "por": "Contiene penicilina."
+    },
+    {
+     "t": "Amoxicilina-clavulánico solo",
+     "por": "Contiene penicilina y no erradica."
+    },
+    {
+     "t": "Solo IBP por 8 semanas",
+     "por": "No erradica H. pylori."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Gastritis aguda y crónica (sem. 12), lám. 24",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-dm-nikolsky",
+   "area": "derma",
+   "tema": "Anatomofisiología y semiología de la piel",
+   "dif": 3,
+   "enunciado": "El signo de Nikolsky positivo aparece en varias enfermedades. ¿En cuál de estas NO es característico?",
+   "opciones": [
+    {
+     "t": "Penfigoide ampolloso",
+     "por": "Su ampolla es subepidérmica y tensa."
+    },
+    {
+     "t": "Pénfigo vulgar",
+     "por": "Es característico."
+    },
+    {
+     "t": "Necrólisis epidérmica tóxica",
+     "por": "Es característico."
+    },
+    {
+     "t": "Síndrome de la piel escaldada estafilocócica",
+     "por": "Es característico."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Nikolsky: pénfigo vulgar, SJS, NET y piel escaldada estafilocócica.",
+   "fuente": "PPT Semiología de la piel (sem. 14), lám. 41",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-dm-bp",
+   "area": "derma",
+   "tema": "Enfermedades ampollares",
+   "dif": 3,
+   "enunciado": "Mujer de 78 años con ampollas tensas sobre piel eritematosa y prurito intenso. ¿Contra qué estructura van los anticuerpos?",
+   "opciones": [
+    {
+     "t": "Hemidesmosomas (BP180 y BP230)",
+     "por": "Penfigoide ampolloso: ampolla subepidérmica."
+    },
+    {
+     "t": "Desmogleína 3",
+     "por": "Es el blanco del pénfigo vulgar."
+    },
+    {
+     "t": "Desmogleína 1",
+     "por": "Es el blanco del pénfigo foliáceo."
+    },
+    {
+     "t": "Colágeno VII de anclaje del epitelio intestinal",
+     "por": "No es el blanco del penfigoide."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "En el penfigoide la ampolla es tensa porque se forma debajo de la epidermis.",
+   "fuente": "PPT Enfermedades ampollares (sem. 15), lám. 13",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-dm-patergia",
+   "area": "derma",
+   "tema": "Anatomofisiología y semiología de la piel",
+   "dif": 3,
+   "enunciado": "Se pincha la piel del antebrazo con una aguja estéril para evaluar patergia. ¿Cuándo se considera positiva?",
+   "opciones": [
+    {
+     "t": "Pústula o pápula a las 24-48 horas",
+     "por": "Es la definición del PPT."
+    },
+    {
+     "t": "Eritema inmediato a los 5 minutos",
+     "por": "Es una reacción inespecífica."
+    },
+    {
+     "t": "Ampolla a los 7 días",
+     "por": "No es la definición."
+    },
+    {
+     "t": "Habón lineal que desaparece en 1 hora",
+     "por": "Es dermografismo."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La patergia es típica de la enfermedad de Behçet y del pioderma gangrenoso.",
+   "fuente": "PPT Semiología de la piel (sem. 14), lám. 41",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-dm-wood",
+   "area": "derma",
+   "tema": "Métodos diagnósticos en dermatología",
+   "dif": 3,
+   "enunciado": "Sobre la lámpara de Wood, ¿cuál de los siguientes usos NO aparece en el PPT?",
+   "opciones": [
+    {
+     "t": "Confirmar un melanoma",
+     "por": "No es un uso de la lámpara de Wood."
+    },
+    {
+     "t": "Ver la orina rosa-naranja en porfirias",
+     "por": "Es un uso descrito."
+    },
+    {
+     "t": "Delimitar manchas hipopigmentadas como el vitíligo",
+     "por": "Es un uso descrito."
+    },
+    {
+     "t": "Orientar infecciones por fluorescencia",
+     "por": "Es un uso descrito."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Métodos diagnósticos en dermatología (sem. 14), lám. 18",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-dm-acn-g4",
+   "area": "derma",
+   "tema": "Acné y rosácea",
+   "dif": 3,
+   "enunciado": "Varón de 17 años con la cara completa cubierta de numerosas papulopústulas, comedones abiertos y cerrados y escasos nódulos. Según la escala de evaluación global del PPT, ¿qué grado tiene?",
+   "opciones": [
+    {
+     "t": "Grado 4 (grave)",
+     "por": "Cara completa con muchas papulopústulas y escasos nódulos."
+    },
+    {
+     "t": "Grado 2 (leve)",
+     "por": "Pocas lesiones inflamatorias."
+    },
+    {
+     "t": "Grado 3 (moderado)",
+     "por": "Más de la mitad de la cara, sin cara completa."
+    },
+    {
+     "t": "Grado 1 (casi limpio)",
+     "por": "Lesiones aisladas."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Acné y rosácea (sem. 14), lám. 12",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-dm-ros-tx",
+   "area": "derma",
+   "tema": "Acné y rosácea",
+   "dif": 3,
+   "enunciado": "Mujer de 42 años con rosácea papulopustulosa leve. Según el PPT, ¿qué tópico se aplica UNA vez al día?",
+   "opciones": [
+    {
+     "t": "Ivermectina al 1 %",
+     "por": "Una vez al día."
+    },
+    {
+     "t": "Metronidazol tópico",
+     "por": "Se aplica una o dos veces al día."
+    },
+    {
+     "t": "Ácido azelaico al 15 %",
+     "por": "Dos veces al día."
+    },
+    {
+     "t": "Peróxido de benzoilo",
+     "por": "Es para acné y puede irritar la rosácea."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Sistémico: doxiciclina 40 mg de liberación modificada por 4-8 semanas.",
+   "fuente": "PPT Acné y rosácea (sem. 14), lám. 25",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-dm-urt",
+   "area": "derma",
+   "tema": "Urticaria aguda y crónica",
+   "dif": 3,
+   "enunciado": "Varón de 30 años con urticaria crónica que no responde a antihistamínico H1 a dosis cuádruple y tiene angioedema extenso. Según el PPT, ¿cuál es la pauta de prednisona?",
+   "opciones": [
+    {
+     "t": "Pauta corta de 5 días, 0.5-1 mg/kg/día",
+     "por": "Solo en cuadros muy extensos o con angioedema."
+    },
+    {
+     "t": "Prednisona de mantenimiento por 3 meses",
+     "por": "No se usa de forma prolongada."
+    },
+    {
+     "t": "Prednisona 2 mg/kg/día por 4 semanas",
+     "por": "No es la pauta del PPT."
+    },
+    {
+     "t": "Nunca se usa corticoide",
+     "por": "Sí, en pauta corta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Urticaria aguda y crónica (sem. 14), lám. 15",
+   "estilo": "p2"
+  },
+  {
+   "id": "r-dm-terb",
+   "area": "derma",
+   "tema": "Micosis en dermatología",
+   "dif": 3,
+   "enunciado": "Sobre el tratamiento de las tiñas según el PPT, ¿cuál de los siguientes enunciados es FALSO?",
+   "opciones": [
+    {
+     "t": "Los antifúngicos sistémicos son primera línea en toda tiña corporal localizada",
+     "por": "Es falso: se reservan para casos severos o extensos."
+    },
+    {
+     "t": "La terbinafina oral se indica a 250 mg al día por 2 a 6 semanas en casos extensos o severos",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "El itraconazol oral es una opción sistémica cuando la tiña es extensa o no responde a tópicos",
+     "por": "Es verdadero."
+    },
+    {
+     "t": "La griseofulvina es otra opción sistémica, sobre todo en tiña de cuero cabelludo en niños",
+     "por": "Es verdadero."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "",
+   "fuente": "PPT Micosis en dermatología (sem. 15), lám. 30",
+   "estilo": "p2"
+  }
+ ],
+ "tarjetas": []
+}

@@ -2873,6 +2873,7 @@ function simKind(q){
   if(q.sub === 'calculo') return 'calculo';                        // Adrogué-Madias con números al azar (salió en el Parcial 2)
   if(/^n-(el|ag)/.test(q.id)) return null;                        // talleres de cálculo
   const e = q.enunciado || '', rc = isRC(q);
+  if(!rc && (q.estilo === 'p2' || q.parcial2)) return SIM_VIV.test(e) ? 'caso' : 'concepto';   // rebuscadas y preguntas del Parcial 2
   if(/ACT\b|Adrogu|por litro|mL\/h/.test(e)) return null;          // cálculo de taller
   if(/gases/i.test(q.tema || '')) return rc && /pH\s*\d/.test(e) && /^x-gas-/.test(q.id) ? 'gas' : null;
   if(/^(v|w)-/.test(q.id) || SIM_VIV.test(e)) return 'caso';
@@ -2893,6 +2894,7 @@ function simPicker(){
   return {qs, pick};
 }
 const K = k => q => simKind(q) === k;
+const REB = q => q.estilo === 'p2' || q.parcial2 || /^calc-g-/.test(q.id);
 const ESC = q => isRC(q) && simKind(q) !== 'gas' && simKind(q) !== 'calculo';
 // Estilo Parcial 1: 15 preguntas (12 de marcar + 3 escritas), en bloques por curso. Escritas: el caso de gases (2 pts) + 2 entre caso y pregunta directa (2 y 1,5 pts). Marcar: por curso 3 casos + 1 "marque la correcta"; 5 valen 1,5 y 7 valen 1.
 function simParcial(m){
@@ -2905,9 +2907,10 @@ function simParcial(m){
       if(m === 'rc'){ const w2 = pick(q => q.area === area && ESC(q) && simKind(q) === 'caso'); if(w2) blk.push(w2.id); }
     }
     if(m !== 'rc'){
-      const c = pick(q => q.area === area && !isRC(q) && simKind(q) === 'concepto', temaConc) || pick(q => q.area === area && !isRC(q));
+      const c = pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'concepto', temaConc) || pick(q => q.area === area && !isRC(q));
       if(c) blk.push(c.id);
-      for(let k = 0; k < 3; k++){ const q = pick(q => q.area === area && !isRC(q) && simKind(q) === 'caso') || pick(q => q.area === area && !isRC(q)); if(q) blk.push(q.id); }
+      const r = pick(q => q.area === area && !isRC(q) && REB(q)); if(r) blk.push(r.id);   // 1 rebuscada estilo Parcial 2 por curso
+      for(let k = r ? 1 : 0; k < 3; k++){ const q = pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'caso') || pick(q => q.area === area && !isRC(q)); if(q) blk.push(q.id); }
     }
     out.push(...shuffle(blk));
   });
@@ -2957,9 +2960,10 @@ function simFinal(){
       if(r){ blk.push(r.id); pts[r.id] = 2; }
     });
     // estilo del Parcial 2: preguntas rebuscadas, cálculos con números y preguntas del propio parcial
-    const p2 = Math.random() < 0.7 ? pick(q => q.area === area && !isRC(q) && (q.estilo === 'p2' || q.parcial2 || /^calc-g-/.test(q.id))) : null; if(p2){ blk.push(p2.id); om.push(p2.id); }
-    const c = blk.filter(id => om.includes(id)).length < nOM ? pick(q => q.area === area && !isRC(q) && simKind(q) === 'concepto') : null; if(c){ blk.push(c.id); om.push(c.id); }
-    while(blk.filter(id => om.includes(id)).length < nOM){ const q = pick(q => q.area === area && !isRC(q) && simKind(q) === 'caso') || pick(q => q.area === area && !isRC(q)); if(!q) break; blk.push(q.id); om.push(q.id); }
+    // 1 rebuscada por curso (2 en cardio, que tiene 3 de marcar); el resto, preguntas típicas de concepto y caso
+    for(let r = 0; r < (nOM >= 3 ? 2 : 1); r++){ const p2 = pick(q => q.area === area && !isRC(q) && REB(q)); if(p2){ blk.push(p2.id); om.push(p2.id); } }
+    const c = blk.filter(id => om.includes(id)).length < nOM ? pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'concepto') : null; if(c){ blk.push(c.id); om.push(c.id); }
+    while(blk.filter(id => om.includes(id)).length < nOM){ const q = pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'caso') || pick(q => q.area === area && !isRC(q)); if(!q) break; blk.push(q.id); om.push(q.id); }
     out.push(...shuffle(blk));
   });
   const rest = 20 - Object.values(pts).reduce((a, b) => a + b, 0), hi = Math.round((rest - om.length) / 0.25);
