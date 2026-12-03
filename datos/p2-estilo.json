@@ -1022,6 +1022,831 @@
    "correcta": 0,
    "explicacion": "Rosácea papulopustulosa: tópicos (metronidazol, ivermectina 1 %, ácido azelaico); si es moderada a grave o no responde, doxiciclina 40 mg de liberación modificada. Evitar desencadenantes y corticoides tópicos.",
    "fuente": "PPT Acné y rosácea (sem. 14)"
+  },
+  {
+   "id": "e-pn-asma-crisis",
+   "area": "neumo",
+   "tema": "Asma bronquial",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 26 años con asma que llega a emergencia por disnea de 6 horas tras una infección respiratoria. Habla en frases cortas, FR 28, FC 118 lpm, SatO2 90 % al aire, sibilancias difusas y uso de músculos accesorios. El flujo espiratorio pico es 45 % de su mejor valor. ¿Cuál es el manejo inicial más adecuado?",
+   "opciones": [
+    {
+     "t": "Crisis grave: O2 a 93-95 %, SABA con ipratropio y corticoide sistémico",
+     "por": "Habla en frases cortas, FC >110, SatO2 90 % y PEF ≤50 %: crisis grave; broncodilatadores, oxígeno y corticoide."
+    },
+    {
+     "t": "Crisis leve: salbutamol a demanda en casa sin corticoide",
+     "por": "Los signos y el PEF indican una crisis más grave."
+    },
+    {
+     "t": "Intubación orotraqueal inmediata porque usa músculos accesorios",
+     "por": "Está alerta y habla: primero tratamiento médico completo."
+    },
+    {
+     "t": "Antibiótico de amplio espectro y antitusivo como tratamiento principal",
+     "por": "La crisis es broncoespasmo; el antibiótico no es la base."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Crisis asmática: evaluar gravedad por habla, FR, FC, SatO2 y PEF. Tratamiento: SABA inhalado repetido (más ipratropio en las graves), oxígeno con meta 93-95 %, corticoide sistémico precoz; sulfato de magnesio IV si no responde.",
+   "fuente": "PPT Asma bronquial (sem. 1); GINA 2024"
+  },
+  {
+   "id": "e-pn-epoc-vni",
+   "area": "neumo",
+   "tema": "EPOC",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 71 años con EPOC GOLD 3 que llega por aumento de disnea y esputo purulento de 3 días. Está somnoliento pero despierta al llamado, FR 30, uso de músculos accesorios. Gasometría con oxígeno por cánula a 2 L/min: pH 7.28, PaCO2 68 mmHg, PaO2 58 mmHg, HCO3 31 mEq/L. ¿Cuál es la conducta ventilatoria más adecuada además de broncodilatadores, corticoide y antibiótico?",
+   "opciones": [
+    {
+     "t": "Ventilación no invasiva (BiPAP) por acidosis respiratoria",
+     "por": "Es la indicación clásica de VNI en la exacerbación de EPOC."
+    },
+    {
+     "t": "Subir el oxígeno con mascarilla de reservorio a SatO2 de 100 %",
+     "por": "Empeora la hipercapnia; la meta en EPOC es 88-92 %."
+    },
+    {
+     "t": "Intubación orotraqueal inmediata sin probar VNI",
+     "por": "Despierta al llamado y no tiene contraindicación para VNI."
+    },
+    {
+     "t": "Cánula nasal convencional y alta a domicilio con prednisona",
+     "por": "Tiene acidosis respiratoria: requiere hospitalización y VNI."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Exacerbación de EPOC con acidosis respiratoria (pH ≤7.35 y PaCO2 >45 mmHg): VNI reduce intubación y mortalidad. Meta de SatO2 88-92 %. Intubar si fracasa la VNI, hay paro, coma o inestabilidad.",
+   "fuente": "PPT Enfermedad pulmonar obstructiva crónica (sem. 2); GOLD 2024"
+  },
+  {
+   "id": "e-pn-nac-hosp",
+   "area": "neumo",
+   "tema": "Neumonía adquirida en la comunidad",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 69 años con diabetes e insuficiencia cardíaca, con fiebre, tos productiva y dolor pleurítico de 3 días. Está lúcida, FR 26, PA 104/66, urea 54 mg/dL. Rx: consolidación en lóbulo inferior izquierdo. No tiene factores de riesgo de Pseudomonas ni de SARM y no estuvo hospitalizada en los últimos 90 días. Se decide hospitalizar en sala. Según ATS/IDSA, ¿cuál es el tratamiento empírico más adecuado?",
+   "opciones": [
+    {
+     "t": "Ceftriaxona más azitromicina, o quinolona respiratoria sola",
+     "por": "Esquema estándar de NAC no grave hospitalizada sin riesgo de Pseudomonas o SARM."
+    },
+    {
+     "t": "Amoxicilina oral sola por 5 días, igual que en el paciente ambulatorio sano",
+     "por": "Es el esquema ambulatorio sin comorbilidades."
+    },
+    {
+     "t": "Piperacilina-tazobactam más vancomicina de inicio por tener diabetes",
+     "por": "No tiene factores de riesgo de Pseudomonas ni de SARM."
+    },
+    {
+     "t": "Azitromicina sola por 3 días",
+     "por": "La monoterapia con macrólido no se usa en el paciente hospitalizado."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "NAC hospitalizada no grave: betalactámico (ceftriaxona, ampicilina-sulbactam) + macrólido, o quinolona respiratoria (levofloxacino, moxifloxacino). Cobertura de Pseudomonas o SARM solo si hay aislamiento previo u hospitalización con antibiótico IV reciente.",
+   "fuente": "PPT Neumonía adquirida en la comunidad (sem. 1); ATS/IDSA 2019"
+  },
+  {
+   "id": "e-pn-nav-mdr",
+   "area": "neumo",
+   "tema": "Neumonía intrahospitalaria y atípica",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 60 años intubado hace 8 días en UCI por trauma craneoencefálico, que recibió ceftriaxona hace 2 semanas. Presenta fiebre, secreciones purulentas, leucocitosis y consolidación nueva; ahora está en shock y necesita noradrenalina. Se toma aspirado traqueal para cultivo. ¿Qué esquema empírico corresponde?",
+   "opciones": [
+    {
+     "t": "Doble cobertura antipseudomona más vancomicina o linezolid",
+     "por": "NAV con shock séptico y antibiótico IV previo: riesgo de multirresistencia y SARM."
+    },
+    {
+     "t": "Ceftriaxona sola, igual que una neumonía adquirida en la comunidad",
+     "por": "No cubre Pseudomonas ni gérmenes multirresistentes."
+    },
+    {
+     "t": "Esperar el resultado del cultivo antes de iniciar antibiótico",
+     "por": "En shock séptico el antibiótico se inicia de inmediato."
+    },
+    {
+     "t": "Azitromicina más oseltamivir por sospecha de neumonía atípica",
+     "por": "El cuadro es de neumonía asociada al ventilador."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Neumonía asociada al ventilador con factores de riesgo de multirresistencia (antibiótico IV en 90 días, shock séptico, SDRA, ≥5 días de hospitalización): cobertura de Pseudomonas con dos fármacos y de SARM; desescalar según cultivo.",
+   "fuente": "PPT Neumonía intrahospitalaria y atípicas (sem. 1); ATS/IDSA 2016"
+  },
+  {
+   "id": "e-pn-tb-esq",
+   "area": "neumo",
+   "tema": "Tuberculosis pulmonar",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 28 años, sin VIH ni diabetes, con tos productiva de 5 semanas, hemoptisis leve, sudoración nocturna y baja de 6 kg. Baciloscopía de esputo positiva (++), prueba molecular sin resistencia a rifampicina ni isoniazida. Nunca recibió tratamiento antituberculoso. Según la norma técnica del MINSA, ¿qué esquema corresponde?",
+   "opciones": [
+    {
+     "t": "2 meses de HRZE y luego 4 meses de HR (2HRZE/4HR)",
+     "por": "Caso nuevo sensible: 2HRZE/4HR (6 meses)."
+    },
+    {
+     "t": "Esquema para TB resistente con levofloxacino y bedaquilina por 18 meses",
+     "por": "La prueba molecular no muestra resistencia."
+    },
+    {
+     "t": "Solo isoniazida por 6 meses como terapia preventiva",
+     "por": "La terapia preventiva es para infección latente, no para enfermedad activa."
+    },
+    {
+     "t": "Esperar el cultivo (6-8 semanas) antes de iniciar el tratamiento",
+     "por": "Con baciloscopía positiva se inicia de inmediato."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "TB pulmonar sensible (NTS MINSA): 2HRZE/4HR en fase diaria; se confirma sensibilidad con prueba molecular rápida. El cultivo sirve para control y antibiograma.",
+   "fuente": "PPT Tuberculosis pulmonar (sem. 2); NTS MINSA"
+  },
+  {
+   "id": "e-pn-light",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 66 años con insuficiencia cardíaca en tratamiento con furosemida desde hace 1 semana. Tiene derrame pleural derecho. Toracocentesis: proteínas pleurales 3.2 g/dL (suero 6.0), LDH pleural 150 U/L (suero 300 U/L; límite normal 250). El gradiente de albúmina suero-pleura es 1.5 g/dL. ¿Cómo se interpreta?",
+   "opciones": [
+    {
+     "t": "Falso exudado por diuréticos: el gradiente >1.2 indica trasudado",
+     "por": "Los diuréticos concentran el líquido; el gradiente corrige la falsa clasificación."
+    },
+    {
+     "t": "Es un exudado y debe estudiarse como derrame paraneumónico o tuberculoso",
+     "por": "El gradiente de albúmina mayor de 1.2 sugiere trasudado."
+    },
+    {
+     "t": "Es un trasudado puro porque la LDH pleural es menor de 2/3 del límite normal",
+     "por": "El cociente de proteínas (0.53) sí cumple criterio de exudado."
+    },
+    {
+     "t": "Es un empiema que requiere drenaje inmediato",
+     "por": "No hay pus, pH bajo ni glucosa baja."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Light: exudado si proteínas pleura/suero >0.5, LDH pleura/suero >0.6 o LDH pleural >2/3 del límite normal. En IC con diuréticos puede salir falso exudado: gradiente de albúmina suero-pleura >1.2 g/dL confirma trasudado.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2)"
+  },
+  {
+   "id": "e-pn-fpi",
+   "area": "neumo",
+   "tema": "EPID",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 70 años, exfumador, con disnea progresiva de 2 años y tos seca. Crépitos tipo velcro bibasales y acropaquia. La TCAR muestra panal de abejas subpleural y basal con bronquiectasias de tracción, sin vidrio esmerilado predominante. No tiene exposiciones ocupacionales, fármacos ni enfermedad del tejido conectivo. CVF 62 %, DLCO 45 %. ¿Cuál es el diagnóstico y el tratamiento indicado?",
+   "opciones": [
+    {
+     "t": "Fibrosis pulmonar idiopática (patrón NIU); pirfenidona o nintedanib",
+     "por": "Patrón NIU típico en TCAR, sin causa secundaria: no necesita biopsia."
+    },
+    {
+     "t": "Neumonía intersticial no específica; prednisona a dosis altas por 6 meses",
+     "por": "La NINE da vidrio esmerilado predominante; en la FPI los corticoides dañan."
+    },
+    {
+     "t": "Neumonitis por hipersensibilidad; evitar el antígeno",
+     "por": "No hay exposición antigénica ni patrón de atrapamiento aéreo."
+    },
+    {
+     "t": "Sarcoidosis estadio IV; observación sin tratamiento",
+     "por": "La sarcoidosis afecta lóbulos superiores con adenopatías."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "FPI: varón mayor, exfumador, crépitos velcro, acropaquia; TCAR con patrón NIU (panal subpleural basal). Tratamiento: antifibróticos (pirfenidona, nintedanib), oxígeno, rehabilitación; no corticoides.",
+   "fuente": "PPT Enfermedad pulmonar intersticial difusa (sem. 3)"
+  },
+  {
+   "id": "e-pn-saos-iah",
+   "area": "neumo",
+   "tema": "Apnea obstructiva del sueño",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 52 años, conductor de taxi, con IMC 34, ronquidos fuertes, pausas respiratorias observadas por su esposa y somnolencia diurna que le hizo quedarse dormido en un semáforo. HTA de difícil control. La polisomnografía muestra un IAH (índice de apnea-hipopnea) de 38 eventos por hora con desaturaciones hasta 78 %. ¿Cuál es la clasificación y el tratamiento de elección?",
+   "opciones": [
+    {
+     "t": "SAHOS grave (IAH ≥30); CPAP y baja de peso",
+     "por": "IAH ≥30 es grave; el CPAP es la primera línea."
+    },
+    {
+     "t": "SAHOS moderado (IAH 15-29); solo baja de peso",
+     "por": "Con IAH 38 es grave."
+    },
+    {
+     "t": "SAHOS leve (IAH 5-14); dispositivo de avance mandibular",
+     "por": "El IAH supera ampliamente el rango leve."
+    },
+    {
+     "t": "SAHOS grave; benzodiacepinas para mejorar la calidad del sueño",
+     "por": "Las benzodiacepinas empeoran las apneas."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Gravedad del SAHOS por IAH: leve 5-14, moderado 15-29, grave ≥30 eventos/hora. CPAP de primera línea en moderado-grave o sintomático; baja de peso, evitar alcohol y sedantes.",
+   "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3)"
+  },
+  {
+   "id": "e-pn-sdra-vent",
+   "area": "neumo",
+   "tema": "Insuficiencia respiratoria aguda y SDRA",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 40 años, 60 kg de peso ideal, con neumonía grave intubada en UCI. A las 24 horas tiene infiltrados bilaterales que no se explican por falla cardíaca y PaO2/FiO2 de 90 con PEEP de 10 cmH2O. ¿Cuál es la clasificación y la estrategia ventilatoria correcta?",
+   "opciones": [
+    {
+     "t": "SDRA severo; 6 mL/kg de peso ideal, meseta ≤30 y prono",
+     "por": "PaO2/FiO2 ≤100 con PEEP ≥5 es severo; ventilación protectora."
+    },
+    {
+     "t": "SDRA moderado; volumen corriente de 10 mL/kg para mejorar la oxigenación",
+     "por": "Con PaO2/FiO2 de 90 es severo; volúmenes altos dañan el pulmón."
+    },
+    {
+     "t": "SDRA leve; retirar la PEEP para evitar barotrauma",
+     "por": "La PEEP es parte del manejo y la gravedad es severa."
+    },
+    {
+     "t": "Edema pulmonar cardiogénico; furosemida en bolos como única medida",
+     "por": "Los infiltrados no se explican por falla cardíaca."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Berlín: leve PaO2/FiO2 201-300, moderado 101-200, severo ≤100, con PEEP ≥5. Ventilación protectora: 6 mL/kg de peso ideal, presión meseta ≤30, PEEP adecuada; prono en el severo.",
+   "fuente": "PPT Insuficiencia respiratoria aguda y SDRA (sem. 3)"
+  },
+  {
+   "id": "e-pn-nx-tto",
+   "area": "neumo",
+   "tema": "Enfermedades pleurales",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 58 años con EPOC grave que consulta por disnea súbita y dolor torácico derecho. SatO2 86 %, FR 30, PA 120/80. Murmullo abolido y timpanismo en el hemitórax derecho. Rx: neumotórax derecho con separación de 3 cm en el ápex. ¿Cuál es el diagnóstico y el manejo más adecuado?",
+   "opciones": [
+    {
+     "t": "Neumotórax secundario; hospitalizar y tubo de drenaje torácico",
+     "por": "En pacientes con enfermedad pulmonar el neumotórax se drena y se hospitaliza."
+    },
+    {
+     "t": "Neumotórax espontáneo primario; observación ambulatoria con oxígeno",
+     "por": "Es secundario: tiene EPOC de base."
+    },
+    {
+     "t": "Neumotórax a tensión; toracotomía de emergencia",
+     "por": "Está normotenso, sin signos de tensión."
+    },
+    {
+     "t": "Exacerbación de EPOC; solo broncodilatadores y corticoide",
+     "por": "La Rx confirma neumotórax."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Neumotórax primario: sin enfermedad pulmonar (joven, alto, fumador). Secundario: con enfermedad de base (EPOC), peor tolerado; si es grande o sintomático, drenaje con tubo y hospitalización. A tensión: descompresión con aguja inmediata.",
+   "fuente": "PPT Enfermedades pleurales (sem. 2)"
+  },
+  {
+   "id": "e-pn-silicosis",
+   "area": "neumo",
+   "tema": "Enfermedades respiratorias ocupacionales",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 55 años que trabajó 25 años perforando roca en una mina de socavón. Consulta por disnea progresiva y tos seca. La Rx muestra nódulos pequeños en lóbulos superiores con adenopatías hiliares con calcificación periférica \"en cáscara de huevo\". La espirometría muestra patrón restrictivo. ¿Cuál es el diagnóstico y la complicación que se debe buscar de forma activa?",
+   "opciones": [
+    {
+     "t": "Silicosis crónica; descartar tuberculosis",
+     "por": "La sílice aumenta mucho el riesgo de TB; se busca de forma periódica."
+    },
+    {
+     "t": "Asbestosis; descartar mesotelioma peritoneal",
+     "por": "El asbesto da placas pleurales y fibrosis basal, no adenopatías en cáscara de huevo."
+    },
+    {
+     "t": "Neumoconiosis por carbón; descartar fibrosis quística",
+     "por": "No tiene relación con la fibrosis quística."
+    },
+    {
+     "t": "Sarcoidosis; descartar hipercalcemia",
+     "por": "El antecedente ocupacional y la calcificación en cáscara orientan a silicosis."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Silicosis: exposición a sílice cristalina (minería, canteras); nódulos en lóbulos superiores, adenopatías con calcificación en cáscara de huevo; riesgo aumentado de tuberculosis y de cáncer de pulmón.",
+   "fuente": "PPT Enfermedades respiratorias ocupacionales (sem. 3)"
+  },
+  {
+   "id": "e-pn-bq-pseudo",
+   "area": "neumo",
+   "tema": "Bronquitis y bronquiectasias",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 38 años con bronquiectasias por fibrosis quística, con 3 exacerbaciones al año. En los últimos cultivos de esputo crece Pseudomonas aeruginosa de forma repetida. Ahora consulta por aumento de volumen y purulencia del esputo, disnea y fiebre. ¿Cuál es el manejo más adecuado de la exacerbación?",
+   "opciones": [
+    {
+     "t": "Antipseudomona (ciprofloxacino o ceftazidima) por 14 días",
+     "por": "En bronquiectasias colonizadas por Pseudomonas se cubre ese germen por 14 días."
+    },
+    {
+     "t": "Amoxicilina oral por 5 días, igual que una bronquitis aguda",
+     "por": "No cubre Pseudomonas y la duración es insuficiente."
+    },
+    {
+     "t": "Corticoide inhalado a dosis alta como único tratamiento",
+     "por": "No trata la infección."
+    },
+    {
+     "t": "Sin antibióticos, porque la mayoría de exacerbaciones son virales",
+     "por": "En bronquiectasias la exacerbación se trata con antibiótico."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Exacerbación de bronquiectasias: antibiótico por 14 días según cultivo previo; si hay Pseudomonas, cobertura antipseudomona. Fisioterapia respiratoria y tratamiento de la causa de base.",
+   "fuente": "PPT Bronquitis aguda, bronquitis crónica y bronquiectasias (sem. 1)"
+  },
+  {
+   "id": "e-cd-iam-fibri",
+   "area": "cardio",
+   "tema": "Cardiopatía isquémica",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 58 años con dolor torácico opresivo de 2 horas, diaforesis y náuseas. Llega a un hospital sin sala de hemodinamia; el traslado a un centro con angioplastia demoraría 3 horas. EKG: elevación del ST de 3 mm en V1-V4. PA 130/80, sin contraindicaciones para fibrinólisis. Ya recibió aspirina. ¿Cuál es la estrategia de reperfusión más adecuada?",
+   "opciones": [
+    {
+     "t": "Fibrinólisis en menos de 10 minutos y luego traslado",
+     "por": "Si la angioplastia no se puede hacer en menos de 120 minutos, se fibrinoliza."
+    },
+    {
+     "t": "Esperar el traslado para angioplastia primaria aunque demore 3 horas",
+     "por": "Pasados 120 minutos se pierde el beneficio sobre la fibrinólisis."
+    },
+    {
+     "t": "Solo anticoagulación y troponinas seriadas para confirmar el infarto",
+     "por": "Un IAMCEST se diagnostica con clínica y EKG; no se esperan troponinas."
+    },
+    {
+     "t": "Prueba de esfuerzo para evaluar isquemia antes de decidir",
+     "por": "Está contraindicada en un síndrome coronario agudo."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "IAMCEST: reperfusión urgente. Angioplastia primaria si se puede hacer en <120 minutos desde el diagnóstico; si no, fibrinólisis en <10 minutos (síntomas de <12 h) y traslado para coronariografía en 2-24 h.",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4); ESC 2023"
+  },
+  {
+   "id": "e-cd-ic-pilares",
+   "area": "cardio",
+   "tema": "Insuficiencia cardíaca",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 66 años con insuficiencia cardíaca de FEVI 30 %, NYHA II, euvolémica, PA 118/70, FC 84 lpm en ritmo sinusal, K⁺ 4.4 mEq/L y TFG 58 mL/min. Recibe enalapril y furosemida. ¿Qué tratamiento reduce la mortalidad y debe optimizarse?",
+   "opciones": [
+    {
+     "t": "ARNI, betabloqueador, espironolactona e iSGLT2",
+     "por": "Son los cuatro pilares que reducen mortalidad en IC-FEr."
+    },
+    {
+     "t": "Aumentar la furosemida, porque los diuréticos de asa reducen la mortalidad",
+     "por": "Mejoran la congestión pero no la mortalidad."
+    },
+    {
+     "t": "Agregar digoxina como pilar principal del tratamiento",
+     "por": "No reduce la mortalidad."
+    },
+    {
+     "t": "Agregar diltiazem para controlar la frecuencia cardíaca",
+     "por": "Los calcioantagonistas no dihidropiridínicos están contraindicados en IC-FEr."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "IC-FEr (FEVI ≤40 %): cuatro pilares que bajan mortalidad: ARNI (o IECA/ARA-II), betabloqueador (bisoprolol, carvedilol, metoprolol succinato), antagonista mineralocorticoide (espironolactona) e iSGLT2 (dapagliflozina, empagliflozina). Diuréticos solo para congestión.",
+   "fuente": "PPT Insuficiencia cardíaca congestiva (sem. 6); ESC 2021/2023"
+  },
+  {
+   "id": "e-cd-fa-cha",
+   "area": "cardio",
+   "tema": "Taquiarritmias",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 76 años con hipertensión y diabetes, en fibrilación auricular permanente con FC de 78 lpm. No tiene antecedentes de ACV ni sangrado; TFG 65 mL/min. ¿Cuál es su CHA2DS2-VASc y la conducta antitrombótica?",
+   "opciones": [
+    {
+     "t": "5 puntos; anticoagulación oral, de preferencia con un anticoagulante oral directo",
+     "por": "Edad ≥75 (2), mujer (1), HTA (1), diabetes (1) = 5."
+    },
+    {
+     "t": "3 puntos; aspirina sola como prevención",
+     "por": "La aspirina no se recomienda para prevenir ictus en FA."
+    },
+    {
+     "t": "2 puntos; ningún tratamiento antitrombótico",
+     "por": "Suma 5: está indicada la anticoagulación."
+    },
+    {
+     "t": "5 puntos; doble antiagregación con aspirina y clopidogrel en lugar de anticoagular",
+     "por": "Es menos eficaz que la anticoagulación."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "CHA2DS2-VASc: IC 1, HTA 1, edad ≥75 2, diabetes 1, ictus/AIT 2, enfermedad vascular 1, edad 65-74 1, sexo femenino 1. Anticoagular si ≥2 en varones o ≥3 en mujeres (considerar con 1 o 2). ACOD de preferencia sobre warfarina salvo válvula mecánica o estenosis mitral moderada-grave.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5)"
+  },
+  {
+   "id": "e-cd-hta-emerg",
+   "area": "cardio",
+   "tema": "Hipertensión arterial",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 59 años, hipertenso sin tratamiento, llega con cefalea intensa, visión borrosa y disnea. PA 220/130 mmHg. Fondo de ojo con hemorragias en llama y papiledema; crépitos bibasales; creatinina 2.3 mg/dL (antes 1.0) y troponina normal. ¿Cuál es el diagnóstico y la meta inicial?",
+   "opciones": [
+    {
+     "t": "Emergencia hipertensiva; IV, bajar la PA media ≤25 % en 1 hora",
+     "por": "Hay daño agudo de retina, riñón y pulmón: emergencia."
+    },
+    {
+     "t": "Urgencia hipertensiva; antihipertensivo oral y control ambulatorio en 1 semana",
+     "por": "La urgencia no tiene daño agudo de órgano blanco."
+    },
+    {
+     "t": "Emergencia hipertensiva; bajar la PA a 120/80 en los primeros 30 minutos",
+     "por": "Bajar tan rápido produce isquemia cerebral, renal y coronaria."
+    },
+    {
+     "t": "Hipertensión de bata blanca; repetir la medición fuera del consultorio",
+     "por": "Tiene daño de órgano blanco evidente."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Emergencia hipertensiva: PA muy alta con daño agudo de órgano blanco (encefalopatía, retinopatía grave, edema pulmonar, lesión renal aguda, disección). Tratamiento IV (labetalol, nitroprusiato, nicardipino), bajar la PA media ≤25 % en la primera hora.",
+   "fuente": "PPT Hipertensión arterial (sem. 4)"
+  },
+  {
+   "id": "e-cd-taponam",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 54 años con cáncer de pulmón y disnea progresiva de 3 días. PA 84/60 mmHg, FC 122 lpm, ingurgitación yugular, ruidos cardíacos apagados y caída de la PA sistólica de 15 mmHg en la inspiración. EKG con bajo voltaje y alternancia eléctrica. Eco: derrame pericárdico grande con colapso diastólico del ventrículo derecho. ¿Cuál es el diagnóstico y la conducta?",
+   "opciones": [
+    {
+     "t": "Taponamiento cardíaco; pericardiocentesis urgente",
+     "por": "Tríada de Beck, pulso paradójico y colapso del VD en el eco."
+    },
+    {
+     "t": "Pericarditis aguda; AINE y colchicina de forma ambulatoria",
+     "por": "Tiene compromiso hemodinámico por compresión cardíaca."
+    },
+    {
+     "t": "Shock cardiogénico por IAM; angioplastia primaria",
+     "por": "El eco muestra derrame con colapso de cavidades, no falla de bomba."
+    },
+    {
+     "t": "Tromboembolismo pulmonar masivo; trombólisis",
+     "por": "El derrame con colapso del VD y la alternancia eléctrica indican taponamiento."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Taponamiento: tríada de Beck (hipotensión, ingurgitación yugular, ruidos apagados), pulso paradójico (>10 mmHg), alternancia eléctrica; eco con colapso diastólico de AD y VD. Tratamiento: pericardiocentesis urgente; evitar diuréticos y vasodilatadores.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5)"
+  },
+  {
+   "id": "e-cd-pericard-tx",
+   "area": "cardio",
+   "tema": "Enfermedades del pericardio",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 32 años con dolor torácico punzante de 3 días que mejora al inclinarse hacia adelante, tras un cuadro gripal. Roce pericárdico. EKG con elevación difusa y cóncava del ST y descenso del PR. Eco con derrame pequeño, sin compromiso hemodinámico. Troponina normal. Afebril y sin factores de mal pronóstico. ¿Cuál es el tratamiento más adecuado?",
+   "opciones": [
+    {
+     "t": "AINE a dosis altas más colchicina por 3 meses",
+     "por": "Pericarditis aguda viral sin criterios de riesgo: AINE + colchicina."
+    },
+    {
+     "t": "Prednisona a dosis altas como primera línea",
+     "por": "Los corticoides aumentan las recurrencias; son segunda línea."
+    },
+    {
+     "t": "Hospitalización y pericardiocentesis diagnóstica",
+     "por": "Derrame pequeño sin taponamiento ni sospecha bacteriana o neoplásica."
+    },
+    {
+     "t": "Anticoagulación por la elevación del ST",
+     "por": "No es un síndrome coronario y la anticoagulación puede causar hemopericardio."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Pericarditis aguda (2 de 4: dolor típico, roce, cambios en EKG, derrame): AINE o aspirina a dosis altas con descenso + colchicina 3 meses. Hospitalizar si hay fiebre >38 °C, derrame grande, taponamiento, inicio subagudo o falta de respuesta.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5); ESC 2015"
+  },
+  {
+   "id": "e-cd-ea-tavi",
+   "area": "cardio",
+   "tema": "Valvulopatías",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 82 años con síncope de esfuerzo y angina. Soplo sistólico eyectivo rudo en foco aórtico irradiado al cuello, segundo ruido disminuido. Eco: área valvular aórtica de 0.7 cm², gradiente medio 52 mmHg, velocidad máxima 4.6 m/s, FEVI 55 %. Tiene EPOC grave y fragilidad, con alto riesgo quirúrgico. ¿Cuál es el diagnóstico y la conducta más adecuada?",
+   "opciones": [
+    {
+     "t": "Estenosis aórtica grave sintomática; TAVI",
+     "por": "Grave y sintomática con alto riesgo quirúrgico: TAVI."
+    },
+    {
+     "t": "Estenosis aórtica moderada; control con eco anual",
+     "por": "Área <1 cm² y gradiente >40 mmHg es grave."
+    },
+    {
+     "t": "Estenosis aórtica grave; vasodilatadores para bajar la poscarga",
+     "por": "Los vasodilatadores pueden causar hipotensión grave; el tratamiento es mecánico."
+    },
+    {
+     "t": "Miocardiopatía hipertrófica obstructiva; betabloqueador",
+     "por": "Los hallazgos del eco son de estenosis valvular."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Estenosis aórtica grave: área <1 cm², gradiente medio >40 mmHg, velocidad >4 m/s. Síntomas (angina, síncope, disnea): reemplazo valvular; TAVI en mayores o de alto riesgo quirúrgico.",
+   "fuente": "PPT Valvulopatías (sem. 6)"
+  },
+  {
+   "id": "e-cd-tep-alto",
+   "area": "cardio",
+   "tema": "Tromboembolismo pulmonar",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 45 años, a los 12 días de una cirugía de cadera, presenta disnea súbita y síncope. PA 78/50 mmHg pese a 1 litro de cristaloides, FC 130 lpm, SatO2 84 %. El eco a la cabecera muestra VD dilatado e hipocinético y la angioTC confirma trombo en ambas arterias pulmonares principales. No tiene sangrado activo. ¿Cuál es el tratamiento indicado?",
+   "opciones": [
+    {
+     "t": "TEP de alto riesgo; trombólisis sistémica (alteplasa) más heparina no fraccionada",
+     "por": "Hipotensión persistente por TEP: reperfusión."
+    },
+    {
+     "t": "TEP de riesgo bajo; rivaroxabán oral ambulatorio",
+     "por": "Está en shock: es de alto riesgo."
+    },
+    {
+     "t": "TEP de riesgo intermedio; solo heparina de bajo peso molecular y observación",
+     "por": "La hipotensión lo hace de alto riesgo y requiere reperfusión."
+    },
+    {
+     "t": "Filtro de vena cava como primera medida",
+     "por": "Solo si la anticoagulación está contraindicada."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "TEP de alto riesgo: shock o PA sistólica <90 mmHg sostenida. Tratamiento: heparina no fraccionada y trombólisis sistémica; si está contraindicada, embolectomía quirúrgica o por catéter.",
+   "fuente": "PPT Tromboembolismo pulmonar (sem. 5); ESC 2019"
+  },
+  {
+   "id": "e-cd-ei-empir",
+   "area": "cardio",
+   "tema": "Endocarditis infecciosa",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 34 años usuario de drogas inyectables con fiebre de 39.5 °C de 5 días, disnea y dolor pleurítico. Soplo holosistólico en borde esternal izquierdo que aumenta con la inspiración. Rx con nódulos pulmonares múltiples cavitados. Se toman 3 hemocultivos. ¿Cuál es el diagnóstico más probable y el germen que debe cubrir el tratamiento empírico?",
+   "opciones": [
+    {
+     "t": "Endocarditis tricuspídea con émbolos sépticos; cubrir S. aureus",
+     "por": "El usuario de drogas IV hace endocarditis derecha por S. aureus."
+    },
+    {
+     "t": "Endocarditis mitral por Streptococcus viridans tras manipulación dental",
+     "por": "No hay antecedente dental y el soplo es tricuspídeo."
+    },
+    {
+     "t": "Neumonía por neumococo con soplo funcional por la fiebre",
+     "por": "Los nódulos cavitados múltiples con soplo nuevo sugieren émbolos sépticos."
+    },
+    {
+     "t": "Tuberculosis pulmonar cavitaria; iniciar esquema antituberculoso",
+     "por": "El cuadro agudo con soplo tricuspídeo orienta a endocarditis."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Usuario de drogas IV: endocarditis de válvula tricúspide, S. aureus (incluido SARM), émbolos sépticos pulmonares. Empírico: vancomicina más cloxacilina o similar según epidemiología, ajustado a hemocultivos.",
+   "fuente": "PPT Endocarditis infecciosa (sem. 5)"
+  },
+  {
+   "id": "e-cd-bav3-mp",
+   "area": "cardio",
+   "tema": "Bradiarritmias y trastornos de conducción",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 79 años con episodios de mareo y un síncope sin pródromo. FC 36 lpm, PA 100/60. EKG: ondas P a 80 lpm sin relación con QRS anchos a 36 lpm. No toma betabloqueadores, digoxina ni calcioantagonistas; K⁺ normal; troponina normal. ¿Cuál es el diagnóstico y el tratamiento definitivo?",
+   "opciones": [
+    {
+     "t": "BAV de tercer grado sintomático; marcapasos definitivo",
+     "por": "Disociación AV con escape ventricular y síncope: indicación de marcapasos."
+    },
+    {
+     "t": "Bradicardia sinusal; suspender fármacos y observar",
+     "por": "Las P no conducen: hay disociación AV."
+    },
+    {
+     "t": "Bloqueo AV de primer grado; no requiere tratamiento",
+     "por": "Hay P que no se conducen."
+    },
+    {
+     "t": "Bloqueo AV Mobitz I; atropina oral de mantenimiento",
+     "por": "No hay alargamiento progresivo del PR; la atropina no es tratamiento definitivo."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "BAV completo: P y QRS independientes, escape ventricular lento (QRS ancho). Sintomático o sin causa reversible: marcapasos definitivo. Puente: atropina, marcapasos transcutáneo, dopamina o adrenalina.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5)"
+  },
+  {
+   "id": "e-cd-isq-aguda",
+   "area": "cardio",
+   "tema": "Enfermedad vascular periférica",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 70 años con fibrilación auricular sin anticoagulación que presenta dolor súbito e intenso en la pierna izquierda desde hace 3 horas. La pierna está pálida y fría, sin pulso femoral ni distales, con parestesias y leve debilidad para mover los dedos. ¿Cuál es el diagnóstico y la conducta inmediata?",
+   "opciones": [
+    {
+     "t": "Isquemia arterial aguda; heparina IV y embolectomía urgente",
+     "por": "Las 6 P con déficit sensitivo-motor: extremidad amenazada."
+    },
+    {
+     "t": "Trombosis venosa profunda; anticoagulación oral y alta",
+     "por": "La TVP da edema y calor, con pulsos presentes."
+    },
+    {
+     "t": "Claudicación intermitente; cilostazol y ejercicio supervisado",
+     "por": "Es dolor súbito de reposo con pérdida de pulsos."
+    },
+    {
+     "t": "Celulitis; antibiótico IV",
+     "por": "No hay signos de infección."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Isquemia aguda: 6 P (dolor, palidez, ausencia de pulso, parestesias, parálisis, poiquilotermia). Causa embólica frecuente: FA. Heparina IV de inmediato y revascularización urgente; con déficit motor el tiempo es crítico.",
+   "fuente": "PPT Enfermedad vascular periférica (sem. 6)"
+  },
+  {
+   "id": "e-cd-shock-tx",
+   "area": "cardio",
+   "tema": "Shock cardiogénico",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 64 años con IAMCEST anterior de 6 horas que llega con PA 78/50 mmHg, FC 118 lpm, frialdad distal, oliguria, lactato 5 mmol/L y crépitos hasta campos medios. Eco: FEVI 20 %, sin complicaciones mecánicas. ¿Cuál es el manejo inicial más adecuado?",
+   "opciones": [
+    {
+     "t": "Shock cardiogénico; noradrenalina y revascularización urgente",
+     "por": "Hipoperfusión por falla de bomba: soporte vasopresor e inotrópico y reperfusión."
+    },
+    {
+     "t": "Shock hipovolémico; 3 litros de cristaloides en bolo",
+     "por": "Tiene congestión pulmonar: no es hipovolemia."
+    },
+    {
+     "t": "Shock séptico; antibióticos de amplio espectro como prioridad",
+     "por": "El cuadro es por infarto con falla de bomba."
+    },
+    {
+     "t": "Nitroglicerina IV y furosemida a dosis alta para bajar la congestión",
+     "por": "Con PA de 78/50 los vasodilatadores están contraindicados."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Shock cardiogénico: PAS <90 mmHg con hipoperfusión (frialdad, oliguria, lactato alto) y congestión. Tratamiento: revascularización urgente si es por IAM, noradrenalina como vasopresor de elección, inotrópico (dobutamina) si hay bajo gasto; soporte mecánico si es refractario.",
+   "fuente": "PPT Shock cardiogénico (sem. 6)"
+  },
+  {
+   "id": "e-cd-cia",
+   "area": "cardio",
+   "tema": "Cardiopatías congénitas",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 28 años con disnea de esfuerzo y palpitaciones. Soplo sistólico de eyección en foco pulmonar con desdoblamiento amplio y fijo del segundo ruido. EKG con rSR' en V1 y eje a la derecha. Eco: defecto del septo interauricular tipo ostium secundum de 18 mm con dilatación de cavidades derechas y presión pulmonar normal. ¿Cuál es el diagnóstico y la conducta?",
+   "opciones": [
+    {
+     "t": "CIA ostium secundum con sobrecarga de VD; cierre percutáneo",
+     "por": "CIA con repercusión (cavidades derechas dilatadas) y sin hipertensión pulmonar grave: se cierra."
+    },
+    {
+     "t": "Comunicación interventricular pequeña; observación",
+     "por": "El defecto es interauricular y tiene repercusión."
+    },
+    {
+     "t": "Foramen oval permeable sin importancia clínica; alta",
+     "por": "Un defecto de 18 mm con dilatación del VD no es un foramen oval."
+    },
+    {
+     "t": "CIA con síndrome de Eisenmenger; el cierre está contraindicado",
+     "por": "La presión pulmonar es normal."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "CIA: desdoblamiento fijo del R2, soplo eyectivo pulmonar por hiperflujo, BRD incompleto (rSR'). Indicación de cierre: sobrecarga de VD con resistencia pulmonar normal; el ostium secundum se puede cerrar por vía percutánea.",
+   "fuente": "PPT Cardiopatías congénitas acianóticas (sem. 7)"
   }
  ]
 }

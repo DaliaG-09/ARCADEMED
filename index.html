@@ -3190,13 +3190,13 @@ const REB = q => q.estilo === 'p2' || q.parcial2 || /^calc-g-/.test(q.id);
 // Fuera: casos que terminan en un dato suelto ("¿estándar de oro?", "¿cuántos criterios?") y los EKG con hallazgos descritos (el EKG va en su propio espacio).
 const SIM_MARCO = { test: e => /marque la (alternativa )?(correcta|incorrecta)|señale|indique cuál|cuál de (los|las) siguientes/i.test(e) || /FALSO|INCORRECTA|NEGATIVO|NO apoya/.test(e) };   // las palabras en mayúsculas, sin /i ("sale negativo" no es un marco)
 const SIM_DATO = /causa más frecuente de .* a nivel|estándar de oro|qué infección causa|qué manifestación extrahepática|deben evitarse|rentabilidad|qué relación broncoarterial|con qué valor|cuántos criterios|qué frecuencia tiene|qué riesgo da|dos veces al día|qué diagnóstico descartas/i;
-// Nefro, Gastro y Derma copian el Parcial 2 real (3 modelos, 45 preguntas): casos largos con datos (más de 200 caracteres) y alternativas largas de razonamiento.
-const P2_AREAS = /^(nefro|gastro|derma)$/;
+// Los 5 cursos copian el Parcial 2 real (3 modelos, 45 preguntas): casos largos con datos (más de 200 caracteres) y alternativas largas de razonamiento.
+const P2_AREAS = /^(neumo|cardio|nefro|gastro|derma)$/;   // los 5 cursos con la estructura del Parcial 2
 const P2F = q => {
   if(q.img || q.gen || q.ekgx) return false;
   const e = q.enunciado || '', p2 = P2_AREAS.test(q.area);
   if(q.parcial2 || /^p2-/.test(q.id)) return true;
-  if(SIM_MARCO.test(e)) return !p2 || q.estilo === 'p2' || (q.opciones || []).reduce((a, o) => a + o.t.length, 0) / Math.max(1, (q.opciones || []).length) >= 35;
+  if(SIM_MARCO.test(e)) return !p2 || q.estilo === 'p2' || (q.opciones || []).reduce((a, o) => a + o.t.length, 0) / Math.max(1, (q.opciones || []).length) >= 60;   // marco con enunciados largos, como "durante un seminario... ¿cuál es correcto?" del Parcial 2
   return e.length >= (p2 ? 200 : 140) && (SIM_VIV.test(e) || /biopsia|paciente|adulto/i.test(e)) && !SIM_DATO.test(e);
 };
 const ESC = q => isRC(q) && simKind(q) !== 'gas' && simKind(q) !== 'calculo';
