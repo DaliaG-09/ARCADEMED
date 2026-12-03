@@ -3159,6 +3159,7 @@ const SIM_VIV = /\b\d{1,2} (años|meses)|Recién nacido|Lactante/i;
 const SIM_CONC = /marque|señale|en relación|en cuanto|corresponde a|criterio|FALSO|INCORRECTA|NO es propio|según el PPT|se asocian|riesgo de/;
 const SIM_DIR_NO = /para qué sirve|^\s*¿?compara|relaciona cada|explica qué indica|^\s*define con un ejemplo/i;
 function simKind(q){
+  if(q.ekgx) return 'ekg';                                         // EKG con imagen, formato "Evalúe el siguiente electrocardiograma" (Parcial 1, pregunta 14)
   if(q.sub === 'calculo') return 'calculo';                        // Adrogué-Madias con números al azar (salió en el Parcial 2)
   if(/^n-(el|ag)/.test(q.id)) return null;                        // talleres de cálculo
   const e = q.enunciado || '', rc = isRC(q);
@@ -3185,7 +3186,11 @@ function simPicker(){
 const K = k => q => simKind(q) === k;
 const REB = q => q.estilo === 'p2' || q.parcial2 || /^calc-g-/.test(q.id);
 // Forma de pregunta del Parcial 2 real: caso clínico con datos concretos (edad, examen, laboratorio, biopsia) o "¿cuál es FALSO?". Nada de datos sueltos tipo "¿qué valor define...?".
-const P2F = q => { const e = q.enunciado || ''; return /^p2-/.test(q.id) || /FALSO|INCORRECTA|NEGATIVO|NO apoya/.test(e) || (e.length >= 140 && (SIM_VIV.test(e) || /biopsia|paciente|adulto/i.test(e))); };
+// Marcos reales: "En relación con X, marque la alternativa CORRECTA/INCORRECTA" (Parcial 1), "señale/indique cuál... (NO) es un criterio" (continuas), "¿cuál es FALSO?" (Parcial 2).
+// Fuera: casos que terminan en un dato suelto ("¿estándar de oro?", "¿cuántos criterios?") y los EKG con hallazgos descritos (el EKG va en su propio espacio).
+const SIM_MARCO = /marque la (alternativa )?(correcta|incorrecta)|señale|indique cuál|cuál de (los|las) siguientes|FALSO|INCORRECTA|NEGATIVO|NO apoya/i;
+const SIM_DATO = /causa más frecuente de .* a nivel|estándar de oro|qué infección causa|qué manifestación extrahepática|deben evitarse|rentabilidad|qué relación broncoarterial|con qué valor|cuántos criterios|qué frecuencia tiene|qué riesgo da|dos veces al día|qué diagnóstico descartas/i;
+const P2F = q => { if(q.img || q.gen || q.ekgx) return false; const e = q.enunciado || ''; if(/^p2-/.test(q.id) || SIM_MARCO.test(e)) return true; return e.length >= 140 && (SIM_VIV.test(e) || /biopsia|paciente|adulto/i.test(e)) && !SIM_DATO.test(e); };
 const ESC = q => isRC(q) && simKind(q) !== 'gas' && simKind(q) !== 'calculo';
 // Estilo Parcial 1: 15 preguntas (12 de marcar + 3 escritas), en bloques por curso. Escritas: el caso de gases (2 pts) + 2 entre caso y pregunta directa (2 y 1,5 pts). Marcar: por curso 3 casos + 1 "marque la correcta"; 5 valen 1,5 y 7 valen 1.
 function simParcial(m){
@@ -3252,9 +3257,13 @@ function simFinal(){
     });
     // estilo del Parcial 2: preguntas rebuscadas, cálculos con números y preguntas del propio parcial
     // 1 rebuscada por curso (2 en cardio, que tiene 3 de marcar); el resto, preguntas típicas de concepto y caso
-    for(let r = 0; r < (nOM >= 3 ? 2 : 1); r++){ const p2 = pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q)) || pick(q => q.area === area && !isRC(q) && REB(q)); if(p2){ blk.push(p2.id); om.push(p2.id); } }
-    const c = blk.filter(id => om.includes(id)).length < nOM ? (pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'concepto' && P2F(q)) || pick(q => q.area === area && !isRC(q) && !REB(q) && P2F(q))) : null; if(c){ blk.push(c.id); om.push(c.id); }
-    while(blk.filter(id => om.includes(id)).length < nOM){ const q = pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'caso' && P2F(q)) || pick(q => q.area === area && !isRC(q) && P2F(q)) || pick(q => q.area === area && !isRC(q)); if(!q) break; blk.push(q.id); om.push(q.id); }
+    // cardio: 1 EKG con imagen en cada simulacro, como la pregunta 14 del Parcial 1
+    let nReb = nOM >= 3 ? 2 : 1;
+    const QM = new Map(allQ().map(q => [q.id, q])), nt = q => !blk.some(id => QM.get(id).tema === q.tema);   // no repetir tema dentro del curso
+    if(area === 'cardio'){ const ek = pick(q => q.ekgx); if(ek){ blk.push(ek.id); om.push(ek.id); nReb = 1; } }
+    for(let r = 0; r < nReb; r++){ const p2 = pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q)) || pick(q => q.area === area && !isRC(q) && REB(q)); if(p2){ blk.push(p2.id); om.push(p2.id); } }
+    const c = blk.filter(id => om.includes(id)).length < nOM && Math.random() < 0.4 ? (pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'concepto' && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && !REB(q) && P2F(q) && nt(q))) : null; if(c){ blk.push(c.id); om.push(c.id); }
+    while(blk.filter(id => om.includes(id)).length < nOM){ const q = pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'caso' && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && P2F(q)) || pick(q => q.area === area && !isRC(q)); if(!q) break; blk.push(q.id); om.push(q.id); }
     out.push(...shuffle(blk));
   });
   const rest = 20 - Object.values(pts).reduce((a, b) => a + b, 0), hi = Math.round((rest - om.length) / 0.25);

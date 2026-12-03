@@ -1,0 +1,582 @@
+{
+ "preguntas": [
+  {
+   "id": "ekx-fl",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/flutter.jpg",
+   "enunciado": "Evalúe el siguiente electrocardiograma e indique el diagnóstico.:",
+   "opciones": [
+    {
+     "t": "Flutter auricular",
+     "por": "Ondas F en dientes de sierra, regulares, sin línea isoeléctrica entre ellas, mejor vistas en II, III y aVF."
+    },
+    {
+     "t": "Fibrilación auricular",
+     "por": "No hay ondas f caóticas: la actividad auricular es regular, en sierra."
+    },
+    {
+     "t": "Fibrilación ventricular",
+     "por": "Hay QRS estrechos y organizados; la FV no tiene QRS."
+    },
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "Los QRS son estrechos."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Es el formato de la pregunta 14 del Parcial 1. Flutter común: macrorreentrada en aurícula derecha, ondas F negativas en II, III y aVF, relación F:QRS 2:1 o 3:1.",
+   "fuente": "PPT Taller aplicativo de arritmias (sem. 6), pág. 9 y 19; PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 16"
+  },
+  {
+   "id": "ekx-fa",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/fa.jpg",
+   "enunciado": "Mujer de 74 años, hipertensa, con palpitaciones de 2 días. Evalúe el siguiente electrocardiograma e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Fibrilación auricular",
+     "por": "R-R irregularmente irregular, sin ondas P, QRS estrecho."
+    },
+    {
+     "t": "Flutter auricular",
+     "por": "No hay ondas F regulares en sierra y el R-R no es regular."
+    },
+    {
+     "t": "Taquicardia sinusal",
+     "por": "No hay una P delante de cada QRS y el ritmo es irregular."
+    },
+    {
+     "t": "Extrasístoles auriculares frecuentes",
+     "por": "Las extrasístoles tienen P prematura; aquí no hay P."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Lectura: 1) ritmo irregular; 2) no se ven P, solo una línea basal ondulada; 3) QRS estrecho. Irregular + sin P = FA.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 46-48"
+  },
+  {
+   "id": "ekx-fl2",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/flutter2.jpg",
+   "enunciado": "Varón de 70 años con palpitaciones. Se muestran las derivaciones II y III; la flecha marca el momento en que se hace un masaje del seno carotídeo. Evalúe la siguiente tira de ritmo e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Flutter auricular",
+     "por": "Al frenar el nodo AV con el masaje se ven las ondas F en sierra."
+    },
+    {
+     "t": "Fibrilación auricular",
+     "por": "Las ondas que aparecen son regulares, en sierra."
+    },
+    {
+     "t": "Taquicardia por reentrada nodal",
+     "por": "El masaje la cortaría; aquí persiste la actividad auricular regular."
+    },
+    {
+     "t": "Taquicardia sinusal",
+     "por": "No hay ondas P normales delante de los QRS."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Al bloquear transitoriamente el nodo AV (masaje carotídeo o adenosina) disminuyen los QRS y se desenmascaran las ondas F del flutter.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 16"
+  },
+  {
+   "id": "ekx-fv",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/fv.jpg",
+   "enunciado": "Varón de 65 años que colapsa en la calle y llega sin pulso ni respiración. Evalúe el siguiente electrocardiograma e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Fibrilación ventricular",
+     "por": "Ondas caóticas de amplitud y forma variables, sin QRS identificables."
+    },
+    {
+     "t": "Taquicardia ventricular",
+     "por": "La TV tiene QRS anchos y regulares, identificables."
+    },
+    {
+     "t": "Asistolia",
+     "por": "Hay actividad eléctrica, no una línea plana."
+    },
+    {
+     "t": "Fibrilación auricular",
+     "por": "En la FA se ven QRS; aquí no hay ninguno."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "FV: actividad eléctrica desorganizada de los ventrículos, equivale a paro. Se desfibrila de inmediato.",
+   "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 32-33; PPT Taller EKG patológico (sem. 6), pág. 6"
+  },
+  {
+   "id": "ekx-ts",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/tsinusal.jpg",
+   "enunciado": "Mujer de 25 años con fiebre de 39 °C. Evalúe la siguiente tira de ritmo e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Taquicardia sinusal",
+     "por": "Ritmo regular, P positiva antes de cada QRS y FC mayor de 100 lpm."
+    },
+    {
+     "t": "Flutter auricular 2:1",
+     "por": "No hay ondas F en sierra; cada QRS tiene su P."
+    },
+    {
+     "t": "Fibrilación auricular",
+     "por": "El ritmo es regular y hay ondas P."
+    },
+    {
+     "t": "Taquicardia ventricular",
+     "por": "Los QRS son estrechos."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Para la FC con ritmo regular: 300 entre los cuadrados grandes de un R a otro. La taquicardia sinusal suele ser respuesta fisiológica (fiebre, anemia, dolor, hipovolemia).",
+   "fuente": "PPT Taller aplicativo de arritmias (sem. 6), pág. 7"
+  },
+  {
+   "id": "ekx-iam",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/iamcsti.jpg",
+   "enunciado": "Varón de 52 años con dolor torácico opresivo de 45 minutos, disnea y diaforesis. Evalúe el siguiente electrocardiograma e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "IAMCEST de cara inferior",
+     "por": "Elevación del ST en II, III y aVF con cambios recíprocos en I y aVL."
+    },
+    {
+     "t": "IAMCEST de cara anterior",
+     "por": "La cara anterior es V1-V4; aquí la elevación está en II, III y aVF."
+    },
+    {
+     "t": "IAMCEST de cara lateral",
+     "por": "La lateral es I, aVL, V5 y V6; ahí hay descenso recíproco."
+    },
+    {
+     "t": "Pericarditis aguda",
+     "por": "La pericarditis eleva el ST de forma difusa, sin cambios recíprocos."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Caras: inferior II, III, aVF (coronaria derecha); anterior V1-V4 (descendente anterior); lateral I, aVL, V5, V6 (circunfleja). IAMCEST = síntomas + elevación del ST en 2 derivaciones contiguas. Es el caso de la pregunta 9 del Parcial 1.",
+   "fuente": "PPT Cardiopatía coronaria isquémica (sem. 4), pág. 5 y 36-37"
+  },
+  {
+   "id": "ekx-per",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/pericarditis.jpg",
+   "enunciado": "Mujer de 30 años con dolor torácico que empeora al acostarse y mejora al sentarse, una semana después de un resfrío. Evalúe el siguiente electrocardiograma e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Pericarditis aguda",
+     "por": "Elevación difusa del ST cóncava con descenso del PR."
+    },
+    {
+     "t": "IAMCEST de cara anterior",
+     "por": "El ST está elevado en casi todas las derivaciones, no en una sola cara, y no hay cambios recíprocos."
+    },
+    {
+     "t": "Tromboembolismo pulmonar",
+     "por": "No muestra el patrón S1Q3T3 ni sobrecarga del VD."
+    },
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "Los QRS son estrechos."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "La depresión del PR es relativamente específica de pericarditis. El ST elevado difuso y cóncavo, sin imagen en espejo, la diferencia del infarto.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 3 y 40-41"
+  },
+  {
+   "id": "ekx-per2",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/pericarditis.jpg",
+   "enunciado": "Varón de 28 años con dolor torácico punzante y roce pericárdico, tras un cuadro viral. Evalúe el siguiente electrocardiograma e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Es pericarditis aguda: ST elevado difuso y cóncavo con descenso del PR."
+    },
+    {
+     "t": "IAMCEST de cara inferior",
+     "por": "La elevación del ST es difusa y no hay cambios recíprocos."
+    },
+    {
+     "t": "IAMCEST de cara anterior",
+     "por": "La elevación del ST es difusa, no limitada a V1-V4."
+    },
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "Los QRS son estrechos."
+    },
+    {
+     "t": "Hipertrofia ventricular izquierda",
+     "por": "No cumple criterios de voltaje."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Ojo con la alternativa \"Ninguna de las anteriores\": en el examen está para casos como este, en que el diagnóstico correcto no aparece en la lista.",
+   "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 3 y 40-41"
+  },
+  {
+   "id": "ekx-hvi",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/hvi.jpg",
+   "enunciado": "Varón de 65 años, hipertenso de larga data. Evalúe el siguiente electrocardiograma e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Es hipertrofia ventricular izquierda: R altas en V5-V6 y S profundas en V1-V2, con alteración del ST-T lateral."
+    },
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "El QRS no está ensanchado (menor de 120 ms)."
+    },
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "No hay rSR' en V1 ni S ancha en I y V6."
+    },
+    {
+     "t": "Hemibloqueo anterior izquierdo",
+     "por": "No tiene eje desviado a la izquierda con qR en I y aVL."
+    },
+    {
+     "t": "IAMCEST de cara lateral",
+     "por": "No hay elevación del ST."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Criterio de Sokolow-Lyon: S en V1 + R en V5 o V6 mayor de 35 mm. Ojo con la alternativa \"Ninguna de las anteriores\".",
+   "fuente": "PPT Miocardiopatía hipertrófica (sem. 7), pág. 24-25"
+  },
+  {
+   "id": "ekx-bri",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/bri.jpg",
+   "enunciado": "Mujer de 68 años con dolor torácico. Evalúe el siguiente electrocardiograma e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "QRS ancho, QS en V1 y R mellada sin Q en I y V6, con ST-T opuestos al QRS."
+    },
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "No hay rSR' en V1; V1 es negativo."
+    },
+    {
+     "t": "Hemibloqueo anterior izquierdo",
+     "por": "En el hemibloqueo el QRS no se ensancha."
+    },
+    {
+     "t": "Hipertrofia ventricular derecha",
+     "por": "No hay R dominante en V1."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "QRS ancho: mira V1. Negativo (QS o rS) = BRI; positivo (rSR') = BRD. Un BRI nuevo con dolor torácico obliga a descartar infarto.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 20-22"
+  },
+  {
+   "id": "ekx-bri2",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/bri2.jpg",
+   "enunciado": "Mujer de 71 años, hipertensa, con EKG preoperatorio. Evalúe el siguiente electrocardiograma e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "QRS ≥0.12 s, V1 negativo y R ancha con muesca sin Q en I, aVL, V5 y V6."
+    },
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "V1 es negativo, no tiene rSR'."
+    },
+    {
+     "t": "Hemibloqueo posterior izquierdo",
+     "por": "El QRS está ensanchado."
+    },
+    {
+     "t": "Bloqueo AV de primer grado",
+     "por": "El trastorno está en el QRS, no en el PR."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "BRI: QRS ≥0.12 s, R ancha con muesca y sin Q en I, aVL, V5 y V6. En contexto agudo hay que descartar infarto.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 21-22"
+  },
+  {
+   "id": "ekx-bri3",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/bri3.jpg",
+   "enunciado": "Varón de 68 años con disnea de esfuerzo. Evalúe el siguiente electrocardiograma e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "QRS ancho con V1 negativo y R ancha y mellada en V5-V6."
+    },
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "V1 no tiene rSR'."
+    },
+    {
+     "t": "Hipertrofia ventricular izquierda",
+     "por": "La HVI no ensancha el QRS más de 120 ms."
+    },
+    {
+     "t": "Fibrilación auricular",
+     "por": "El ritmo es regular y hay ondas P."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "QRS ancho con P delante de cada QRS y FC normal: es un trastorno de conducción, no una TV.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 21-23"
+  },
+  {
+   "id": "ekx-brd",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/brd.jpg",
+   "enunciado": "Varón de 55 años con EKG de control. Evalúe el siguiente electrocardiograma e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "rSR' en V1 con onda S ancha en I y V6."
+    },
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "V1 es positivo, no QS."
+    },
+    {
+     "t": "Hemibloqueo anterior izquierdo",
+     "por": "El problema está en V1 y en la S ancha, no en el eje."
+    },
+    {
+     "t": "Hipertrofia ventricular izquierda",
+     "por": "No cumple criterios de voltaje."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Consejo del PPT: QRS positivo en V1 con onda S en DI y V6 orienta a BRD.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 16 y 19"
+  },
+  {
+   "id": "ekx-brd2",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/brd2.jpg",
+   "enunciado": "Varón de 63 años con EPOC, EKG de control. Evalúe el siguiente electrocardiograma e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "QRS positivo en V1 con onda S ancha en I y V6."
+    },
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "V1 es positivo."
+    },
+    {
+     "t": "Hipertrofia ventricular izquierda",
+     "por": "No hay R altas en V5-V6."
+    },
+    {
+     "t": "Fibrilación auricular",
+     "por": "El ritmo es regular y hay P."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Consejo del PPT: QRS positivo en V1 con onda S en DI y V6 orienta a bloqueo de rama derecha.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 18-19"
+  },
+  {
+   "id": "ekx-hba",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/hba.jpg",
+   "enunciado": "Mujer de 60 años con EKG de control. Evalúe el siguiente electrocardiograma e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Hemibloqueo anterior izquierdo",
+     "por": "Eje muy desviado a la izquierda (−75°), qR en I y aVL y rS en II, III y aVF, con QRS estrecho."
+    },
+    {
+     "t": "Hemibloqueo posterior izquierdo",
+     "por": "Daría eje a la derecha, con rS en I y aVL."
+    },
+    {
+     "t": "Bloqueo de rama izquierda",
+     "por": "El QRS no está ensanchado."
+    },
+    {
+     "t": "Bloqueo de rama derecha",
+     "por": "No hay rSR' en V1."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Hemibloqueos: el QRS no se ensancha; cambia el eje. Anterior: eje izquierdo (más allá de −45°). Posterior: eje derecho (≥+120°).",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 25 y 31-32"
+  },
+  {
+   "id": "ekx-bav3",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/bav3.jpg",
+   "enunciado": "Mujer de 80 años con mareos y FC de 38 lpm. Evalúe la siguiente tira de ritmo e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Bloqueo AV de tercer grado",
+     "por": "Las P y los QRS van cada uno a su ritmo, sin relación entre sí."
+    },
+    {
+     "t": "Bloqueo AV de segundo grado Mobitz I",
+     "por": "No hay alargamiento progresivo del PR: el PR cambia sin orden."
+    },
+    {
+     "t": "Bloqueo AV de primer grado",
+     "por": "Las P no conducen de forma constante."
+    },
+    {
+     "t": "Bradicardia sinusal",
+     "por": "No todas las P van seguidas de QRS."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "BAV completo: los ventrículos laten por un ritmo de escape. El PR cambia de forma desordenada.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 12-13 y 30; PPT Taller aplicativo de arritmias (sem. 6), pág. 16"
+  },
+  {
+   "id": "ekx-mob1",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/mobitz1.jpg",
+   "enunciado": "Mujer de 70 años con mareos. En la tira de ritmo están resaltadas las ondas P. Evalúe la siguiente tira de ritmo e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Bloqueo AV de segundo grado Mobitz I",
+     "por": "El PR se alarga latido a latido hasta que una P no conduce."
+    },
+    {
+     "t": "Bloqueo AV de segundo grado Mobitz II",
+     "por": "En el Mobitz II el PR es constante antes de la P bloqueada."
+    },
+    {
+     "t": "Bloqueo AV de tercer grado",
+     "por": "Hay relación entre las P y los QRS."
+    },
+    {
+     "t": "Bloqueo AV de primer grado",
+     "por": "Hay P que no conducen."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Mobitz I (Wenckebach): la primera P conducida tras la bloqueada tiene el PR más corto del ciclo.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 9-10; PPT Taller aplicativo de arritmias (sem. 6), pág. 14"
+  },
+  {
+   "id": "ekx-mob2",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/mobitz2.jpg",
+   "enunciado": "Varón de 72 años con síncope. Evalúe la siguiente tira de ritmo e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Bloqueo AV de segundo grado Mobitz II",
+     "por": "Hay P bloqueadas de forma súbita, con PR constante en los latidos conducidos."
+    },
+    {
+     "t": "Bloqueo AV de segundo grado Mobitz I",
+     "por": "El PR no se alarga antes de la P bloqueada."
+    },
+    {
+     "t": "Bloqueo AV de primer grado",
+     "por": "Hay P que no conducen."
+    },
+    {
+     "t": "Bradicardia sinusal",
+     "por": "No todas las P van seguidas de QRS."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Mobitz II: relación P:QRS 3:1, 4:1. Puede progresar a bloqueo AV completo; indica marcapasos.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 11; PPT Taller aplicativo de arritmias (sem. 6), pág. 15"
+  },
+  {
+   "id": "ekx-bav1",
+   "area": "cardio",
+   "tema": "EKG: lectura de trazados",
+   "dif": 2,
+   "ekgx": true,
+   "img": "img/ekg/bav1.jpg",
+   "enunciado": "Varón de 66 años asintomático, en control. Las barras rojas marcan el intervalo PR. Evalúe la siguiente tira de ritmo e indique el diagnóstico.",
+   "opciones": [
+    {
+     "t": "Bloqueo AV de primer grado",
+     "por": "PR mayor de 0.20 s y constante, con cada P seguida de QRS."
+    },
+    {
+     "t": "Bloqueo AV de segundo grado Mobitz I",
+     "por": "Ninguna P deja de conducir."
+    },
+    {
+     "t": "Bloqueo AV de segundo grado Mobitz II",
+     "por": "Todas las P conducen."
+    },
+    {
+     "t": "Ritmo sinusal normal",
+     "por": "El PR supera los 0.20 s (5 cuadraditos)."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "BAV I: retraso en el nodo AV, PR mayor de 0.20 s; suele ser asintomático.",
+   "fuente": "PPT EKG: trastornos de la conducción (sem. 5), pág. 8; PPT Taller aplicativo de arritmias (sem. 6), pág. 13"
+  }
+ ]
+}
