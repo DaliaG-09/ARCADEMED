@@ -7,7 +7,7 @@
    "dif": 2,
    "tipo": "rc",
    "sub": "caso",
-   "enunciado": "Mujer de 19 años con diabetes mellitus tipo 1 que suspendió su insulina hace 2 días. Llega con poliuria, náuseas, vómitos y dolor abdominal; respiración profunda y rápida, aliento cetónico. Glucosa 520 mg/dL, Na 138 mEq/L, Cl 100 mEq/L. Gasometría: pH 7.26; PaCO₂ 23 mmHg; PaO₂ 98 mmHg; HCO₃⁻ 10 mEq/L; FiO₂ 0.21.\n\nInterpreta y justifica el estado ácido-base: ¿cuál es el trastorno primario?, ¿está compensado?, ¿es simple o mixto? Justifica con el desarrollo de la fórmula respectiva.",
+   "enunciado": "Mujer de 19 años con diabetes mellitus tipo 1 que suspendió su insulina hace 2 días. Llega con poliuria, náuseas, vómitos y dolor abdominal; respiración profunda y rápida, aliento cetónico. Glucosa 520 mg/dL, Na 138 mEq/L, Cl 100 mEq/L. Gasometría: pH 7.26; PaCO₂ 23 mmHg; PaO₂ 98 mmHg; HCO₃⁻ 10 mEq/L; FiO₂ 0.21.\n\nInterpreta y justifica el estado ácido-base del paciente. ¿Cuál es el trastorno primario? Halla el anion gap, si corresponde. ¿El trastorno está compensado? Sustenta tus respuestas e interpreta el examen.",
    "pts": 2,
    "puntos": [
     {
@@ -38,7 +38,7 @@
    "dif": 2,
    "tipo": "rc",
    "sub": "caso",
-   "enunciado": "Varón de 30 años con 3 días de diarrea acuosa profusa (más de 10 deposiciones al día), mucosas secas y mareo al pararse. Na 136 mEq/L, Cl 112 mEq/L. Gasometría: pH 7.31; PaCO₂ 29 mmHg; PaO₂ 96 mmHg; HCO₃⁻ 14 mEq/L; FiO₂ 0.21.\n\nInterpreta y justifica el estado ácido-base: ¿cuál es el trastorno primario?, ¿está compensado?, ¿es simple o mixto? Justifica con el desarrollo de la fórmula respectiva.",
+   "enunciado": "Varón de 30 años con 3 días de diarrea acuosa profusa (más de 10 deposiciones al día), mucosas secas y mareo al pararse. Na 136 mEq/L, Cl 112 mEq/L. Gasometría: pH 7.31; PaCO₂ 29 mmHg; PaO₂ 96 mmHg; HCO₃⁻ 14 mEq/L; FiO₂ 0.21.\n\nInterpreta y justifica el estado ácido-base del paciente. ¿Cuál es el trastorno primario? Halla el anion gap, si corresponde. ¿El trastorno está compensado? Sustenta tus respuestas e interpreta el examen.",
    "pts": 2,
    "puntos": [
     {
@@ -69,7 +69,7 @@
    "dif": 2,
    "tipo": "rc",
    "sub": "caso",
-   "enunciado": "Mujer de 62 años con neumonía grave y shock séptico, lactato 8 mmol/L, respiración superficial y rápida con uso de músculos accesorios. Na 140 mEq/L, Cl 102 mEq/L. Gasometría: pH 7.10; PaCO₂ 40 mmHg; PaO₂ 70 mmHg; HCO₃⁻ 12 mEq/L; FiO₂ 0.40.\n\nInterpreta y justifica el estado ácido-base: ¿cuál es el trastorno primario?, ¿está compensado?, ¿es simple o mixto? Justifica con el desarrollo de la fórmula respectiva.",
+   "enunciado": "Mujer de 62 años con neumonía grave y shock séptico, lactato 8 mmol/L, respiración superficial y rápida con uso de músculos accesorios. Na 140 mEq/L, Cl 102 mEq/L. Gasometría: pH 7.10; PaCO₂ 40 mmHg; PaO₂ 70 mmHg; HCO₃⁻ 12 mEq/L; FiO₂ 0.40.\n\nInterpreta y justifica el estado ácido-base del paciente. ¿Cuál es el trastorno primario? Halla el anion gap, si corresponde. ¿El trastorno está compensado? Sustenta tus respuestas e interpreta el examen.",
    "pts": 2,
    "puntos": [
     {
@@ -224,7 +224,7 @@
    "dif": 2,
    "tipo": "rc",
    "sub": "caso",
-   "enunciado": "Varón de 61 años con cirrosis por alcohol, sangrado digestivo e hipotensión, lactato 6 mmol/L, albúmina 2.0 g/dL. Na 138 mEq/L, Cl 110 mEq/L. Gasometría: pH 7.32; PaCO₂ 30 mmHg; PaO₂ 95 mmHg; HCO₃⁻ 15 mEq/L; FiO₂ 0.21.\n\nInterpreta y justifica el estado ácido-base: ¿cuál es el trastorno primario?, ¿está compensado?, ¿es simple o mixto? Justifica con el desarrollo de la fórmula respectiva.",
+   "enunciado": "Varón de 61 años con cirrosis por alcohol, sangrado digestivo e hipotensión, lactato 6 mmol/L, albúmina 2.0 g/dL. Na 138 mEq/L, Cl 110 mEq/L. Gasometría: pH 7.32; PaCO₂ 30 mmHg; PaO₂ 95 mmHg; HCO₃⁻ 15 mEq/L; FiO₂ 0.21.\n\nInterpreta y justifica el estado ácido-base del paciente. ¿Cuál es el trastorno primario? Halla el anion gap, si corresponde. ¿El trastorno está compensado? Sustenta tus respuestas e interpreta el examen.",
    "pts": 2,
    "puntos": [
     {
@@ -347,7 +347,7 @@
    "dif": 2,
    "tipo": "rc",
    "sub": "caso",
-   "enunciado": "Paciente de 50 años sufre un colapso súbito en la emergencia y recibe maniobras de resucitación cardiopulmonar. Gasometría: pH 6.95; PaCO₂ 70 mmHg; PaO₂ 85 mmHg; HCO₃⁻ 15 mEq/L; Na⁺ 140 mEq/L; Cl⁻ 95 mEq/L; FiO₂ 0.21.\n\nInterpreta y justifica el estado ácido-base: ¿cuál es el trastorno primario?, ¿está compensado?, ¿es simple o mixto? Justifica con el desarrollo de la fórmula respectiva.",
+   "enunciado": "Paciente de 50 años sufre un colapso súbito en la emergencia y recibe maniobras de resucitación cardiopulmonar. Gasometría: pH 6.95; PaCO₂ 70 mmHg; PaO₂ 85 mmHg; HCO₃⁻ 15 mEq/L; Na⁺ 140 mEq/L; Cl⁻ 95 mEq/L; FiO₂ 0.21.\n\nInterpreta y justifica el estado ácido-base del paciente. ¿Cuál es el trastorno primario? Halla el anion gap, si corresponde. ¿El trastorno está compensado? Sustenta tus respuestas e interpreta el examen.",
    "pts": 2,
    "puntos": [
     {
@@ -355,8 +355,12 @@
      "w": 0.5
     },
     {
+     "t": "Anion gap = 140 − (95 + 15) = 30: elevado (acidosis láctica tras el paro).",
+     "w": 0.25
+    },
+    {
      "t": "Si el primario es respiratorio: HCO₃⁻ esperado = 24 + [(70 − 40)/10] × 1 = 27; el real (15) es mucho menor: hay acidosis metabólica añadida.",
-     "w": 0.75
+     "w": 0.5
     },
     {
      "t": "Si se toma la metabólica como primaria: pCO₂ esperada = 1.5 × 15 + 8 = 30.5 ± 2; la real (70) es mucho mayor: hay acidosis respiratoria añadida.",
@@ -471,7 +475,7 @@
    "dif": 2,
    "tipo": "rc",
    "sub": "caso",
-   "enunciado": "Varón de 55 años operado recientemente de una coledocolitiasis complicada; quedó con una fístula biliar de alto débito (más de 1.5 litros al día) por el drenaje abdominal. Gasometría: pH 7.32; PaCO₂ 32 mmHg; PaO₂ 95 mmHg; HCO₃⁻ 16 mEq/L; Na⁺ 139 mEq/L; Cl⁻ 114 mEq/L; FiO₂ 0.21.\n\nInterpreta y justifica el estado ácido-base: ¿cuál es el trastorno primario?, ¿está compensado?, ¿es simple o mixto? Justifica con el desarrollo de la fórmula respectiva.",
+   "enunciado": "Varón de 55 años operado recientemente de una coledocolitiasis complicada; quedó con una fístula biliar de alto débito (más de 1.5 litros al día) por el drenaje abdominal. Gasometría: pH 7.32; PaCO₂ 32 mmHg; PaO₂ 95 mmHg; HCO₃⁻ 16 mEq/L; Na⁺ 139 mEq/L; Cl⁻ 114 mEq/L; FiO₂ 0.21.\n\nInterpreta y justifica el estado ácido-base del paciente. ¿Cuál es el trastorno primario? Halla el anion gap, si corresponde. ¿El trastorno está compensado? Sustenta tus respuestas e interpreta el examen.",
    "pts": 2,
    "puntos": [
     {
@@ -502,7 +506,7 @@
    "dif": 2,
    "tipo": "rc",
    "sub": "caso",
-   "enunciado": "Varón de 43 años con insuficiencia respiratoria por neumonía severa. Al ingreso satura 75 % con aire ambiental y tiene gran tiraje intercostal. Gasometría: pH 7.15; PaCO₂ 60 mmHg; PaO₂ 85 mmHg; HCO₃⁻ 20 mEq/L; FiO₂ 0.40; Na⁺ 138 mEq/L; Cl⁻ 100 mEq/L.\n\nInterpreta y justifica el estado ácido-base: ¿cuál es el trastorno primario?, ¿está compensado?, ¿es simple o mixto? Justifica con el desarrollo de la fórmula respectiva.",
+   "enunciado": "Varón de 43 años con insuficiencia respiratoria por neumonía severa. Al ingreso satura 75 % con aire ambiental y tiene gran tiraje intercostal. Gasometría: pH 7.15; PaCO₂ 60 mmHg; PaO₂ 85 mmHg; HCO₃⁻ 20 mEq/L; FiO₂ 0.40; Na⁺ 138 mEq/L; Cl⁻ 100 mEq/L.\n\nInterpreta y justifica el estado ácido-base del paciente. ¿Cuál es el trastorno primario? Halla el anion gap, si corresponde. ¿El trastorno está compensado? Sustenta tus respuestas e interpreta el examen.",
    "pts": 2,
    "puntos": [
     {
@@ -511,11 +515,15 @@
     },
     {
      "t": "Fórmula aguda: HCO₃⁻ esperado = 24 + [(60 − 40)/10] × 1 = 26.",
-     "w": 0.75
+     "w": 0.5
     },
     {
      "t": "El HCO₃⁻ real (20) es menor que el esperado: hay acidosis metabólica añadida.",
      "w": 0.5
+    },
+    {
+     "t": "Anion gap = 138 − (100 + 20) = 18: elevado, confirma la acidosis metabólica añadida.",
+     "w": 0.25
     },
     {
      "t": "Conclusión: trastorno mixto, acidosis respiratoria más acidosis metabólica.",

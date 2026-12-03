@@ -3188,7 +3188,7 @@ const REB = q => q.estilo === 'p2' || q.parcial2 || /^calc-g-/.test(q.id);
 // Forma de pregunta del Parcial 2 real: caso clínico con datos concretos (edad, examen, laboratorio, biopsia) o "¿cuál es FALSO?". Nada de datos sueltos tipo "¿qué valor define...?".
 // Marcos reales: "En relación con X, marque la alternativa CORRECTA/INCORRECTA" (Parcial 1), "señale/indique cuál... (NO) es un criterio" (continuas), "¿cuál es FALSO?" (Parcial 2).
 // Fuera: casos que terminan en un dato suelto ("¿estándar de oro?", "¿cuántos criterios?") y los EKG con hallazgos descritos (el EKG va en su propio espacio).
-const SIM_MARCO = /marque la (alternativa )?(correcta|incorrecta)|señale|indique cuál|cuál de (los|las) siguientes|FALSO|INCORRECTA|NEGATIVO|NO apoya/i;
+const SIM_MARCO = { test: e => /marque la (alternativa )?(correcta|incorrecta)|señale|indique cuál|cuál de (los|las) siguientes/i.test(e) || /FALSO|INCORRECTA|NEGATIVO|NO apoya/.test(e) };   // las palabras en mayúsculas, sin /i ("sale negativo" no es un marco)
 const SIM_DATO = /causa más frecuente de .* a nivel|estándar de oro|qué infección causa|qué manifestación extrahepática|deben evitarse|rentabilidad|qué relación broncoarterial|con qué valor|cuántos criterios|qué frecuencia tiene|qué riesgo da|dos veces al día|qué diagnóstico descartas/i;
 // Nefro, Gastro y Derma copian el Parcial 2 real (3 modelos, 45 preguntas): casos largos con datos (más de 200 caracteres) y alternativas largas de razonamiento.
 const P2_AREAS = /^(nefro|gastro|derma)$/;
@@ -3255,11 +3255,14 @@ function simContinua(){
 const SIM_FINAL = [['neumo', 2], ['cardio', 3], ['nefro', 2], ['gastro', 2], ['derma', 2]];
 function simFinal(){
   const {pick} = simPicker(), out = [], pts = {}, om = [];
-  const otras = shuffle(['neumo', 'cardio', 'gastro', 'derma']), wr = {nefro: ['gas', 'calculo']}; wr[otras[0]] = ['caso']; wr[otras[1]] = ['directa'];
+  // caso escrito: cualquier curso (en el Parcial 2 fue de Nefro: estadio de IRA, anti-MBG, nefrótico); directa: otro curso distinto de Nefro
+  const otras = shuffle(['neumo', 'cardio', 'gastro', 'derma']), wr = {nefro: ['gas', 'calculo']}, casoA = Math.random() < 0.25 ? 'nefro' : otras[0];
+  if(casoA === 'nefro') wr.nefro.push('caso'); else wr[casoA] = ['caso'];
+  wr[otras[1]] = ['directa'];
   SIM_FINAL.forEach(([area, nOM]) => {
     const blk = [];
     (wr[area] || []).forEach(k => {
-      const r = k === 'gas' ? pick(q => simKind(q) === 'gas') : k === 'calculo' ? pick(q => simKind(q) === 'calculo') :
+      const r = k === 'gas' ? (pick(q => simKind(q) === 'gas' && /anion gap/i.test(q.enunciado)) || pick(q => simKind(q) === 'gas')) : k === 'calculo' ? pick(q => simKind(q) === 'calculo') :
         (pick(q => q.area === area && ESC(q) && simKind(q) === k) || pick(q => q.area === area && ESC(q) && simKind(q) !== 'calculo'));
       if(r){ blk.push(r.id); pts[r.id] = 2; }
     });

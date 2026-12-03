@@ -7,7 +7,7 @@
    "dif": 2,
    "ekgx": true,
    "img": "img/ekg/flutter.jpg",
-   "enunciado": "Evalúe el siguiente electrocardiograma e indique el diagnóstico.:",
+   "enunciado": "Evalúe el siguiente electrocardiograma e indique el diagnóstico:",
    "opciones": [
     {
      "t": "Flutter auricular",
