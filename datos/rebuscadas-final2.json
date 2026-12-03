@@ -186,7 +186,7 @@
      "por": "Es el esquema del adulto."
     },
     {
-     "t": "Prednisona 2 mg/kg/día por 4-6 semanas; remisión 90 %",
+     "t": "Prednisona 2 mg/kg/día por 4-6 semanas; remisión cercana al 90 %",
      "por": "Es el esquema pediátrico."
     },
     {
@@ -538,8 +538,8 @@
      "por": "Es un uso descrito."
     },
     {
-     "t": "Delimitar manchas hipopigmentadas como el vitíligo",
-     "por": "Es un uso descrito."
+     "t": "Ver la fluorescencia brillante de Microsporum",
+     "por": "Uso descrito en el PPT (pág. 18)."
     },
     {
      "t": "Orientar infecciones por fluorescencia",
@@ -547,8 +547,8 @@
     }
    ],
    "correcta": 0,
-   "explicacion": "No es un uso de la lámpara de Wood.",
-   "fuente": "PPT Métodos diagnósticos en dermatología (sem. 14), lám. 18",
+   "explicacion": "Esta es la que no aparece: la lámpara de Wood no confirma un melanoma. El PPT la describe como luz de 360 nm que induce fluorescencia, para infecciones por hongos o bacterias (Microsporum brilla más) y para la orina rosa-naranja en porfirias.",
+   "fuente": "PPT Métodos diagnósticos en dermatología (sem. 14), pág. 17 y 18",
    "estilo": "p2"
   },
   {
@@ -585,28 +585,28 @@
    "area": "derma",
    "tema": "Acné y rosácea",
    "dif": 3,
-   "enunciado": "Mujer de 42 años con rosácea papulopustulosa leve. Según el PPT, ¿qué tópico se aplica UNA vez al día?",
+   "enunciado": "Mujer de 42 años con rosácea papulopustulosa. Según la tabla de tratamiento del PPT, ¿qué tópico se aplica DOS veces al día y produce más irritación?",
    "opciones": [
     {
-     "t": "Ivermectina al 1 %",
-     "por": "Una vez al día."
-    },
-    {
-     "t": "Metronidazol tópico",
-     "por": "Se aplica una o dos veces al día."
-    },
-    {
      "t": "Ácido azelaico al 15 %",
-     "por": "Dos veces al día."
+     "por": "Gel al 15 % dos veces al día; algo más eficaz que el metronidazol pero más irritante."
     },
     {
-     "t": "Peróxido de benzoilo",
-     "por": "Es para acné y puede irritar la rosácea."
+     "t": "Ivermectina en crema al 1 %",
+     "por": "Se aplica una vez al día."
+    },
+    {
+     "t": "Metronidazol en gel al 0,75 %",
+     "por": "Se aplica una o dos veces al día; es el tratamiento inicial y de mantenimiento."
+    },
+    {
+     "t": "Permetrina en crema al 5 %",
+     "por": "Su pauta es diaria a semanal."
     }
    ],
    "correcta": 0,
-   "explicacion": "Sistémico: doxiciclina 40 mg de liberación modificada por 4-8 semanas.",
-   "fuente": "PPT Acné y rosácea (sem. 14), lám. 25",
+   "explicacion": "Tabla del PPT: metronidazol una o dos veces al día; ivermectina 1 % una vez al día; ácido azelaico 15 % dos veces al día, más eficaz que el metronidazol pero con más irritación. Sistémico: doxiciclina 40 mg de liberación modificada por 4-8 semanas.",
+   "fuente": "PPT Acné y rosácea (sem. 14), pág. 25",
    "estilo": "p2"
   },
   {
