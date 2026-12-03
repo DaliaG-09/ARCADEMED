@@ -527,6 +527,501 @@
    "correcta": 0,
    "explicacion": "Úlcera péptica: los dos factores principales son H. pylori y AINE. Se erradica H. pylori, se suspende el AINE (o se protege con IBP) y se confirma la erradicación con test de aliento o antígeno fecal sin IBP previo.",
    "fuente": "PPT Enfermedad úlcero péptica (sem. 12)"
+  },
+  {
+   "id": "e-nf-nta",
+   "area": "nefro",
+   "tema": "Injuria renal aguda",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 67 años hospitalizado por sepsis de foco urinario, que estuvo 10 horas hipotenso antes de recibir vasopresores. Al tercer día su creatinina sube de 0.9 a 3.2 mg/dL pese a estar ya normotenso y bien hidratado. Orina: cilindros granulosos pardos (\"barro\"), sodio urinario 52 mEq/L y FeNa 3.1 %. Ecografía con riñones de tamaño normal sin hidronefrosis. ¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    {
+     "t": "IRA renal por necrosis tubular aguda isquémica",
+     "por": "FeNa >2 %, Na urinario >40 y cilindros granulosos pardos tras hipoperfusión prolongada."
+    },
+    {
+     "t": "IRA prerrenal por hipovolemia persistente, que corregirá con más volumen",
+     "por": "En la prerrenal la FeNa es <1 % y el Na urinario <20."
+    },
+    {
+     "t": "IRA postrenal por obstrucción del tracto urinario inferior",
+     "por": "La ecografía no muestra hidronefrosis."
+    },
+    {
+     "t": "Glomerulonefritis rápidamente progresiva por vasculitis asociada a ANCA",
+     "por": "No hay hematuria dismórfica ni cilindros hemáticos."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Prerrenal: FeNa <1 %, Na urinario <20, sedimento normal o cilindros hialinos. NTA: FeNa >2 %, Na urinario >40, cilindros granulosos pardos (\"barro\"). La NTA isquémica sigue a una hipoperfusión que no se corrigió a tiempo.",
+   "fuente": "PPT Injuria renal aguda (sem. 9)"
+  },
+  {
+   "id": "e-nf-siadh",
+   "area": "nefro",
+   "tema": "Sodio",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 64 años, fumador, en estudio por una masa pulmonar central. Consulta por náuseas y somnolencia leve. Está euvolémico: sin edemas, sin signos de deshidratación, PA 128/80 sin ortostatismo. Na⁺ 121 mEq/L, osmolaridad plasmática 252 mOsm/kg, osmolaridad urinaria 480 mOsm/kg, Na urinario 58 mEq/L. Función tiroidea y cortisol normales. ¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    {
+     "t": "Hiponatremia hipotónica euvolémica por SIADH (secreción inadecuada de ADH)",
+     "por": "Osmolaridad baja, orina concentrada, Na urinario alto, euvolemia y tiroides y suprarrenal normales."
+    },
+    {
+     "t": "Hiponatremia hipovolémica por pérdidas extrarrenales, con avidez renal de sodio",
+     "por": "Tendría Na urinario <20 y signos de deshidratación."
+    },
+    {
+     "t": "Pseudohiponatremia por hiperlipidemia o hiperproteinemia, con osmolaridad normal",
+     "por": "La osmolaridad plasmática está baja: es una hiponatremia verdadera."
+    },
+    {
+     "t": "Polidipsia primaria con orina máximamente diluida",
+     "por": "En la polidipsia la osmolaridad urinaria es <100 mOsm/kg."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "SIADH: hiponatremia hipotónica euvolémica con orina inapropiadamente concentrada (>100 mOsm/kg) y Na urinario >30, sin hipotiroidismo ni insuficiencia suprarrenal. Causas: cáncer de pulmón de células pequeñas, fármacos, enfermedad del SNC.",
+   "fuente": "PPT Alteraciones del sodio (sem. 9)"
+  },
+  {
+   "id": "e-nf-hiperk",
+   "area": "nefro",
+   "tema": "Potasio",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 72 años con ERC G4 que toma enalapril y espironolactona. Llega a emergencia por debilidad de miembros inferiores y palpitaciones. K⁺ 7.4 mEq/L confirmado en muestra sin hemólisis. EKG: ondas T picudas, PR alargado y QRS de 130 ms. ¿Cuál es la secuencia inicial de manejo más adecuada?",
+   "opciones": [
+    {
+     "t": "Gluconato de calcio IV, luego insulina con dextrosa y eliminar potasio",
+     "por": "Primero estabilizar la membrana, luego redistribuir y luego eliminar."
+    },
+    {
+     "t": "Resina de intercambio oral como primera medida y control de potasio en 24 horas",
+     "por": "La resina actúa en horas; con cambios en el EKG primero va el calcio."
+    },
+    {
+     "t": "Furosemida IV como única medida, porque la paciente aún orina",
+     "por": "No estabiliza la membrana y en ERC G4 su efecto es limitado."
+    },
+    {
+     "t": "Bicarbonato de sodio IV como tratamiento de primera línea aunque no haya acidosis",
+     "por": "El bicarbonato no es de primera línea sin acidosis."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Hiperpotasemia con cambios en el EKG: 1) gluconato de calcio IV (estabiliza la membrana, no baja el K); 2) insulina + dextrosa y salbutamol (meten K a la célula); 3) eliminar: diuréticos, resinas o hemodiálisis si es refractaria. Suspender IECA y espironolactona.",
+   "fuente": "PPT Alteraciones del potasio (sem. 9)"
+  },
+  {
+   "id": "e-nf-gnpe",
+   "area": "nefro",
+   "tema": "Síndrome nefrítico",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Niño de 8 años traído por orina color \"coca-cola\", edema palpebral matutino y cefalea. Hace 2 semanas tuvo faringitis que no recibió antibiótico. PA 140/95 mmHg. Orina: hematuria con eritrocitos dismórficos, cilindros hemáticos y proteinuria de 0.8 g/24 h. Creatinina 1.1 mg/dL, C3 bajo, C4 normal, ASO elevado. ¿Cuál es el diagnóstico y el pronóstico esperado?",
+   "opciones": [
+    {
+     "t": "GN postestreptocócica; el C3 se normaliza y suele recuperarse",
+     "por": "Latencia de 1-3 semanas, C3 bajo transitorio, ASO alto; buen pronóstico en niños."
+    },
+    {
+     "t": "Nefropatía por IgA; hematuria 1-2 días después de la faringitis con C3 normal",
+     "por": "La IgA aparece a los pocos días y con complemento normal."
+    },
+    {
+     "t": "Nefritis lúpica; requiere biopsia y pulsos de ciclofosfamida de inicio",
+     "por": "Es un niño varón con antecedente faríngeo y C4 normal."
+    },
+    {
+     "t": "Síndrome nefrótico por cambios mínimos; prednisona 2 mg/kg/día",
+     "por": "No tiene proteinuria nefrótica y sí hematuria con cilindros."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "GN postestreptocócica: síndrome nefrítico 1-3 semanas tras faringitis (o 3-6 tras impétigo), C3 bajo que se normaliza en 6-8 semanas, ASO alto. Tratamiento de soporte: restricción de sal, diurético y antihipertensivo.",
+   "fuente": "PPT Síndrome nefrítico (sem. 10)"
+  },
+  {
+   "id": "e-nf-litcomp",
+   "area": "nefro",
+   "tema": "Litiasis y uropatía obstructiva",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 41 años con cólicos renales a repetición. Expulsó un cálculo que el laboratorio describe como cristales en \"tapa de ataúd\". Tiene infecciones urinarias recurrentes por Proteus mirabilis y el pH urinario es 8.0. La TC muestra un cálculo coraliforme en el riñón derecho. ¿De qué tipo de cálculo se trata?",
+   "opciones": [
+    {
+     "t": "Estruvita (fosfato amónico magnésico)",
+     "por": "Proteus (ureasa) alcaliniza la orina; cristales en tapa de ataúd y cálculos coraliformes."
+    },
+    {
+     "t": "Oxalato de calcio, el más frecuente, asociado a hipercalciuria",
+     "por": "El oxalato de calcio da cristales en sobre o pesa; no depende de infección."
+    },
+    {
+     "t": "Ácido úrico, radiolúcido, que se forma con pH urinario ácido",
+     "por": "El ácido úrico precipita con pH ácido (<5.5)."
+    },
+    {
+     "t": "Cistina, con cristales hexagonales por un defecto hereditario",
+     "por": "La cistina da cristales hexagonales."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Estruvita: infección por gérmenes productores de ureasa (Proteus, Klebsiella), pH urinario alcalino, cálculos coraliformes; tratamiento: retirar todo el cálculo y erradicar la infección.",
+   "fuente": "PPT Litiasis y uropatía obstructiva (sem. 11)"
+  },
+  {
+   "id": "e-nf-pielo",
+   "area": "nefro",
+   "tema": "Infección del tracto urinario",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 32 años, sin comorbilidades ni gestación, con fiebre de 39 °C, escalofríos, dolor lumbar derecho, náuseas y disuria de 2 días. Puño-percusión derecha positiva. PA 115/75, FC 104, tolera la vía oral y está lúcida. Orina con piuria y nitritos positivos; creatinina normal. Ecografía sin obstrucción. ¿Cuál es el manejo más adecuado?",
+   "opciones": [
+    {
+     "t": "Pielonefritis no complicada; urocultivo y antibiótico oral ambulatorio",
+     "por": "Sin sepsis grave, tolera vía oral y sin obstrucción: manejo ambulatorio."
+    },
+    {
+     "t": "Cistitis aguda no complicada; nitrofurantoína por 5 días sin urocultivo",
+     "por": "La fiebre y el dolor lumbar indican pielonefritis; la nitrofurantoína no llega al riñón."
+    },
+    {
+     "t": "Pielonefritis complicada; hospitalización y carbapenémico de inicio",
+     "por": "No tiene criterios de complicada ni de gravedad."
+    },
+    {
+     "t": "Bacteriuria asintomática; no requiere tratamiento antibiótico",
+     "por": "Tiene síntomas: no es bacteriuria asintomática."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Pielonefritis aguda no complicada: fiebre, dolor lumbar, puño-percusión positiva. Se pide urocultivo y se trata 7-14 días; ambulatorio si no hay sepsis, tolera la vía oral y no hay obstrucción.",
+   "fuente": "PPT Infección del tracto urinario (sem. 11)"
+  },
+  {
+   "id": "e-nf-anemia",
+   "area": "nefro",
+   "tema": "Enfermedad renal crónica",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 58 años con ERC G4 por nefropatía diabética, con fatiga progresiva. Hb 8.6 g/dL, VCM 88 fL, ferritina 450 ng/mL, saturación de transferrina 28 %, reticulocitos bajos. No hay sangrado digestivo y la vitamina B12 y el folato son normales. ¿Cuál es el mecanismo principal y el tratamiento indicado?",
+   "opciones": [
+    {
+     "t": "Déficit de eritropoyetina; eritropoyetina con meta de Hb 10-11.5",
+     "por": "Anemia normocítica con hierro suficiente en ERC avanzada."
+    },
+    {
+     "t": "Déficit de hierro; sulfato ferroso oral como único tratamiento",
+     "por": "Ferritina 450 y saturación 28 % indican depósitos suficientes."
+    },
+    {
+     "t": "Hemólisis por uremia; transfusiones periódicas hasta Hb normal",
+     "por": "Reticulocitos bajos; no es hemolítica y no se busca Hb normal."
+    },
+    {
+     "t": "Déficit de vitamina B12; cianocobalamina intramuscular",
+     "por": "El VCM es normal y la B12 está normal."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Anemia de la ERC: normocítica normocrómica por déficit de eritropoyetina. Primero asegurar hierro (ferritina >100-200, saturación >20 %); luego eritropoyetina con meta de Hb 10-11.5 g/dL (no normalizar).",
+   "fuente": "PPT Enfermedad renal crónica (sem. 11)"
+  },
+  {
+   "id": "e-nf-lupus",
+   "area": "nefro",
+   "tema": "Glomerulopatías secundarias",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 24 años con LES (lupus eritematoso sistémico) que consulta por edema y orina espumosa. PA 150/95, creatinina 1.6 mg/dL (antes 0.8), proteinuria 3.8 g/24 h, hematuria dismórfica, C3 y C4 bajos, anti-DNA elevado. La biopsia muestra proliferación endocapilar en el 70 % de los glomérulos con depósitos subendoteliales. ¿Qué clase es y cuál es el tratamiento de inducción?",
+   "opciones": [
+    {
+     "t": "Clase IV (difusa); corticoides más micofenolato o ciclofosfamida",
+     "por": "Más del 50 % de glomérulos con proliferación y depósitos subendoteliales."
+    },
+    {
+     "t": "Clase III (focal); solo hidroxicloroquina y control en 6 meses",
+     "por": "La focal afecta menos del 50 %; además se trata con inmunosupresión."
+    },
+    {
+     "t": "Clase V (membranosa); solo IECA sin inmunosupresión",
+     "por": "La membranosa tiene depósitos subepiteliales, no subendoteliales."
+    },
+    {
+     "t": "Clase II (mesangial); no requiere tratamiento específico",
+     "por": "La mesangial no da proliferación endocapilar ni deterioro renal."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Nefritis lúpica (ISN/RPS): I y II mesangial, III focal (<50 %), IV difusa (≥50 %), V membranosa, VI esclerosada. III y IV: inducción con corticoides + micofenolato o ciclofosfamida, más hidroxicloroquina.",
+   "fuente": "PPT Glomerulopatías secundarias (sem. 9)"
+  },
+  {
+   "id": "e-gs-tokio",
+   "area": "gastro",
+   "tema": "Colecistitis, colangitis y coledocolitiasis",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 58 años con dolor en hipocondrio derecho de 96 horas de evolución, fiebre de 38.6 °C y vómitos. Murphy positivo y masa dolorosa palpable en hipocondrio derecho. Leucocitos 19 500/mm³. PA 118/72, creatinina 0.9 mg/dL, INR 1.1, plaquetas 210 000, lúcida. Ecografía: vesícula con pared de 6 mm, cálculos y líquido perivesicular. Según los criterios de Tokio, ¿cómo se clasifica?",
+   "opciones": [
+    {
+     "t": "Grado II (moderada): leucocitos >18 000, masa palpable y >72 horas",
+     "por": "Cumple criterios de moderada sin disfunción orgánica."
+    },
+    {
+     "t": "Colecistitis aguda grado I (leve), porque está hemodinámicamente estable",
+     "por": "Estar estable no la hace leve: tiene criterios de grado II."
+    },
+    {
+     "t": "Colecistitis aguda grado III (grave), por la fiebre y los vómitos",
+     "por": "El grado III exige disfunción orgánica."
+    },
+    {
+     "t": "Colangitis aguda, porque hay fiebre y dolor en hipocondrio derecho",
+     "por": "No tiene ictericia ni dilatación de la vía biliar."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Tokio, colecistitis grado II: leucocitos >18 000, masa palpable en hipocondrio derecho, duración >72 horas o inflamación local marcada (gangrena, absceso, peritonitis biliar). Grado III: disfunción de algún órgano.",
+   "fuente": "PPT Colecistitis, colangitis y coledocolitiasis (sem. 13)"
+  },
+  {
+   "id": "e-gs-cu",
+   "area": "gastro",
+   "tema": "Enfermedad inflamatoria intestinal",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 29 años con colitis ulcerosa conocida que consulta por 9 deposiciones con sangre al día desde hace 5 días. Fiebre de 38.2 °C, FC 106 lpm, Hb 9.8 g/dL, VSG 42 mm/h. Abdomen doloroso sin signos de perforación; la radiografía no muestra dilatación del colon. Según los criterios de Truelove y Witts, ¿cómo se clasifica el brote y qué tratamiento corresponde?",
+   "opciones": [
+    {
+     "t": "Brote grave; hospitalizar con corticoides IV",
+     "por": "≥6 deposiciones con sangre más fiebre, taquicardia, anemia o VSG alta."
+    },
+    {
+     "t": "Brote leve; mesalazina oral de forma ambulatoria",
+     "por": "El leve tiene menos de 4 deposiciones y sin signos sistémicos."
+    },
+    {
+     "t": "Brote moderado; budesonida oral ambulatoria",
+     "por": "Tiene signos sistémicos: es grave."
+    },
+    {
+     "t": "Megacolon tóxico; colectomía de urgencia",
+     "por": "No hay dilatación del colon en la radiografía."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Truelove-Witts grave: ≥6 deposiciones con sangre al día y al menos uno de FC >90, T >37.8 °C, Hb <10.5 g/dL o VSG >30. Manejo: hospitalización, corticoides IV, profilaxis de TVP; rescate con infliximab o ciclosporina si no responde en 3 días.",
+   "fuente": "PPT Enfermedad inflamatoria intestinal (sem. 12)"
+  },
+  {
+   "id": "e-gs-barrett",
+   "area": "gastro",
+   "tema": "ERGE (reflujo gastroesofágico)",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 56 años, obeso, con pirosis de más de 10 años mal controlada. La endoscopía muestra lengüetas de mucosa de color salmón que ascienden 4 cm por encima de la unión gastroesofágica. La biopsia informa metaplasia intestinal con células caliciformes, sin displasia. ¿Cuál es el diagnóstico y la conducta?",
+   "opciones": [
+    {
+     "t": "Esófago de Barrett sin displasia; IBP y vigilancia endoscópica",
+     "por": "Metaplasia intestinal sobre el esófago distal; se vigila por riesgo de adenocarcinoma."
+    },
+    {
+     "t": "Esofagitis grado D de Los Ángeles; cirugía antirreflujo inmediata",
+     "por": "No describe erosiones; describe metaplasia."
+    },
+    {
+     "t": "Adenocarcinoma de esófago; esofagectomía",
+     "por": "No hay displasia ni tumor en la biopsia."
+    },
+    {
+     "t": "Esofagitis eosinofílica; dieta de eliminación y budesonida",
+     "por": "No hay eosinófilos; hay metaplasia intestinal."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Esófago de Barrett: reemplazo del epitelio escamoso por columnar con metaplasia intestinal (células caliciformes). Riesgo de adenocarcinoma. Sin displasia: IBP y endoscopía de vigilancia cada 3-5 años.",
+   "fuente": "PPT Enfermedad por reflujo gastroesofágico (sem. 12)"
+  },
+  {
+   "id": "e-gs-aca-tx",
+   "area": "gastro",
+   "tema": "Acalasia (trastornos motores del esófago)",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 38 años con disfagia para sólidos y líquidos de 2 años, regurgitación y pérdida de 9 kg. El esofagograma muestra dilatación con imagen en \"pico de pájaro\". La manometría de alta resolución muestra contracciones prematuras espásticas en el 30 % de las degluciones con relajación incompleta del EEI. ¿Qué tipo es y qué tratamiento tiene mejor resultado?",
+   "opciones": [
+    {
+     "t": "Acalasia tipo III; miotomía endoscópica peroral (POEM)",
+     "por": "El tipo III responde peor a la dilatación; la POEM alcanza la zona espástica."
+    },
+    {
+     "t": "Acalasia tipo I; dilatación neumática como única opción",
+     "por": "El tipo I no tiene contracciones espásticas."
+    },
+    {
+     "t": "Acalasia tipo II; toxina botulínica como tratamiento definitivo",
+     "por": "El tipo II tiene panpresurización y la toxina es temporal."
+    },
+    {
+     "t": "Espasmo esofágico distal; nifedipino de por vida",
+     "por": "Hay relajación incompleta del EEI: es acalasia."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Chicago: I sin presurización, II panpresurización (mejor respuesta), III espástica (peor respuesta; POEM preferida por miotomía más larga).",
+   "fuente": "PPT Trastornos motores del esófago (sem. 12)"
+  },
+  {
+   "id": "e-dm-impetigo-tx",
+   "area": "derma",
+   "tema": "Enfermedades bacterianas de la piel",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Niña de 4 años con lesiones en la cara y antebrazos de 6 días: comenzaron como vesículas que se rompieron y dejaron costras amarillo miel. Ahora tiene más de 10 lesiones en distintas zonas, sin fiebre. Su hermano tiene lesiones parecidas. ¿Cuál es el tratamiento más adecuado?",
+   "opciones": [
+    {
+     "t": "Antibiótico oral antiestafilocócico (cefalexina) por 7 días",
+     "por": "Impétigo extenso (muchas lesiones o varias zonas): tratamiento sistémico."
+    },
+    {
+     "t": "Mupirocina tópica sola, porque el impétigo nunca requiere antibiótico oral",
+     "por": "El tópico solo sirve en formas localizadas con pocas lesiones."
+    },
+    {
+     "t": "Corticoide tópico de alta potencia para disminuir la inflamación",
+     "por": "Empeora la infección."
+    },
+    {
+     "t": "Aciclovir oral porque las lesiones empezaron como vesículas",
+     "por": "Las costras melicéricas son bacterianas, no herpéticas."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Impétigo (S. aureus y S. pyogenes): localizado, mupirocina o ácido fusídico tópico; extenso o con contactos afectados, antibiótico oral (cefalexina, dicloxacilina, amoxicilina-clavulánico).",
+   "fuente": "PPT Enfermedades bacterianas de la piel (sem. 14)"
+  },
+  {
+   "id": "e-dm-dca",
+   "area": "derma",
+   "tema": "Dermatitis",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 35 años, peluquera, con placas eritematosas, vesiculosas y muy pruriginosas en el dorso de las manos y los antebrazos, de 3 semanas, que se extienden más allá de las zonas de contacto con los tintes. Las lesiones aparecieron 48 horas después de empezar a usar una nueva marca de tinte. ¿Cuál es el diagnóstico más probable y el estudio que lo confirma?",
+   "opciones": [
+    {
+     "t": "Dermatitis de contacto alérgica; prueba del parche",
+     "por": "Reacción tipo IV, retardada, con prurito y extensión más allá del contacto."
+    },
+    {
+     "t": "Dermatitis de contacto irritativa; biopsia cutánea",
+     "por": "La irritativa da ardor, se limita a la zona de contacto y no necesita sensibilización."
+    },
+    {
+     "t": "Dermatitis atópica del adulto; IgE sérica total",
+     "por": "No hay antecedente atópico y hay un desencadenante claro."
+    },
+    {
+     "t": "Urticaria de contacto; prueba de provocación oral",
+     "por": "La urticaria da habones en minutos, no vesículas a las 48 horas."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "DC alérgica: hipersensibilidad tipo IV, aparece 24-72 h después, muy pruriginosa, puede extenderse; se confirma con prueba del parche. DC irritativa: daño directo, ardor, limitada al contacto, más frecuente.",
+   "fuente": "PPT Dermatitis (sem. 14)"
+  },
+  {
+   "id": "e-dm-ros-tx2",
+   "area": "derma",
+   "tema": "Acné y rosácea",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 48 años con eritema facial persistente que empeora con el alcohol, el calor y las comidas picantes. Tiene pápulas y pústulas en mejillas y nariz, telangiectasias y sin comedones. Ya usó metronidazol tópico por 8 semanas con poca mejoría y las lesiones son numerosas. ¿Cuál es el siguiente paso más adecuado?",
+   "opciones": [
+    {
+     "t": "Doxiciclina 40 mg de liberación modificada, con un tópico",
+     "por": "Rosácea papulopustulosa moderada a grave que no responde al tópico."
+    },
+    {
+     "t": "Isotretinoína oral a dosis plenas como primera opción en todos los casos",
+     "por": "Se reserva para casos refractarios; no es el siguiente paso habitual."
+    },
+    {
+     "t": "Corticoide tópico de alta potencia para controlar el eritema",
+     "por": "Los corticoides empeoran y pueden inducir rosácea."
+    },
+    {
+     "t": "Peróxido de benzoilo al 10 % porque es acné vulgar",
+     "por": "No tiene comedones: es rosácea, no acné."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Rosácea papulopustulosa: tópicos (metronidazol, ivermectina 1 %, ácido azelaico); si es moderada a grave o no responde, doxiciclina 40 mg de liberación modificada. Evitar desencadenantes y corticoides tópicos.",
+   "fuente": "PPT Acné y rosácea (sem. 14)"
   }
  ]
 }

@@ -3254,7 +3254,11 @@ function simContinua(){
 // el caso de gases, un cálculo de sodio con Adrogué-Madias, un caso clínico y una pregunta directa ("Desarrolle los criterios...").
 const SIM_FINAL = [['neumo', 2], ['cardio', 3], ['nefro', 2], ['gastro', 2], ['derma', 2]];
 function simFinal(){
-  const {pick} = simPicker(), out = [], pts = {}, om = [];
+  const {pick: pick0} = simPicker(), out = [], pts = {}, om = [];
+  // Las preguntas reales del Parcial 2 son solo de referencia: como mucho 1 por simulacro y en 3 de cada 10.
+  // El resto son preguntas nuevas con la misma estructura, porque el final traerá preguntas distintas.
+  let realOk = Math.random() < 0.3;
+  const pick = (f, t) => { const q = pick0(x => (!x.parcial2 || realOk) && f(x), t); if(q && q.parcial2) realOk = false; return q; };
   // caso escrito: cualquier curso (en el Parcial 2 fue de Nefro: estadio de IRA, anti-MBG, nefrótico); directa: otro curso distinto de Nefro
   const otras = shuffle(['neumo', 'cardio', 'gastro', 'derma']), wr = {nefro: ['gas', 'calculo']}, casoA = Math.random() < 0.25 ? 'nefro' : otras[0];
   if(casoA === 'nefro') wr.nefro.push('caso'); else wr[casoA] = ['caso'];
@@ -3273,7 +3277,7 @@ function simFinal(){
     const QM = new Map(allQ().map(q => [q.id, q])), nt = q => !blk.some(id => QM.get(id).tema === q.tema);   // no repetir tema dentro del curso
     if(area === 'cardio'){ const ek = pick(q => q.ekgx); if(ek){ blk.push(ek.id); om.push(ek.id); nReb = 1; } }
     for(let r = 0; r < nReb; r++){ const p2 = pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q)) || pick(q => q.area === area && !isRC(q) && REB(q)); if(p2){ blk.push(p2.id); om.push(p2.id); } }
-    // Nefro, Gastro y Derma: la segunda de marcar también sale del estilo Parcial 2 (preguntas reales o reescritas) en 6 de cada 10 simulacros
+    // Nefro, Gastro y Derma: la segunda de marcar también sale del estilo Parcial 2 (preguntas nuevas con esa estructura) en 6 de cada 10 simulacros
     if(P2_AREAS.test(area) && blk.filter(id => om.includes(id)).length < nOM && Math.random() < 0.6){ const p2 = pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q) && nt(q)); if(p2){ blk.push(p2.id); om.push(p2.id); } }
     const c = blk.filter(id => om.includes(id)).length < nOM && Math.random() < 0.4 ? (pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'concepto' && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && !REB(q) && P2F(q) && nt(q))) : null; if(c){ blk.push(c.id); om.push(c.id); }
     while(blk.filter(id => om.includes(id)).length < nOM){ const q = pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'caso' && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && P2F(q)) || pick(q => q.area === area && !isRC(q)); if(!q) break; blk.push(q.id); om.push(q.id); }
