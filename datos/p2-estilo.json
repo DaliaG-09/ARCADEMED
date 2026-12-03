@@ -1,0 +1,532 @@
+{
+ "preguntas": [
+  {
+   "id": "e-dm-tinea",
+   "area": "derma",
+   "tema": "Micosis en dermatología",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Niño de 6 años, traído por su madre por una placa alopécica redondeada de 3 cm en la región occipital, de 5 semanas de evolución, con descamación fina grisácea y pelos cortados a pocos milímetros de la piel. Su gato tiene lesiones similares. No hay pústulas ni dolor. Con la lámpara de Wood se observa fluorescencia verde brillante. Se envían pelos para examen directo con KOH. ¿Cuál es la conducta terapéutica más adecuada?",
+   "opciones": [
+    {
+     "t": "Antifúngico oral (griseofulvina o terbinafina) por varias semanas, además de tratar a la mascota",
+     "por": "La tiña de cuero cabelludo necesita tratamiento sistémico: el tópico no llega al folículo."
+    },
+    {
+     "t": "Antifúngico tópico (clotrimazol) por 2 semanas como único tratamiento, ya que la placa es única",
+     "por": "El tópico solo no penetra el folículo piloso en la tiña capitis."
+    },
+    {
+     "t": "Corticoide tópico de alta potencia, porque la placa alopécica sin pústulas sugiere alopecia areata",
+     "por": "La descamación, los pelos cortados y la fluorescencia orientan a tiña, no a alopecia areata."
+    },
+    {
+     "t": "Observación, ya que la tiña microspórica en niños involuciona sola antes de la pubertad sin dejar secuelas",
+     "por": "Aunque puede involucionar, se trata para evitar contagio y cronicidad."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Tiña capitis microspórica (Microsporum canis, contagio por gatos y perros): placa única grande, pelos cortados al mismo nivel, fluorescencia verde con Wood. Tratamiento sistémico: griseofulvina (de elección en niños) o terbinafina.",
+   "fuente": "PPT Micosis en dermatología (sem. 15); PPT Métodos diagnósticos en dermatología (sem. 14)"
+  },
+  {
+   "id": "e-dm-pv",
+   "area": "derma",
+   "tema": "Micosis en dermatología",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 23 años, nadador, consulta en verano por manchas en el tronco y la espalda de 4 meses. Al examen: máculas hipopigmentadas y otras café claro, de bordes netos, que confluyen, con descamación fina que se hace evidente al rascar con la uña (signo de la uñada). Refiere prurito leve. El examen directo con KOH muestra hifas cortas y levaduras agrupadas. ¿Cuál es el diagnóstico y el agente causal?",
+   "opciones": [
+    {
+     "t": "Pitiriasis versicolor por Malassezia",
+     "por": "Hifas cortas y levaduras en racimo (imagen de \"espaguetis con albóndigas\") con descamación al rascar."
+    },
+    {
+     "t": "Vitíligo, por destrucción autoinmune de melanocitos sin agente infeccioso",
+     "por": "El vitíligo es acrómico, sin descamación y con KOH negativo."
+    },
+    {
+     "t": "Pitiriasis alba, por dermatitis atópica leve en zonas fotoexpuestas",
+     "por": "No tendría hifas ni levaduras en el KOH."
+    },
+    {
+     "t": "Tiña corporis por Trichophyton rubrum con placas anulares de borde activo",
+     "por": "La tiña corporal da placas anulares con borde activo, no máculas confluentes."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Pitiriasis versicolor (Malassezia furfur/globosa): máculas hipo o hipercrómicas con descamación fina (signo de la uñada), KOH con hifas cortas y esporas. Tratamiento tópico (ketoconazol, sulfuro de selenio) u oral si es extensa.",
+   "fuente": "PPT Micosis en dermatología (sem. 15)"
+  },
+  {
+   "id": "e-dm-escab",
+   "area": "derma",
+   "tema": "Enfermedades parasitarias de la piel",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 34 años, cuidadora en un asilo, con prurito generalizado de 3 semanas que empeora en la noche y no le deja dormir. Su esposo y su hija tienen la misma molestia. Al examen: pápulas excoriadas y trayectos lineales grisáceos en los espacios interdigitales de las manos, cara anterior de muñecas, areolas y cintura, con respeto de la cara. ¿Cuál es el manejo más adecuado?",
+   "opciones": [
+    {
+     "t": "Permetrina 5 % a ella y a todos los convivientes a la vez; repetir en 7 días",
+     "por": "Escabiosis: se trata a todos los contactos al mismo tiempo y se repite la aplicación."
+    },
+    {
+     "t": "Permetrina solo a la paciente, porque los familiares no tienen surcos visibles aún",
+     "por": "Los convivientes se tratan aunque no tengan lesiones, para evitar reinfestación."
+    },
+    {
+     "t": "Corticoide tópico de mediana potencia en las zonas de prurito por 2 semanas",
+     "por": "Alivia el prurito pero no elimina el ácaro."
+    },
+    {
+     "t": "Antihistamínico oral y control en un mes, porque es una dermatitis de contacto laboral",
+     "por": "El surco y el prurito nocturno familiar orientan a escabiosis."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Escabiosis (Sarcoptes scabiei): prurito nocturno, surcos en interdigitales, muñecas, areolas y genitales; varios convivientes afectados. Permetrina 5 % o ivermectina oral, a todos los contactos, repetir a los 7-14 días.",
+   "fuente": "PPT Enfermedades parasitarias de la piel (sem. 15)"
+  },
+  {
+   "id": "e-dm-leish",
+   "area": "derma",
+   "tema": "Enfermedades parasitarias de la piel",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 28 años, agricultor que trabajó 4 meses en una zona de selva alta, consulta por una úlcera en la pierna de 2 meses. La lesión empezó como una pápula que creció y se ulceró; ahora mide 3 cm, es redondeada, indolora, de bordes elevados y fondo granuloso limpio. No respondió a dicloxacilina. ¿Qué diagnóstico se debe sospechar y qué estudio lo confirma?",
+   "opciones": [
+    {
+     "t": "Leishmaniasis cutánea; frotis del borde buscando amastigotes",
+     "por": "Úlcera indolora de bordes elevados en paciente de zona endémica de selva."
+    },
+    {
+     "t": "Ectima por estreptococo; cultivo de la secreción de la úlcera",
+     "por": "El ectima es doloroso y con costra; respondería a antibióticos."
+    },
+    {
+     "t": "Úlcera venosa; ecografía Doppler venosa de la pierna",
+     "por": "No hay insuficiencia venosa y el contexto es de zona endémica."
+    },
+    {
+     "t": "Esporotricosis; cultivo micológico de la secreción",
+     "por": "La esporotricosis da nódulos en cadena linfática tras un pinchazo."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Leishmaniasis cutánea andina o selvática: pápula que se ulcera, úlcera indolora de bordes indurados y fondo limpio. Diagnóstico: frotis del borde (amastigotes), cultivo, PCR o intradermorreacción de Montenegro. Tratamiento: antimoniales pentavalentes.",
+   "fuente": "PPT Enfermedades parasitarias de la piel (sem. 15)"
+  },
+  {
+   "id": "e-dm-zoster",
+   "area": "derma",
+   "tema": "Enfermedades virales de la piel",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 72 años, diabética, consulta por dolor urente en el hemitórax derecho desde hace 4 días; hace 36 horas aparecieron vesículas agrupadas sobre base eritematosa que siguen una banda en el dermatoma T6, sin pasar la línea media. No hay compromiso ocular. Está lúcida y sin fiebre. ¿Cuál es la conducta más adecuada?",
+   "opciones": [
+    {
+     "t": "Aciclovir oral 800 mg 5 veces al día (o valaciclovir) por 7 días, más analgesia",
+     "por": "Herpes zóster en mayor de 50 años y dentro de las 72 horas: antiviral oral."
+    },
+    {
+     "t": "Solo analgésicos, porque el antiviral ya no sirve pasadas las 24 horas de las vesículas",
+     "por": "La ventana es de 72 horas desde las vesículas."
+    },
+    {
+     "t": "Corticoide oral como monoterapia para prevenir la neuralgia postherpética",
+     "por": "El corticoide solo no se usa; el antiviral es la base."
+    },
+    {
+     "t": "Aciclovir tópico en crema 5 veces al día como tratamiento suficiente",
+     "por": "El tópico no sirve en el zóster."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Herpes zóster: dolor prodrómico y vesículas agrupadas en un dermatoma, sin cruzar la línea media. Antiviral oral dentro de las 72 horas, sobre todo en mayores de 50 años, inmunosuprimidos o zóster oftálmico.",
+   "fuente": "PPT Enfermedades virales de la piel (sem. 15)"
+  },
+  {
+   "id": "e-dm-pv-pemf",
+   "area": "derma",
+   "tema": "Enfermedades ampollares",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 52 años con erosiones dolorosas en la mucosa oral desde hace 2 meses, que le dificultan comer. Hace 3 semanas aparecieron ampollas flácidas en el tronco y el cuero cabelludo que se rompen con facilidad y dejan erosiones extensas. Al frotar la piel sana cercana se desprende la epidermis. ¿Qué hallazgos confirman el diagnóstico más probable?",
+   "opciones": [
+    {
+     "t": "Ampolla intraepidérmica suprabasal con acantólisis e IFD con IgG intercelular en red",
+     "por": "Pénfigo vulgar: anticuerpos contra desmogleína 3 (y 1), Nikolsky positivo, mucosas afectadas."
+    },
+    {
+     "t": "Ampolla subepidérmica con eosinófilos e IFD con IgG y C3 lineales en la membrana basal",
+     "por": "Es el patrón del penfigoide, que da ampollas tensas sin mucosas."
+    },
+    {
+     "t": "IgA granular en las papilas dérmicas con microabscesos de neutrófilos",
+     "por": "Es la dermatitis herpetiforme, asociada a celiaquía."
+    },
+    {
+     "t": "Ampolla subcórnea con anticuerpos solo contra desmogleína 1, sin afectación de mucosas",
+     "por": "Es el pénfigo foliáceo, que respeta las mucosas."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Pénfigo vulgar: erosiones orales primero, ampollas flácidas, Nikolsky positivo. Histología: ampolla suprabasal con acantólisis; IFD intercelular \"en red\" de IgG. Tratamiento: corticoides sistémicos y rituximab.",
+   "fuente": "PPT Enfermedades ampollares (sem. 15)"
+  },
+  {
+   "id": "e-dm-erisip",
+   "area": "derma",
+   "tema": "Enfermedades bacterianas de la piel",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 63 años, obesa, con insuficiencia venosa y tiña interdigital, inicia bruscamente fiebre de 39 °C y escalofríos. A las 12 horas aparece en la pierna derecha una placa roja, brillante, caliente y dolorosa, sobreelevada y de bordes netos que se distinguen bien de la piel sana. No hay crepitación ni ampollas hemorrágicas. ¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    {
+     "t": "Erisipela por Streptococcus pyogenes",
+     "por": "Placa sobreelevada de bordes bien definidos: compromiso de dermis superficial y linfáticos."
+    },
+    {
+     "t": "Celulitis por S. aureus, con bordes difusos que no se distinguen de la piel sana",
+     "por": "La celulitis tiene bordes mal definidos; aquí son netos."
+    },
+    {
+     "t": "Fascitis necrotizante, que requiere desbridamiento quirúrgico urgente",
+     "por": "No hay dolor desproporcionado, crepitación ni ampollas hemorrágicas."
+    },
+    {
+     "t": "Trombosis venosa profunda con dermatitis por estasis",
+     "por": "No explica la fiebre alta con placa de bordes netos."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Erisipela: dermis superficial y linfáticos, estreptococo betahemolítico grupo A, bordes netos y elevados. Celulitis: dermis profunda e hipodermis, bordes difusos. Puerta de entrada frecuente: tiña interdigital. Tratamiento: penicilina.",
+   "fuente": "PPT Enfermedades bacterianas de la piel (sem. 14)"
+  },
+  {
+   "id": "e-dm-da",
+   "area": "derma",
+   "tema": "Dermatitis",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Niño de 5 años con prurito intenso desde los 4 meses de vida que lo despierta en la noche. Al examen: piel seca, placas eritematosas con liquenificación en pliegues de codos y huecos poplíteos. Tiene rinitis alérgica y su madre tiene asma. IgE total elevada. Según los criterios de la Academia Americana de Dermatología (AAD), ¿cuál de los siguientes enunciados es correcto?",
+   "opciones": [
+    {
+     "t": "Son esenciales el prurito y el eccema típico, crónico o recidivante",
+     "por": "Son las características esenciales (deben estar presentes)."
+    },
+    {
+     "t": "La IgE elevada es un criterio esencial sin el cual no se puede diagnosticar dermatitis atópica",
+     "por": "La IgE es una característica importante o asociada, no esencial."
+    },
+    {
+     "t": "La liquenificación en flexuras solo se acepta como criterio en adultos, no en niños",
+     "por": "La afectación flexural es típica desde la infancia."
+    },
+    {
+     "t": "El antecedente familiar de asma es suficiente por sí solo para el diagnóstico",
+     "por": "Es una característica importante, no suficiente sola."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Criterios AAD de dermatitis atópica. Esenciales: prurito y eccema con morfología y distribución típicas, crónico o recidivante. Importantes: inicio temprano, atopia (IgE, antecedente personal o familiar), xerosis. Asociadas: queratosis pilar, palidez facial, etc.",
+   "fuente": "PPT Dermatitis (sem. 14)"
+  },
+  {
+   "id": "e-dm-vitil",
+   "area": "derma",
+   "tema": "Discromías de la piel",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 26 años con manchas blancas de 1 año en el dorso de las manos, codos y región perioral, simétricas, de bordes netos, sin descamación ni pérdida de sensibilidad. Hace un mes apareció una mancha nueva sobre una cicatriz de una quemadura (fenómeno de Koebner). Tiene tiroiditis de Hashimoto. Con la lámpara de Wood las manchas se ven blanco tiza brillante. ¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    {
+     "t": "Vitíligo",
+     "por": "Máculas acrómicas simétricas, Koebner, autoinmunidad tiroidea y realce blanco tiza con Wood."
+    },
+    {
+     "t": "Pitiriasis versicolor en su variante hipocrómica, por Malassezia",
+     "por": "Tendría descamación fina y KOH positivo; no da Koebner."
+    },
+    {
+     "t": "Lepra tuberculoide con máculas hipocrómicas",
+     "por": "Las máculas de lepra tienen pérdida de sensibilidad."
+    },
+    {
+     "t": "Hipomelanosis guttata idiopática por fotoenvejecimiento",
+     "por": "Son máculas pequeñas en piernas de adultos mayores."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Vitíligo: destrucción autoinmune de melanocitos; máculas acrómicas simétricas, fenómeno de Koebner, asociación con tiroiditis autoinmune; con Wood se ven blanco tiza.",
+   "fuente": "PPT Discromías de la piel (sem. 14)"
+  },
+  {
+   "id": "e-dm-ucronica",
+   "area": "derma",
+   "tema": "Urticaria aguda y crónica",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 38 años con habones pruriginosos casi diarios desde hace 4 meses, que duran menos de 24 horas y desaparecen sin dejar marca, sin desencadenante claro. Toma cetirizina 10 mg al día desde hace 3 semanas sin mejoría. No tiene angioedema ni signos de anafilaxia. Según el algoritmo de tratamiento, ¿cuál es el siguiente paso?",
+   "opciones": [
+    {
+     "t": "Aumentar el antihistamínico H1 de segunda generación hasta 4 veces la dosis",
+     "por": "Segundo paso en la urticaria crónica: subir hasta cuádruple dosis."
+    },
+    {
+     "t": "Agregar prednisona oral de mantenimiento por 3 meses",
+     "por": "El corticoide solo se usa en pautas cortas por exacerbaciones."
+    },
+    {
+     "t": "Iniciar omalizumab de inmediato, sin pasar por la dosis alta de antihistamínico",
+     "por": "El omalizumab es el paso siguiente si falla la dosis cuádruple."
+    },
+    {
+     "t": "Cambiar a un antihistamínico de primera generación como dexclorfeniramina",
+     "por": "No es el escalón recomendado: más sedación, no más eficacia."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Urticaria crónica (más de 6 semanas): 1) antihistamínico H1 de segunda generación a dosis estándar; 2) subir hasta 4 veces; 3) omalizumab; 4) ciclosporina. Corticoide solo en pautas cortas.",
+   "fuente": "PPT Urticaria aguda y crónica (sem. 14)"
+  },
+  {
+   "id": "e-gs-pbe",
+   "area": "gastro",
+   "tema": "Cirrosis hepática",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 57 años con cirrosis por alcohol y ascitis, que ingresa por fiebre de 38.3 °C, dolor abdominal difuso y somnolencia leve. Se realiza paracentesis diagnóstica: líquido turbio, 480 polimorfonucleares/mm³, proteínas 0.9 g/dL; el Gram no muestra gérmenes y el cultivo está pendiente. ¿Cuál es el diagnóstico y la conducta inicial más adecuada?",
+   "opciones": [
+    {
+     "t": "Peritonitis bacteriana espontánea; cefotaxima o ceftriaxona IV más albúmina",
+     "por": "PMN ≥250/mm³ en cirrótico con ascitis: PBE; se trata sin esperar el cultivo."
+    },
+    {
+     "t": "Ascitis neutrocítica sin infección; esperar el cultivo antes de dar antibiótico",
+     "por": "Con PMN ≥250 se inicia antibiótico de inmediato."
+    },
+    {
+     "t": "Peritonitis secundaria por perforación; laparotomía de urgencia",
+     "por": "Faltan datos de perforación (proteínas >1 g/dL, glucosa baja, varios gérmenes)."
+    },
+    {
+     "t": "Encefalopatía hepática; lactulosa y rifaximina como único tratamiento",
+     "por": "La fiebre, el dolor y los PMN indican infección del líquido."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "PBE: PMN ≥250/mm³ en el líquido ascítico. Tratamiento empírico con cefalosporina de 3.ª generación y albúmina (1.5 g/kg el día 1 y 1 g/kg el día 3) para prevenir síndrome hepatorrenal.",
+   "fuente": "PPT Cirrosis hepática (sem. 13)"
+  },
+  {
+   "id": "e-gs-cdif",
+   "area": "gastro",
+   "tema": "Diarrea aguda y crónica",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 74 años hospitalizada por neumonía, tratada con ceftriaxona y clindamicina. Al sexto día presenta 8 deposiciones acuosas al día, fiebre de 38.4 °C, dolor abdominal difuso y leucocitos de 19 000/mm³; la creatinina subió de 0.9 a 1.6 mg/dL. ¿Cuál es el diagnóstico más probable y el tratamiento de elección?",
+   "opciones": [
+    {
+     "t": "Colitis por Clostridioides difficile grave; vancomicina oral (o fidaxomicina)",
+     "por": "Leucocitos >15 000 o creatinina >1.5 = grave; vancomicina oral."
+    },
+    {
+     "t": "Diarrea osmótica por los antibióticos; suspenderlos y observar sin tratamiento",
+     "por": "La fiebre y la leucocitosis indican infección por C. difficile."
+    },
+    {
+     "t": "Gastroenteritis por Salmonella; ciprofloxacino oral por 5 días",
+     "por": "El antecedente de antibióticos en hospitalizada orienta a C. difficile."
+    },
+    {
+     "t": "Colitis por C. difficile leve; metronidazol oral como primera elección en casos graves",
+     "por": "En la forma grave el metronidazol no es de elección."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Factores: edad, hospitalización, antibióticos (clindamicina, cefalosporinas, quinolonas). Grave: leucocitos >15 000 o creatinina >1.5 mg/dL. Tratamiento: vancomicina oral 125 mg cada 6 h o fidaxomicina; suspender el antibiótico desencadenante si es posible.",
+   "fuente": "PPT Diarrea aguda y crónica (sem. 13)"
+  },
+  {
+   "id": "e-gs-tbp",
+   "area": "gastro",
+   "tema": "Tuberculosis enteroperitoneal",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 30 años con VIH sin tratamiento, con 2 meses de fiebre vespertina, sudoración nocturna, baja de 8 kg y aumento del perímetro abdominal. Abdomen con ascitis y sensación \"pastosa\" a la palpación. Paracentesis: líquido amarillo citrino, proteínas 4.1 g/dL, GASA 0.8 g/dL, 900 células con 85 % linfocitos. ¿Qué estudio apoya con más rendimiento el diagnóstico más probable?",
+   "opciones": [
+    {
+     "t": "Adenosina deaminasa (ADA) elevada en el líquido ascítico",
+     "por": "Ascitis exudativa linfocítica con GASA <1.1: tuberculosis peritoneal; ADA alto la apoya."
+    },
+    {
+     "t": "Baciloscopía del líquido ascítico, que es positiva en más del 80 % de los casos",
+     "por": "La baciloscopía del líquido tiene muy bajo rendimiento."
+    },
+    {
+     "t": "Gradiente de albúmina mayor de 1.1 g/dL que confirma hipertensión portal",
+     "por": "El GASA es menor de 1.1: no es por hipertensión portal."
+    },
+    {
+     "t": "Recuento de PMN mayor de 250/mm³ diagnóstico de peritonitis bacteriana",
+     "por": "Predominan los linfocitos, no los PMN."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "TB peritoneal: ascitis exudativa (proteínas altas, GASA <1.1) con predominio linfocitario. ADA elevado apoya el diagnóstico; la laparoscopía con biopsia (granulomas caseificantes) lo confirma.",
+   "fuente": "PPT Tuberculosis enteroperitoneal (sem. 13)"
+  },
+  {
+   "id": "e-gs-hbv",
+   "area": "gastro",
+   "tema": "Hepatitis viral aguda y crónica",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Mujer de 31 años, donante de sangre, asintomática y con transaminasas normales. Su perfil serológico: HBsAg negativo, anti-HBc total (IgG) positivo, anti-HBs positivo y HBeAg negativo. Nunca recibió la vacuna. ¿Cómo se interpreta este perfil?",
+   "opciones": [
+    {
+     "t": "Infección pasada por hepatitis B, resuelta, con inmunidad natural",
+     "por": "Anti-HBc IgG + anti-HBs sin HBsAg: infección resuelta."
+    },
+    {
+     "t": "Inmunidad por vacunación, sin contacto previo con el virus",
+     "por": "La vacuna solo da anti-HBs; aquí también hay anti-HBc."
+    },
+    {
+     "t": "Hepatitis B crónica en fase de portador inactivo con baja replicación",
+     "por": "El portador tiene HBsAg positivo."
+    },
+    {
+     "t": "Hepatitis B aguda en periodo de ventana con alta infectividad",
+     "por": "El periodo de ventana tiene IgM anti-HBc positivo y anti-HBs negativo."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "HBsAg: infección actual. Anti-HBc: contacto con el virus (IgM aguda, IgG pasada o crónica). Anti-HBs: inmunidad. Vacunado: solo anti-HBs.",
+   "fuente": "PPT Hepatitis viral aguda y crónica (sem. 12)"
+  },
+  {
+   "id": "e-gs-atlanta",
+   "area": "gastro",
+   "tema": "Pancreatitis aguda y crónica",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 48 años con pancreatitis aguda biliar. Al ingreso tiene PA 100/60 mmHg y creatinina 2.1 mg/dL, que se normalizan a las 30 horas con hidratación. La TC al quinto día muestra una colección peripancreática aguda sin necrosis. Al día 10 está estable. Según la clasificación de Atlanta revisada, ¿cómo se clasifica su pancreatitis?",
+   "opciones": [
+    {
+     "t": "Moderadamente grave: falla transitoria y complicación local",
+     "por": "Falla que revierte antes de 48 h y/o complicaciones locales = moderadamente grave."
+    },
+    {
+     "t": "Leve, porque la falla orgánica revirtió con la hidratación",
+     "por": "La leve no tiene falla orgánica ni complicaciones locales."
+    },
+    {
+     "t": "Grave, porque tuvo falla renal con creatinina mayor de 1.9 mg/dL",
+     "por": "La grave exige falla orgánica persistente (más de 48 horas)."
+    },
+    {
+     "t": "Grave, porque la colección peripancreática siempre define gravedad",
+     "por": "Las complicaciones locales sin falla persistente son de la moderadamente grave."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Atlanta revisada: leve (sin falla ni complicaciones), moderadamente grave (falla transitoria <48 h y/o complicaciones locales o sistémicas), grave (falla orgánica persistente >48 h).",
+   "fuente": "PPT Pancreatitis aguda y crónica (sem. 13)"
+  },
+  {
+   "id": "e-gs-eup",
+   "area": "gastro",
+   "tema": "Enfermedad ulcero péptica",
+   "dif": 3,
+   "estilo": "p2",
+   "enunciado": "Varón de 55 años con dolor epigástrico urente de 3 meses que se alivia con las comidas y lo despierta de madrugada. Toma naproxeno por artrosis. La endoscopía muestra una úlcera duodenal de 1 cm de fondo limpio y la prueba de ureasa en la biopsia es positiva. No es alérgico. ¿Cuál es el manejo más adecuado?",
+   "opciones": [
+    {
+     "t": "Erradicar H. pylori, suspender el AINE y confirmar erradicación",
+     "por": "Úlcera duodenal con H. pylori y AINE: tratar ambos factores."
+    },
+    {
+     "t": "Solo IBP por 8 semanas, porque la úlcera de fondo limpio no requiere erradicación",
+     "por": "Si hay H. pylori siempre se erradica."
+    },
+    {
+     "t": "Cirugía con vagotomía por tratarse de una úlcera duodenal con síntomas nocturnos",
+     "por": "La cirugía se reserva para complicaciones."
+    },
+    {
+     "t": "Mantener el naproxeno y agregar misoprostol como única medida",
+     "por": "Lo ideal es suspender el AINE y erradicar H. pylori."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Úlcera péptica: los dos factores principales son H. pylori y AINE. Se erradica H. pylori, se suspende el AINE (o se protege con IBP) y se confirma la erradicación con test de aliento o antígeno fecal sin IBP previo.",
+   "fuente": "PPT Enfermedad úlcero péptica (sem. 12)"
+  }
+ ]
+}

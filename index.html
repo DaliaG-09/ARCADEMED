@@ -3165,7 +3165,7 @@ function simKind(q){
   const e = q.enunciado || '', rc = isRC(q);
   if(!rc && (q.estilo === 'p2' || q.parcial2)) return SIM_VIV.test(e) ? 'caso' : 'concepto';   // rebuscadas y preguntas del Parcial 2
   if(/ACT\b|Adrogu|por litro|mL\/h/.test(e)) return null;          // cálculo de taller
-  if(/gases/i.test(q.tema || '')) return rc && /pH\s*\d/.test(e) && /^x-gas-/.test(q.id) ? 'gas' : null;
+  if(/gases/i.test(q.tema || '')) return rc && /pH:?\s*\d/.test(e) && /^x-gas-/.test(q.id) ? 'gas' : null;
   if(/^(v|w)-/.test(q.id) || SIM_VIV.test(e)) return 'caso';
   if(rc) return SIM_DIR_NO.test(e) ? null : 'directa';           // tipo "Explique 3 opciones de manejo de...", "Describa 2 esquemas..."
   return SIM_CONC.test(e) ? 'concepto' : null;                    // tipo "En relación con X, marque la alternativa correcta"
@@ -3190,7 +3190,15 @@ const REB = q => q.estilo === 'p2' || q.parcial2 || /^calc-g-/.test(q.id);
 // Fuera: casos que terminan en un dato suelto ("¿estándar de oro?", "¿cuántos criterios?") y los EKG con hallazgos descritos (el EKG va en su propio espacio).
 const SIM_MARCO = /marque la (alternativa )?(correcta|incorrecta)|señale|indique cuál|cuál de (los|las) siguientes|FALSO|INCORRECTA|NEGATIVO|NO apoya/i;
 const SIM_DATO = /causa más frecuente de .* a nivel|estándar de oro|qué infección causa|qué manifestación extrahepática|deben evitarse|rentabilidad|qué relación broncoarterial|con qué valor|cuántos criterios|qué frecuencia tiene|qué riesgo da|dos veces al día|qué diagnóstico descartas/i;
-const P2F = q => { if(q.img || q.gen || q.ekgx) return false; const e = q.enunciado || ''; if(/^p2-/.test(q.id) || SIM_MARCO.test(e)) return true; return e.length >= 140 && (SIM_VIV.test(e) || /biopsia|paciente|adulto/i.test(e)) && !SIM_DATO.test(e); };
+// Nefro, Gastro y Derma copian el Parcial 2 real (3 modelos, 45 preguntas): casos largos con datos (más de 200 caracteres) y alternativas largas de razonamiento.
+const P2_AREAS = /^(nefro|gastro|derma)$/;
+const P2F = q => {
+  if(q.img || q.gen || q.ekgx) return false;
+  const e = q.enunciado || '', p2 = P2_AREAS.test(q.area);
+  if(q.parcial2 || /^p2-/.test(q.id)) return true;
+  if(SIM_MARCO.test(e)) return !p2 || q.estilo === 'p2' || (q.opciones || []).reduce((a, o) => a + o.t.length, 0) / Math.max(1, (q.opciones || []).length) >= 35;
+  return e.length >= (p2 ? 200 : 140) && (SIM_VIV.test(e) || /biopsia|paciente|adulto/i.test(e)) && !SIM_DATO.test(e);
+};
 const ESC = q => isRC(q) && simKind(q) !== 'gas' && simKind(q) !== 'calculo';
 // Estilo Parcial 1: 15 preguntas (12 de marcar + 3 escritas), en bloques por curso. Escritas: el caso de gases (2 pts) + 2 entre caso y pregunta directa (2 y 1,5 pts). Marcar: por curso 3 casos + 1 "marque la correcta"; 5 valen 1,5 y 7 valen 1.
 function simParcial(m){
@@ -3262,6 +3270,8 @@ function simFinal(){
     const QM = new Map(allQ().map(q => [q.id, q])), nt = q => !blk.some(id => QM.get(id).tema === q.tema);   // no repetir tema dentro del curso
     if(area === 'cardio'){ const ek = pick(q => q.ekgx); if(ek){ blk.push(ek.id); om.push(ek.id); nReb = 1; } }
     for(let r = 0; r < nReb; r++){ const p2 = pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q)) || pick(q => q.area === area && !isRC(q) && REB(q)); if(p2){ blk.push(p2.id); om.push(p2.id); } }
+    // Nefro, Gastro y Derma: la segunda de marcar también sale del estilo Parcial 2 (preguntas reales o reescritas) en 6 de cada 10 simulacros
+    if(P2_AREAS.test(area) && blk.filter(id => om.includes(id)).length < nOM && Math.random() < 0.6){ const p2 = pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q) && nt(q)); if(p2){ blk.push(p2.id); om.push(p2.id); } }
     const c = blk.filter(id => om.includes(id)).length < nOM && Math.random() < 0.4 ? (pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'concepto' && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && !REB(q) && P2F(q) && nt(q))) : null; if(c){ blk.push(c.id); om.push(c.id); }
     while(blk.filter(id => om.includes(id)).length < nOM){ const q = pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'caso' && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && P2F(q)) || pick(q => q.area === area && !isRC(q)); if(!q) break; blk.push(q.id); om.push(q.id); }
     out.push(...shuffle(blk));
@@ -3657,7 +3667,7 @@ const CALC = {
     const hiper = Math.random() < 0.3, mujer = Math.random() < 0.5, edad = pick_([28, 35, 42, 54, 60, 70, 76, 81]), peso = pick_([50, 55, 60, 65, 70, 75, 80]);
     const fac = edad >= 65 ? (mujer ? 0.45 : 0.5) : (mujer ? 0.5 : 0.6), act = fac * peso;
     const na = hiper ? pick_([158, 160, 162, 165, 168]) : pick_([110, 112, 114, 116, 118, 120]);
-    const sol = hiper ? pick_([{n: 'dextrosa al 5 %', na: 0}, {n: 'NaCl al 0,45 %', na: 77}]) : {n: 'NaCl al 3 %', na: 513};
+    const sol = hiper ? pick_([{n: 'dextrosa al 5 %', na: 0}, {n: 'NaCl al 0,45 %', na: 77}, {n: 'una solución hipotónica de agua destilada y NaCl al 20 % (1 L de agua con 20 mL de NaCl 20 %)', na: 68}]) : {n: 'NaCl al 3 %', na: 513};
     const meta = hiper ? 10 : 8, cambio = (sol.na - na) / (act + 1), ml = meta * 1000 / Math.abs(cambio), mlh = ml / 24;
     const cuadro = hiper ? pick_(['postrado en cama, sin acceso a agua, con fiebre', 'con demencia avanzada y vómitos de 3 días']) : pick_(['con náuseas, cefalea y confusión', 'con fístula enterocutánea postoperatoria', 'con vómitos y diarrea de 4 días, somnoliento']);
     return {tipo: 'rc', pts: 2, sub: 'calculo', area: 'nefro', tema: 'Sodio',
@@ -3667,7 +3677,7 @@ const CALC = {
         {t: 'Cambio por litro = ('+sol.na+' − '+na+') ÷ ('+f2(act)+' + 1) = ('+sol.na+' − '+na+') ÷ '+f2(act + 1)+' = '+f2(cambio)+' mEq/L por cada litro de '+sol.n+'.', w: 0.5},
         {t: 'Volumen = '+meta+' ÷ '+f2(Math.abs(cambio))+' × 1000 ≈ '+Math.round(ml)+' mL en 24 horas.', w: 0.5},
         {t: 'Velocidad = '+Math.round(ml)+' ÷ 24 ≈ '+Math.round(mlh)+' mL/h. Controlar Na⁺ cada 4-6 h; meta máxima '+(hiper ? '10' : '8-10')+' mEq/L en 24 h para no causar '+(hiper ? 'edema cerebral' : 'mielinólisis pontina')+'.', w: 0.5}],
-      explicacion: 'Es el formato de la pregunta del Parcial 2. ACT (agua corporal total): varón 0,6 × peso; mujer 0,5; varón mayor de 65: 0,5; mujer mayor de 65: 0,45. Na⁺ por litro: NaCl 3 % = 513; NaCl 0,9 % = 154; NaCl 0,45 % = 77; dextrosa 5 % = 0.',
+      explicacion: 'Es el formato de la pregunta del Parcial 2. ACT (agua corporal total): varón 0,6 × peso; mujer 0,5; varón mayor de 65: 0,5; mujer mayor de 65: 0,45. Na⁺ por litro: NaCl 3 % = 513; NaCl 0,9 % = 154; NaCl 0,45 % = 77; agua destilada + 20 mL de NaCl 20 % = 68 (salió en el Parcial 2); dextrosa 5 % = 0.',
       fuente: 'Números al azar con la fórmula del PPT Taller de trastornos de electrolitos (sem. 11), lám. 6; solucionario del Parcial 2, pregunta 11'};
   },
   child: () => {
