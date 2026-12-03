@@ -33,7 +33,7 @@
    "area": "cardio",
    "tema": "Shock cardiogénico",
    "dif": 2,
-   "enunciado": "Mujer de 70 años en shock cardiogénico con hipotensión (PAM <65 mmHg) y resistencias periféricas bajas. Según el algoritmo del PPT, ¿qué vasoactivo inicias?",
+   "enunciado": "Mujer de 70 años en shock cardiogénico con hipotensión (PAM <65 mmHg) y resistencias periféricas bajas. ¿Qué vasoactivo inicias?",
    "opciones": [
     {
      "t": "Noradrenalina",

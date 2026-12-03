@@ -91,7 +91,7 @@
    "area": "neumo",
    "tema": "Asma bronquial",
    "dif": 2,
-   "enunciado": "Varón de 30 años con asma. En el examen físico fuera de crisis, ¿cuál es el hallazgo más frecuente según el PPT?",
+   "enunciado": "Varón de 30 años con asma. En el examen físico fuera de crisis, ¿cuál es el hallazgo más frecuente?",
    "opciones": [
     {
      "t": "Sibilancias en espiración forzada",
@@ -261,7 +261,7 @@
    "area": "neumo",
    "tema": "Asma bronquial",
    "dif": 2,
-   "enunciado": "Mujer de 60 años, fumadora de 30 paquetes-año, consulta por tos y disnea con sibilancias. Le diagnosticaron asma hace 2 años. Según el PPT, ¿qué debes considerar en el adulto mayor?",
+   "enunciado": "Mujer de 60 años, fumadora de 30 paquetes-año, consulta por tos y disnea con sibilancias. Le diagnosticaron asma hace 2 años. ¿Qué debes considerar en el adulto mayor?",
    "opciones": [
     {
      "t": "Puede ser EPOC o superposición asma-EPOC",

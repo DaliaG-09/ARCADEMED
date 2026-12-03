@@ -63,7 +63,7 @@
    "area": "nefro",
    "tema": "Potasio",
    "dif": 3,
-   "enunciado": "Varón de 70 años en hemodiálisis con K⁺ de 9.4 mEq/L. Según el PPT, ¿qué trazado esperas en el EKG con ese valor?",
+   "enunciado": "Varón de 70 años en hemodiálisis con K⁺ de 9.4 mEq/L. ¿Qué trazado esperas en el EKG con ese valor?",
    "opciones": [
     {
      "t": "Onda sinusoidal o asistolia",
@@ -92,7 +92,7 @@
    "area": "nefro",
    "tema": "Calcio y magnesio",
    "dif": 3,
-   "enunciado": "Mujer de 68 años con cáncer de mama y calcio sérico de 16 mg/dL, confusa. Según el PPT, ¿qué añades al suero salino y al diurético de asa?",
+   "enunciado": "Mujer de 68 años con cáncer de mama y calcio sérico de 16 mg/dL, confusa. ¿Qué añades al suero salino y al diurético de asa?",
    "opciones": [
     {
      "t": "Bifosfonato y calcitonina",
@@ -179,7 +179,7 @@
    "area": "nefro",
    "tema": "Síndrome nefrótico",
    "dif": 3,
-   "enunciado": "Varón de 30 años con enfermedad de cambios mínimos. ¿Qué esquema y tasa de remisión indica el PPT para ADULTOS?",
+   "enunciado": "Varón de 30 años con enfermedad de cambios mínimos. ¿Qué esquema de corticoide y qué tasa de remisión corresponden a un ADULTO?",
    "opciones": [
     {
      "t": "Prednisona 1 mg/kg/día por 8-16 semanas; remisión 70-80 %",
@@ -208,7 +208,7 @@
    "area": "nefro",
    "tema": "Síndrome nefrítico",
    "dif": 3,
-   "enunciado": "Varón de 25 años con hematuria glomerular recurrente. Según el PPT, ¿cuál es la causa más frecuente de hematuria glomerular entre los 15 y 40 años?",
+   "enunciado": "Varón de 25 años con hematuria glomerular recurrente. ¿Cuál es la causa más frecuente de hematuria glomerular entre los 15 y 40 años?",
    "opciones": [
     {
      "t": "Nefropatía IgA",
@@ -324,7 +324,7 @@
    "area": "gastro",
    "tema": "Enfermedad ulcero péptica",
    "dif": 3,
-   "enunciado": "Sobre la erradicación de H. pylori según el PPT, ¿cuál de los siguientes enunciados es FALSO?",
+   "enunciado": "Sobre la erradicación de H. pylori, ¿cuál de los siguientes enunciados es FALSO?",
    "opciones": [
     {
      "t": "El control de erradicación se hace a los 7 días de terminar el tratamiento",
@@ -411,7 +411,7 @@
    "area": "gastro",
    "tema": "Gastritis aguda y crónica",
    "dif": 3,
-   "enunciado": "Mujer de 40 años con gastritis crónica por H. pylori y alergia a la penicilina. Según el PPT, ¿qué esquema corresponde?",
+   "enunciado": "Mujer de 40 años con gastritis crónica por H. pylori y alergia a la penicilina. ¿Qué esquema corresponde?",
    "opciones": [
     {
      "t": "IBP + metronidazol + tetraciclina",
@@ -527,7 +527,7 @@
    "area": "derma",
    "tema": "Métodos diagnósticos en dermatología",
    "dif": 3,
-   "enunciado": "Sobre la lámpara de Wood, ¿cuál de los siguientes usos NO aparece en el PPT?",
+   "enunciado": "Sobre la lámpara de Wood, ¿cuál de los siguientes NO es un uso de esta prueba?",
    "opciones": [
     {
      "t": "Confirmar un melanoma",
@@ -556,7 +556,7 @@
    "area": "derma",
    "tema": "Acné y rosácea",
    "dif": 3,
-   "enunciado": "Varón de 17 años con la cara completa cubierta de numerosas papulopústulas, comedones abiertos y cerrados y escasos nódulos. Según la escala de evaluación global del PPT, ¿qué grado tiene?",
+   "enunciado": "Varón de 17 años con la cara completa cubierta de numerosas papulopústulas, comedones abiertos y cerrados y escasos nódulos. Según la escala de evaluación global del acné, ¿qué grado tiene?",
    "opciones": [
     {
      "t": "Grado 4 (grave)",
@@ -585,7 +585,7 @@
    "area": "derma",
    "tema": "Acné y rosácea",
    "dif": 3,
-   "enunciado": "Mujer de 42 años con rosácea papulopustulosa. Según la tabla de tratamiento del PPT, ¿qué tópico se aplica DOS veces al día y produce más irritación?",
+   "enunciado": "Mujer de 42 años con rosácea papulopustulosa. ¿Qué tópico se aplica DOS veces al día y produce más irritación?",
    "opciones": [
     {
      "t": "Ácido azelaico al 15 %",
@@ -614,7 +614,7 @@
    "area": "derma",
    "tema": "Urticaria aguda y crónica",
    "dif": 3,
-   "enunciado": "Varón de 30 años con urticaria crónica que no responde a antihistamínico H1 a dosis cuádruple y tiene angioedema extenso. Según el PPT, ¿cuál es la pauta de prednisona?",
+   "enunciado": "Varón de 30 años con urticaria crónica que no responde a antihistamínico H1 a dosis cuádruple y tiene angioedema extenso. ¿Cuál es la pauta de prednisona?",
    "opciones": [
     {
      "t": "Pauta corta de 5 días, 0.5-1 mg/kg/día",
@@ -643,7 +643,7 @@
    "area": "derma",
    "tema": "Micosis en dermatología",
    "dif": 3,
-   "enunciado": "Sobre el tratamiento de las tiñas según el PPT, ¿cuál de los siguientes enunciados es FALSO?",
+   "enunciado": "Sobre el tratamiento de las tiñas, ¿cuál de los siguientes enunciados es FALSO?",
    "opciones": [
     {
      "t": "Los antifúngicos sistémicos son primera línea en toda tiña corporal localizada",

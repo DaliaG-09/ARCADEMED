@@ -63,7 +63,7 @@
    "area": "neumo",
    "tema": "Enfermedades pleurales",
    "dif": 3,
-   "enunciado": "Varón de 30 años con derrame pleural linfocitario y ADA alto. Para confirmar TB pleural se compara la biopsia pleural cerrada con la toracoscopía. Según el PPT, ¿cuál es la rentabilidad diagnóstica aproximada de cada una en TB?",
+   "enunciado": "Varón de 30 años con derrame pleural linfocitario y ADA alto. Para confirmar TB pleural se compara la biopsia pleural cerrada con la toracoscopía. ¿Cuál es la rentabilidad diagnóstica aproximada de cada una en TB?",
    "opciones": [
     {
      "t": "Biopsia 70 % y toracoscopía 95 %",
@@ -208,7 +208,7 @@
    "area": "neumo",
    "tema": "Apnea obstructiva del sueño",
    "dif": 3,
-   "enunciado": "Mujer de 60 años con SAHOS grave que usa CPAP. ¿Qué uso define una buena adherencia según el PPT?",
+   "enunciado": "Mujer de 60 años con SAHOS grave que usa CPAP. ¿Qué uso define una buena adherencia?",
    "opciones": [
     {
      "t": "4 horas por noche en el 70 % de las noches",
@@ -324,7 +324,7 @@
    "area": "cardio",
    "tema": "Enfermedades del pericardio",
    "dif": 3,
-   "enunciado": "Según el PPT, ¿tras qué tipo de pericarditis es MÁS alto el riesgo de evolucionar a pericarditis constrictiva?",
+   "enunciado": "¿Tras qué tipo de pericarditis es MÁS alto el riesgo de evolucionar a pericarditis constrictiva?",
    "opciones": [
     {
      "t": "Bacteriana purulenta (20-30 %)",
@@ -353,7 +353,7 @@
    "area": "cardio",
    "tema": "Endocarditis infecciosa",
    "dif": 3,
-   "enunciado": "Según los criterios de Duke modificados (ESC 2023) del PPT, ¿qué dato de laboratorio cuenta como criterio MAYOR aunque no crezca nada en los hemocultivos?",
+   "enunciado": "Según los criterios de Duke modificados (ESC 2023), ¿qué dato de laboratorio cuenta como criterio MAYOR aunque no crezca nada en los hemocultivos?",
    "opciones": [
     {
      "t": "IgG anti-Coxiella fase I >1:800",
@@ -382,7 +382,7 @@
    "area": "cardio",
    "tema": "Insuficiencia cardíaca",
    "dif": 3,
-   "enunciado": "Varón de 70 años con IC-FEr y fatiga. Ferritina 180 ng/mL con saturación de transferrina de 15 %. Según el PPT, ¿qué indicas?",
+   "enunciado": "Varón de 70 años con IC-FEr y fatiga. Ferritina 180 ng/mL con saturación de transferrina de 15 %. ¿Qué indicas?",
    "opciones": [
     {
      "t": "Hierro IV (carboximaltosa férrica)",
@@ -440,7 +440,7 @@
    "area": "cardio",
    "tema": "Valvulopatías",
    "dif": 3,
-   "enunciado": "Mujer de 50 años con estenosis tricuspídea reumática. ¿Qué hallazgo del eco indica estenosis GRAVE según el PPT?",
+   "enunciado": "Mujer de 50 años con estenosis tricuspídea reumática. ¿Qué hallazgo del eco indica estenosis GRAVE?",
    "opciones": [
     {
      "t": "Gradiente medio mayor de 5 mmHg",
@@ -469,7 +469,7 @@
    "area": "cardio",
    "tema": "Cardiopatías congénitas",
    "dif": 3,
-   "enunciado": "Niña de 2 años con CIV muscular pequeña, asintomática. Los padres preguntan si se cerrará sola. Según el PPT, ¿qué probabilidad hay?",
+   "enunciado": "Niña de 2 años con CIV muscular pequeña, asintomática. Los padres preguntan si se cerrará sola. ¿Qué probabilidad hay?",
    "opciones": [
     {
      "t": "75-80 % hacia los 10 años",
@@ -527,7 +527,7 @@
    "area": "cardio",
    "tema": "Miocardiopatías",
    "dif": 3,
-   "enunciado": "Niño de 10 años con hipertrofia del VI en el eco. ¿Qué criterio confirma miocardiopatía hipertrófica en niños según el PPT?",
+   "enunciado": "Niño de 10 años con hipertrofia del VI en el eco. ¿Qué criterio confirma miocardiopatía hipertrófica en niños?",
    "opciones": [
     {
      "t": "Espesor con z mayor de 2",
@@ -556,7 +556,7 @@
    "area": "cardio",
    "tema": "Miocardiopatías",
    "dif": 3,
-   "enunciado": "Mujer de 45 años con disfunción sistólica. ¿Qué diámetro telediastólico del VI define dilatación en mujeres según el PPT?",
+   "enunciado": "Mujer de 45 años con disfunción sistólica. ¿Qué diámetro telediastólico del VI define dilatación en mujeres?",
    "opciones": [
     {
      "t": "Mayor de 52 mm",
@@ -585,7 +585,7 @@
    "area": "cardio",
    "tema": "Taquiarritmias",
    "dif": 3,
-   "enunciado": "Taquicardia de QRS ancho con morfología de bloqueo de rama izquierda. ¿Qué duración del QRS sugiere taquicardia ventricular según el PPT?",
+   "enunciado": "Taquicardia de QRS ancho con morfología de bloqueo de rama izquierda. ¿Qué duración del QRS sugiere taquicardia ventricular?",
    "opciones": [
     {
      "t": "Mayor de 160 ms",
@@ -614,7 +614,7 @@
    "area": "cardio",
    "tema": "Hipertensión arterial",
    "dif": 3,
-   "enunciado": "Varón de 68 años con ACV isquémico hace 24 horas y PA de 160/95. Según la tabla del PPT, ¿cuándo se inicia el antihipertensivo y con qué meta?",
+   "enunciado": "Varón de 68 años con ACV isquémico hace 24 horas, sin trombólisis, y PA de 160/95. ¿Cuándo se inicia el antihipertensivo y con qué meta?",
    "opciones": [
     {
      "t": "Tras ≥72 h, meta <140/90",

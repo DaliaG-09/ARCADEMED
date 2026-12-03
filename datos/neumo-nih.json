@@ -33,7 +33,7 @@
    "area": "neumo",
    "tema": "Neumonía intrahospitalaria y atípica",
    "dif": 2,
-   "enunciado": "Varón de 65 años en hemodiálisis crónica, que vive en su casa, con fiebre y consolidación nueva. ¿Qué tipo de neumonía es según el PPT?",
+   "enunciado": "Varón de 65 años en hemodiálisis crónica, que vive en su casa, con fiebre y consolidación nueva. ¿Qué tipo de neumonía es?",
    "opciones": [
     {
      "t": "Asociada a la atención sanitaria",
@@ -117,7 +117,7 @@
    "area": "neumo",
    "tema": "Neumonía intrahospitalaria y atípica",
    "dif": 2,
-   "enunciado": "En la neumonía asociada al ventilador, ¿qué gérmenes se asocian a mayor mortalidad según el PPT?",
+   "enunciado": "En la neumonía asociada al ventilador, ¿qué gérmenes se asocian a mayor mortalidad?",
    "opciones": [
     {
      "t": "Pseudomonas aeruginosa y Acinetobacter",
@@ -202,7 +202,7 @@
    "area": "neumo",
    "tema": "Neumonía intrahospitalaria y atípica",
    "dif": 2,
-   "enunciado": "Varón de 70 años con EPOC y diabetes, con neumonía en la que no se puede distinguir si es típica o atípica. ¿Qué recomienda el PPT desde el inicio?",
+   "enunciado": "Varón de 70 años con EPOC y diabetes, con neumonía en la que no se puede distinguir si es típica o atípica. ¿Qué se recomienda desde el inicio?",
    "opciones": [
     {
      "t": "β-lactámico + macrólido, o quinolona",

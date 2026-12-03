@@ -3156,7 +3156,7 @@ function pool(cfg){
 // Simulacros armados con la estructura de los exámenes reales (14 modelos de la Continua 6 y el Parcial 1).
 // En todos: exactamente 1 pregunta de gases, siempre escrita ("Interpreta y justifica... trastorno primario, compensación, simple o mixto, fórmula").
 const SIM_VIV = /\b\d{1,2} (años|meses)|Recién nacido|Lactante/i;
-const SIM_CONC = /marque|señale|en relación|en cuanto|corresponde a|criterio|FALSO|INCORRECTA|NO es propio|según el PPT/;
+const SIM_CONC = /marque|señale|en relación|en cuanto|corresponde a|criterio|FALSO|INCORRECTA|NO es propio|según el PPT|se asocian|riesgo de/;
 const SIM_DIR_NO = /para qué sirve|^\s*¿?compara|relaciona cada|explica qué indica|^\s*define con un ejemplo/i;
 function simKind(q){
   if(q.sub === 'calculo') return 'calculo';                        // Adrogué-Madias con números al azar (salió en el Parcial 2)
