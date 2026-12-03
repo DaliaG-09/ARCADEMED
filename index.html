@@ -84,6 +84,9 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:4px soli
 .crit-card p{margin:6px 0}
 .crit.rep .crit-card td:not(:first-child){filter:blur(5px);cursor:pointer;user-select:none;transition:filter .15s}
 .crit.rep .crit-card td.ver{filter:none}
+.critgrid{display:flex;flex-direction:column;gap:16px}
+@media (min-width:1000px){.critgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}}
+@media (min-width:1700px){.critgrid{grid-template-columns:1fr 1fr 1fr}}
 .crit-dot{width:12px;height:12px;border-radius:50%;flex:none;border:2px solid var(--ink)}
 .hoja-card{background:#fff;border:3px solid var(--ink);border-radius:12px;padding:12px 14px;box-shadow:3px 3px 0 var(--ink)}
 .hoja-card .hq{margin:0 0 6px;font-weight:800}
@@ -1671,7 +1674,7 @@ function vCrit(){
     '<div class="chips">'+chip('all','Todos')+AREAS.map(x => chip(x.id, x.n)).join('')+'</div>'+
     '<input id="critq" type="search" placeholder="Buscar: Child, SIRS, Light, Forrest…" style="width:100%;margin-top:10px;padding:10px 12px;border:3px solid var(--ink);border-radius:10px;font:inherit">'+
     '<div class="row" style="gap:8px;margin-top:10px"><button class="btn small grow '+(V.rep ? 'gold' : '')+'" data-act="critrep">'+(V.rep ? 'Modo repaso: activado' : 'Modo repaso: tapar respuestas')+'</button><button class="btn small grow ghost" data-act="critall">Abrir o cerrar todas</button></div></div>'+
-    list.map(c => { const ar = areaOf(c.area); return '<details class="crit-card" data-txt="'+esc((c.t+' '+c.h.replace(/<[^>]+>/g, ' ')).toLowerCase())+'"><summary><span class="crit-dot" style="background:'+ar.c+'"></span>'+esc(c.t)+'</summary><div class="cb">'+c.h.replace(/<table>/g, '<div class="tw"><table>').replace(/<\/table>/g, '</table></div>')+'</div></details>'; }).join('')+
+    '<div class="critgrid">'+list.map(c => { const ar = areaOf(c.area); return '<details class="crit-card" data-txt="'+esc((c.t+' '+c.h.replace(/<[^>]+>/g, ' ')).toLowerCase())+'"><summary><span class="crit-dot" style="background:'+ar.c+'"></span>'+esc(c.t)+'</summary><div class="cb">'+c.h.replace(/<table>/g, '<div class="tw"><table>').replace(/<\/table>/g, '</table></div>')+'</div></details>'; }).join('')+'</div>'+
     '<p class="src" id="critnone" style="display:none">No encontré esa escala. Prueba con otra palabra.</p>'+
     '<div class="row noprint"><button class="btn grow" data-act="imprimir">Imprimir o guardar PDF</button><button class="btn grow ghost" data-act="home">Inicio</button></div></div>';
 }
@@ -3052,7 +3055,7 @@ function render(){
   if(V.name === 'play' && V.timed) runTimer();
   if(V.name === 'tarjeta') cardInit();
   if(V.name === 'clin') clCalc();
-  { const ap = document.getElementById('app'); ap.classList.toggle('hh', V.name === 'home'); ap.classList.toggle('hw', V.name === 'home' || (V.name === 'clin' && !V.scn)); ap.classList.toggle('full', V.name === 'clin' && !!V.scn); ap.classList.toggle('cw', V.name === 'cuarto'); }
+  { const ap = document.getElementById('app'); ap.classList.toggle('hh', V.name === 'home'); ap.classList.toggle('hw', V.name === 'home' || (V.name === 'clin' && !V.scn)); ap.classList.toggle('full', V.name === 'clin' && !!V.scn); ap.classList.toggle('cw', V.name === 'cuarto' || V.name === 'crit'); }
   document.getElementById('app').classList.toggle('wide', V.name === 'mapa' && !S.set.maplist && isWide());
   closeSheet(); if(V.name === 'mapa') mapInit(); applySky(); roomInit(); musSync();
   if(V.name === 'result' && !V.dead && V.answeredN && V.ok/V.answeredN >= 0.8) setTimeout(() => { confetti(40); burstAt(document.querySelector('.catbox svg'), 'ok'); }, 300);
