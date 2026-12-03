@@ -289,7 +289,7 @@
    "dif": 2,
    "tipo": "rc",
    "sub": "caso",
-   "enunciado": "Varón de 72 años con HTA y diabetes. Acude por fiebre, tos con esputo amarillento, disnea de esfuerzo y dolor torácico pleurítico de 3 días. Examen: PA 95/60, FR 30, FC 112, SatO2 89 % al aire ambiente, Glasgow 15, crépitos en base derecha. Urea 40 mg/dL. Rx: consolidación en lóbulo inferior derecho.\n\nPlantee el diagnóstico, calcule el CURB-65, indique dónde se maneja y proponga el tratamiento antibiótico empírico.",
+   "enunciado": "Varón de 72 años con HTA y diabetes. Acude por fiebre, tos con esputo amarillento, disnea de esfuerzo y dolor torácico pleurítico de 3 días. Examen: PA 95/60, FR 30, FC 112, SatO2 89 % al aire ambiente, Glasgow 15, crépitos en base derecha. Urea 30 mg/dL. Rx: consolidación en lóbulo inferior derecho.\n\nPlantee el diagnóstico, calcule el CURB-65, indique dónde se maneja y proponga el tratamiento antibiótico empírico.",
    "pts": 2,
    "puntos": [
     {
@@ -297,7 +297,7 @@
      "w": 0.25
     },
     {
-     "t": "CURB-65 = 3: edad ≥65 (1), FR ≥30 (1) y PAD ≤60 (1). Sin confusión; urea no alterada.",
+     "t": "CURB-65 = 3: edad 72 (≥65), FR 30 (≥30) y PAD 60 (≤60). Sin confusión (Glasgow 15) y urea normal (30 mg/dL; se cuenta si es >42 mg/dL, o BUN (nitrógeno ureico) >19 mg/dL).",
      "w": 0.5
     },
     {
