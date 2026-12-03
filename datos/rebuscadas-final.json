@@ -208,27 +208,27 @@
    "area": "neumo",
    "tema": "Apnea obstructiva del sueño",
    "dif": 3,
-   "enunciado": "Mujer de 60 años con SAHOS grave que usa CPAP. ¿Qué uso define una buena adherencia?",
+   "enunciado": "Mujer de 60 años con SAHOS (síndrome de apnea-hipopnea obstructiva del sueño) grave, IAH (índice de apnea-hipopnea) inicial de 42, en tratamiento con CPAP. La descarga del equipo en 30 días muestra uso promedio de 4 horas y 30 minutos en 22 noches (73 %), fuga baja e IAH residual de 4. ¿Cómo interpretas el control?",
    "opciones": [
     {
-     "t": "4 horas por noche en el 70 % de las noches",
-     "por": "Ideal: 6 horas o más."
+     "t": "Adherencia adecuada; continuar CPAP",
+     "por": "Cumple ≥4 horas por noche en ≥70 % de las noches. Lo ideal son 6 horas o más."
     },
     {
-     "t": "2 horas por noche todas las noches",
-     "por": "Es insuficiente."
+     "t": "Adherencia insuficiente; cambiar a dispositivo de avance mandibular",
+     "por": "Sí cumple la definición de adherencia y el IAH residual está controlado."
     },
     {
-     "t": "Solo los fines de semana",
-     "por": "No es adherencia."
+     "t": "Adherencia insuficiente porque no llega a 8 horas por noche",
+     "por": "El corte es 4 horas, no 8."
     },
     {
-     "t": "8 horas por noche en el 30 % de las noches",
-     "por": "No cumple el porcentaje de noches."
+     "t": "Fracaso del CPAP; indicar cirugía de la vía aérea superior",
+     "por": "El IAH residual de 4 indica que el CPAP funciona."
     }
    ],
    "correcta": 0,
-   "explicacion": "Ideal: 6 horas o más.",
+   "explicacion": "Buena adherencia al CPAP: uso de 4 horas o más por noche en al menos el 70 % de las noches. Lo ideal es 6 horas o más.",
    "fuente": "PPT Síndrome de apnea-hipopnea obstructiva del sueño (sem. 3), pág. 21",
    "estilo": "p2"
   },
@@ -237,10 +237,10 @@
    "area": "neumo",
    "tema": "Neumonía adquirida en la comunidad",
    "dif": 3,
-   "enunciado": "Sobre las recomendaciones ATS/IDSA para la NAC en adultos, ¿cuál de los siguientes enunciados es FALSO?",
+   "enunciado": "Varón de 67 años con NAC (neumonía adquirida en la comunidad) que ingresa a sala. Sobre las recomendaciones ATS/IDSA para su manejo, ¿cuál de los siguientes enunciados es FALSO?",
    "opciones": [
     {
-     "t": "Se recomienda mantener la categoría HCAP para decidir la cobertura de amplio espectro",
+     "t": "Se mantiene la categoría HCAP para decidir la cobertura de amplio espectro",
      "por": "Es falso: se recomienda abandonarla."
     },
     {
@@ -248,7 +248,7 @@
      "por": "Es verdadero."
     },
     {
-     "t": "El antibiótico se inicia igual aunque la procalcitonina inicial salga baja",
+     "t": "El antibiótico se inicia igual aunque la procalcitonina inicial salga baja en la primera muestra",
      "por": "Es verdadero."
     },
     {
@@ -266,7 +266,7 @@
    "area": "neumo",
    "tema": "Bronquitis y bronquiectasias",
    "dif": 3,
-   "enunciado": "En una TCAR de tórax, ¿cuál de los siguientes hallazgos NO es propio de las bronquiectasias?",
+   "enunciado": "Varón de 52 años con tos y expectoración purulenta diaria desde hace 3 años e infecciones respiratorias a repetición. Se pide TCAR (tomografía de alta resolución) de tórax para confirmar bronquiectasias. ¿Cuál de los siguientes hallazgos NO apoya ese diagnóstico?",
    "opciones": [
     {
      "t": "Bronquios que se estrechan hacia la periferia",
@@ -324,27 +324,27 @@
    "area": "cardio",
    "tema": "Enfermedades del pericardio",
    "dif": 3,
-   "enunciado": "¿Tras qué tipo de pericarditis es MÁS alto el riesgo de evolucionar a pericarditis constrictiva?",
+   "enunciado": "Varón de 50 años con antecedente de pericarditis purulenta por S. aureus drenada hace un año. Consulta por disnea progresiva, edemas y ascitis. Ingurgitación yugular que aumenta en la inspiración (signo de Kussmaul) y knock pericárdico. Eco: FEVI conservada, pericardio engrosado y rebote septal. ¿Cuál es el diagnóstico más probable?",
    "opciones": [
     {
-     "t": "Bacteriana purulenta (20-30 %)",
-     "por": "Es el grupo de riesgo alto."
+     "t": "Pericarditis constrictiva",
+     "por": "La purulenta es la de mayor riesgo de constricción (20-30 %)."
     },
     {
-     "t": "Viral o idiopática (<1 %)",
-     "por": "Riesgo bajo, menor de 1 %."
+     "t": "Miocardiopatía restrictiva",
+     "por": "No tiene pericardio engrosado ni rebote septal."
     },
     {
-     "t": "Inmunomediada (2-5 %)",
-     "por": "Riesgo intermedio, 2-5 %."
+     "t": "Taponamiento cardíaco",
+     "por": "No hay derrame; el pericardio está engrosado."
     },
     {
-     "t": "Neoplásica (2-5 %)",
-     "por": "Riesgo intermedio, 2-5 %."
+     "t": "Insuficiencia cardíaca con FEVI reducida",
+     "por": "La FEVI está conservada."
     }
    ],
    "correcta": 0,
-   "explicacion": "Es el grupo de riesgo alto.",
+   "explicacion": "Riesgo de constricción según la causa: viral o idiopática <1 %; inmunomediada o neoplásica 2-5 %; bacteriana purulenta 20-30 %.",
    "fuente": "PPT Enfermedades del pericardio (sem. 5), pág. 29",
    "estilo": "p2"
   },
@@ -353,27 +353,27 @@
    "area": "cardio",
    "tema": "Endocarditis infecciosa",
    "dif": 3,
-   "enunciado": "Según los criterios de Duke modificados (ESC 2023), ¿qué dato de laboratorio cuenta como criterio MAYOR aunque no crezca nada en los hemocultivos?",
+   "enunciado": "Varón de 58 años con prótesis valvular aórtica, que cría cabras, con fiebre de 6 semanas. Tres sets de hemocultivos son negativos. La ecocardiografía transesofágica muestra una vegetación en la prótesis. IgG anti-Coxiella burnetii fase I 1:1600. Según los criterios de Duke modificados (ESC 2023), ¿cómo se clasifica?",
    "opciones": [
     {
-     "t": "IgG anti-Coxiella fase I >1:800",
-     "por": "O un hemocultivo positivo para C. burnetii."
+     "t": "Endocarditis definida: 2 criterios mayores",
+     "por": "La vegetación y la IgG anti-Coxiella fase I >1:800 son criterios mayores."
     },
     {
-     "t": "PCR mayor de 100 mg/L",
-     "por": "Los marcadores inflamatorios no son criterio."
+     "t": "Endocarditis posible: la serología cuenta como criterio menor",
+     "por": "La IgG fase I >1:800 es criterio mayor."
     },
     {
-     "t": "Factor reumatoide positivo",
-     "por": "Es un criterio menor inmunológico."
+     "t": "Endocarditis descartada por hemocultivos negativos",
+     "por": "C. burnetii no crece en los hemocultivos habituales."
     },
     {
-     "t": "Procalcitonina mayor de 2 ng/mL",
-     "por": "No es criterio de Duke."
+     "t": "Endocarditis posible: 1 criterio mayor y 2 menores",
+     "por": "Son 2 mayores (imagen y serología)."
     }
    ],
    "correcta": 0,
-   "explicacion": "La fiebre Q (C. burnetii) causa endocarditis con hemocultivos negativos.",
+   "explicacion": "La fiebre Q (C. burnetii) causa endocarditis con hemocultivos negativos. Un hemocultivo positivo para C. burnetii o IgG fase I >1:800 es criterio mayor.",
    "fuente": "PPT Endocarditis infecciosa (sem. 5), pág. 25",
    "estilo": "p2"
   },
@@ -382,7 +382,7 @@
    "area": "cardio",
    "tema": "Insuficiencia cardíaca",
    "dif": 3,
-   "enunciado": "Varón de 70 años con IC-FEr y fatiga. Ferritina 180 ng/mL con saturación de transferrina de 15 %. ¿Qué indicas?",
+   "enunciado": "Varón de 70 años con IC-FEr (insuficiencia cardíaca con fracción de eyección reducida, FEVI 30 %) en tratamiento óptimo, NYHA II-III, que refiere fatiga. Hb 12.8 g/dL, ferritina 180 ng/mL y saturación de transferrina 15 %. ¿Qué indicas?",
    "opciones": [
     {
      "t": "Hierro IV (carboximaltosa férrica)",
@@ -440,27 +440,27 @@
    "area": "cardio",
    "tema": "Valvulopatías",
    "dif": 3,
-   "enunciado": "Mujer de 50 años con estenosis tricuspídea reumática. ¿Qué hallazgo del eco indica estenosis GRAVE?",
+   "enunciado": "Mujer de 50 años con fiebre reumática en la infancia, que consulta por edemas, hepatomegalia y ascitis. Eco: válvula tricúspide engrosada con área de 0.8 cm², gradiente medio de 6 mmHg y tiempo de hemipresión de 200 ms. ¿Cuál es el diagnóstico y el manejo?",
    "opciones": [
     {
-     "t": "Gradiente medio mayor de 5 mmHg",
-     "por": "Junto con área <1 cm² y hemipresión >190 ms."
+     "t": "Estenosis tricuspídea grave; comisurotomía",
+     "por": "Área <1 cm², gradiente medio >5 mmHg y hemipresión >190 ms. La comisurotomía es preferible a la sustitución."
     },
     {
-     "t": "Área valvular mayor de 2 cm²",
-     "por": "Indicaría estenosis leve o ausente."
+     "t": "Estenosis tricuspídea leve; solo diuréticos",
+     "por": "Los tres parámetros son de estenosis grave."
     },
     {
-     "t": "Gradiente medio menor de 2 mmHg",
-     "por": "Es poco significativo."
+     "t": "Insuficiencia tricuspídea grave; anuloplastía",
+     "por": "Los parámetros son de estenosis, no de insuficiencia."
     },
     {
-     "t": "Tiempo de hemipresión menor de 100 ms",
-     "por": "Lo grave es >190 ms."
+     "t": "Estenosis tricuspídea grave; sustitución protésica de primera elección",
+     "por": "Se prefiere la comisurotomía a la sustitución."
     }
    ],
    "correcta": 0,
-   "explicacion": "Tratamiento de la grave: quirúrgico; la comisurotomía es preferible a la sustitución.",
+   "explicacion": "Estenosis tricuspídea grave: área <1 cm², gradiente medio >5 mmHg, hemipresión >190 ms. Tratamiento quirúrgico; la comisurotomía es preferible a la sustitución.",
    "fuente": "PPT Valvulopatía tricuspídea y pulmonar (sem. 6), pág. 20-21",
    "estilo": "p2"
   },
@@ -469,27 +469,27 @@
    "area": "cardio",
    "tema": "Cardiopatías congénitas",
    "dif": 3,
-   "enunciado": "Niña de 2 años con CIV muscular pequeña, asintomática. Los padres preguntan si se cerrará sola. ¿Qué probabilidad hay?",
+   "enunciado": "Niña de 2 años, asintomática, con peso y talla adecuados y soplo holosistólico rudo en el borde esternal izquierdo bajo. Eco: CIV (comunicación interventricular) muscular de 3 mm con cortocircuito de izquierda a derecha, sin dilatación de cavidades y con presión pulmonar normal. ¿Qué conducta corresponde?",
    "opciones": [
     {
-     "t": "75-80 % hacia los 10 años",
-     "por": "Las pequeñas suelen cerrar solas."
+     "t": "Observación con eco seriada",
+     "por": "Las CIV pequeñas cierran solas en el 75-80 % hacia los 10 años."
     },
     {
-     "t": "10-15 % hacia los 10 años",
-     "por": "Es la cifra de las CIV grandes."
+     "t": "Cierre quirúrgico antes de los 3 años",
+     "por": "No tiene repercusión hemodinámica; la mayoría cierra sola."
     },
     {
-     "t": "Nunca cierran solas",
-     "por": "Las pequeñas sí cierran."
+     "t": "Cierre percutáneo inmediato por riesgo de Eisenmenger",
+     "por": "Una CIV pequeña con presión pulmonar normal no tiene ese riesgo."
     },
     {
-     "t": "100 % antes del año",
-     "por": "No es la cifra del PPT."
+     "t": "Digoxina y furosemida",
+     "por": "No tiene insuficiencia cardíaca."
     }
    ],
    "correcta": 0,
-   "explicacion": "Las pequeñas suelen cerrar solas.",
+   "explicacion": "Las CIV pequeñas cierran espontáneamente en el 75-80 % de los casos hacia los 10 años; las grandes, solo en el 10-15 %.",
    "fuente": "PPT Cardiopatías congénitas acianóticas (sem. 7), pág. 19",
    "estilo": "p2"
   },
@@ -527,27 +527,27 @@
    "area": "cardio",
    "tema": "Miocardiopatías",
    "dif": 3,
-   "enunciado": "Niño de 10 años con hipertrofia del VI en el eco. ¿Qué criterio confirma miocardiopatía hipertrófica en niños?",
+   "enunciado": "Niño de 10 años, hijo de un padre con miocardiopatía hipertrófica, con soplo sistólico que aumenta con la maniobra de Valsalva. Eco: septum interventricular de 13 mm (puntuación z de +4), FEVI 70 %, sin HTA ni estenosis aórtica. ¿Cómo se interpreta?",
    "opciones": [
     {
-     "t": "Espesor con z mayor de 2",
-     "por": "En niños se usa la puntuación z."
+     "t": "Cumple el criterio de miocardiopatía hipertrófica",
+     "por": "En niños el criterio es un espesor con puntuación z mayor de 2."
     },
     {
-     "t": "Espesor de 15 mm o más",
-     "por": "Es el criterio del adulto."
+     "t": "No cumple: el criterio es un espesor de 15 mm o más",
+     "por": "Ese es el criterio del adulto."
     },
     {
-     "t": "Espesor de 13 a 14 mm",
-     "por": "En adultos obliga a buscar otros datos."
+     "t": "Zona gris de 13-14 mm: se requiere RM antes de diagnosticar",
+     "por": "La zona gris de 13-14 mm es del adulto."
     },
     {
-     "t": "FEVI menor de 50 %",
-     "por": "Es un criterio de disfunción sistólica."
+     "t": "Hipertrofia fisiológica del deportista",
+     "por": "Tiene antecedente familiar y soplo dinámico; z +4 cumple criterio."
     }
    ],
    "correcta": 0,
-   "explicacion": "En niños se usa la puntuación z.",
+   "explicacion": "Criterio de miocardiopatía hipertrófica: adulto ≥15 mm (13-14 mm obliga a buscar otros datos); niño, puntuación z >2.",
    "fuente": "PPT Miocardiopatía hipertrófica (sem. 7), pág. 15",
    "estilo": "p2"
   },
@@ -556,27 +556,27 @@
    "area": "cardio",
    "tema": "Miocardiopatías",
    "dif": 3,
-   "enunciado": "Mujer de 45 años con disfunción sistólica. ¿Qué diámetro telediastólico del VI define dilatación en mujeres?",
+   "enunciado": "Mujer de 45 años con disnea progresiva. Eco: diámetro telediastólico del VI de 55 mm y FEVI 40 %, sin valvulopatía significativa. Coronariografía normal y sin HTA. ¿Cuál es el diagnóstico?",
    "opciones": [
     {
-     "t": "Mayor de 52 mm",
-     "por": "En varones es mayor de 58 mm."
+     "t": "Miocardiopatía dilatada",
+     "por": "En mujeres la dilatación es >52 mm, y la FEVI es <50 %."
     },
     {
-     "t": "Mayor de 58 mm",
-     "por": "Es el corte para varones."
+     "t": "Miocardiopatía no dilatada del VI",
+     "por": "55 mm ya es dilatación en una mujer (>52 mm)."
     },
     {
-     "t": "Mayor de 40 mm",
-     "por": "Es un valor normal."
+     "t": "Miocardiopatía restrictiva",
+     "por": "Cursa sin dilatación y con FEVI conservada."
     },
     {
-     "t": "Mayor de 70 mm",
-     "por": "No es el corte del PPT."
+     "t": "Miocardiopatía isquémica",
+     "por": "La coronariografía es normal."
     }
    ],
    "correcta": 0,
-   "explicacion": "MCD: dilatación (DTDVI >58 mm varón, >52 mujer) y FEVI <50 %.",
+   "explicacion": "Miocardiopatía dilatada: dilatación del VI (diámetro telediastólico >58 mm en varones y >52 mm en mujeres) con FEVI <50 %.",
    "fuente": "PPT Miocardiopatía dilatada, no dilatada y restrictiva (sem. 7), pág. 7",
    "estilo": "p2"
   },
@@ -585,27 +585,27 @@
    "area": "cardio",
    "tema": "Taquiarritmias",
    "dif": 3,
-   "enunciado": "Taquicardia de QRS ancho con morfología de bloqueo de rama izquierda. ¿Qué duración del QRS sugiere taquicardia ventricular?",
+   "enunciado": "Varón de 66 años con infarto anterior antiguo que consulta por palpitaciones y mareo. PA 105/70. EKG: taquicardia regular a 170 lpm, QRS de 180 ms con morfología de bloqueo de rama izquierda y ondas P sin relación con los QRS. ¿Cuál es el diagnóstico más probable?",
    "opciones": [
     {
-     "t": "Mayor de 160 ms",
-     "por": "Con morfología de BRD el corte es >140 ms."
+     "t": "Taquicardia ventricular",
+     "por": "QRS >160 ms con morfología de BRI (bloqueo de rama izquierda) y disociación AV."
     },
     {
-     "t": "Mayor de 100 ms",
-     "por": "Es el corte del intervalo R-nadir de S."
+     "t": "Taquicardia supraventricular con bloqueo de rama izquierda previo",
+     "por": "La disociación AV y el QRS >160 ms apuntan a TV."
     },
     {
-     "t": "Mayor de 120 ms",
-     "por": "Define QRS ancho, no TV."
+     "t": "Flutter auricular 2:1 con aberrancia",
+     "por": "Habría ondas F relacionadas con los QRS, no disociación."
     },
     {
-     "t": "Menor de 120 ms",
-     "por": "Sería QRS estrecho."
+     "t": "Taquicardia antidrómica por vía accesoria",
+     "por": "No hay disociación AV en una taquicardia por reentrada AV."
     }
    ],
    "correcta": 0,
-   "explicacion": "Otros criterios: disociación AV, concordancia precordial, ausencia de RS, intervalo R-nadir S >100 ms.",
+   "explicacion": "Criterios de TV en taquicardia de QRS ancho: QRS >160 ms con morfología de BRI (>140 ms con BRD), disociación AV, concordancia precordial, ausencia de RS e intervalo R-nadir de S >100 ms. Con cardiopatía isquémica previa, la TV es lo más probable.",
    "fuente": "PPT Taquiarritmias y bradiarritmias (sem. 5), pág. 29",
    "estilo": "p2"
   },
@@ -614,7 +614,7 @@
    "area": "cardio",
    "tema": "Hipertensión arterial",
    "dif": 3,
-   "enunciado": "Varón de 68 años con ACV isquémico hace 24 horas, sin trombólisis, y PA de 160/95. ¿Cuándo se inicia el antihipertensivo y con qué meta?",
+   "enunciado": "Varón de 68 años, hipertenso sin tratamiento, con ACV (accidente cerebrovascular) isquémico hace 24 horas, que no recibió trombólisis. Está estable, con PA de 160/95 mmHg. ¿Cuándo se inicia el antihipertensivo y con qué meta?",
    "opciones": [
     {
      "t": "Tras ≥72 h, meta <140/90",
@@ -643,7 +643,7 @@
    "area": "cardio",
    "tema": "Enfermedad vascular periférica",
    "dif": 3,
-   "enunciado": "Varón de 72 años con dolor isquémico en reposo en el pie. ¿Qué estadio corresponde en Fontaine y en Rutherford?",
+   "enunciado": "Varón de 72 años, fumador y diabético, con dolor en el antepié que lo despierta en la noche y mejora al colgar la pierna fuera de la cama. Pulsos distales ausentes, sin úlceras ni gangrena. ITB (índice tobillo-brazo) 0.35. ¿Qué estadio corresponde en Fontaine y en Rutherford?",
    "opciones": [
     {
      "t": "Fontaine III, Rutherford 4",
