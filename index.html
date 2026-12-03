@@ -3654,8 +3654,8 @@ const CALC = {
     return {tipo: 'rc', pts: 2, sub: 'calculo', area: 'nefro', tema: 'Sodio',
       enunciado: (mujer ? 'Mujer' : 'Varón')+' de '+edad+' años, peso '+peso+' kg, '+cuadro+'. Na⁺ sérico '+na+' mEq/L.\n\nRealice y sustente la corrección de sodio utilizando '+sol.n+' para '+(hiper ? 'bajar' : 'subir')+' '+meta+' mEq/L en 24 horas, con la fórmula de Adrogué-Madias. Indique el volumen en 24 h y la velocidad en mL/h.',
       puntos: [
-        {t: 'ACT = '+String(fac).replace('.', ',')+' × '+peso+' = '+f1(act)+' L ('+(mujer ? 'mujer' : 'varón')+(edad >= 65 ? ' mayor de 65' : '')+').', w: 0.5},
-        {t: 'Cambio por litro = ('+sol.na+' − '+na+') ÷ ('+f1(act)+' + 1) = '+f2(cambio)+' mEq/L por cada litro de '+sol.n+'.', w: 0.5},
+        {t: 'ACT = '+String(fac).replace('.', ',')+' × '+peso+' = '+f2(act)+' L ('+(mujer ? 'mujer' : 'varón')+(edad >= 65 ? ' mayor de 65' : '')+').', w: 0.5},
+        {t: 'Cambio por litro = ('+sol.na+' − '+na+') ÷ ('+f2(act)+' + 1) = ('+sol.na+' − '+na+') ÷ '+f2(act + 1)+' = '+f2(cambio)+' mEq/L por cada litro de '+sol.n+'.', w: 0.5},
         {t: 'Volumen = '+meta+' ÷ '+f2(Math.abs(cambio))+' × 1000 ≈ '+Math.round(ml)+' mL en 24 horas.', w: 0.5},
         {t: 'Velocidad = '+Math.round(ml)+' ÷ 24 ≈ '+Math.round(mlh)+' mL/h. Controlar Na⁺ cada 4-6 h; meta máxima '+(hiper ? '10' : '8-10')+' mEq/L en 24 h para no causar '+(hiper ? 'edema cerebral' : 'mielinólisis pontina')+'.', w: 0.5}],
       explicacion: 'Es el formato de la pregunta del Parcial 2. ACT (agua corporal total): varón 0,6 × peso; mujer 0,5; varón mayor de 65: 0,5; mujer mayor de 65: 0,45. Na⁺ por litro: NaCl 3 % = 513; NaCl 0,9 % = 154; NaCl 0,45 % = 77; dextrosa 5 % = 0.',
