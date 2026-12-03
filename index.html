@@ -82,11 +82,23 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:4px soli
 .crit-card th{background:#f4efe4}
 .crit-card td:first-child{font-weight:700;background:#fbf8f1}
 .crit-card p{margin:6px 0}
-.crit.rep .crit-card td:not(:first-child){filter:blur(5px);cursor:pointer;user-select:none;transition:filter .15s}
-.crit.rep .crit-card td.ver{filter:none}
-.critgrid{display:flex;flex-direction:column;gap:16px}
-@media (min-width:1000px){.critgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}}
-@media (min-width:1700px){.critgrid{grid-template-columns:1fr 1fr 1fr}}
+.rep .crit-card td:not(:first-child){filter:blur(5px);cursor:pointer;user-select:none;transition:filter .15s}
+.rep .crit-card td.ver{filter:none}
+.critgrid{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:700px){.critgrid{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.critgrid{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media (min-width:1500px){.critgrid{grid-template-columns:repeat(4,1fr)}}
+.crit-tile{display:flex;align-items:center;gap:10px;text-align:left;background:#fff;border:3px solid var(--ink);border-left-width:10px;border-radius:12px;box-shadow:3px 3px 0 var(--ink);padding:14px;font:inherit;font-weight:800;cursor:pointer;min-height:62px}
+.crit-tile:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
+.critmod{position:fixed;inset:0;background:rgba(20,17,15,.55);z-index:200;display:flex;align-items:center;justify-content:center;padding:16px}
+.critwin{width:min(980px,100%);max-height:calc(100vh - 32px);display:flex;flex-direction:column}
+.critwin .cb{overflow-y:auto;padding:12px 16px 16px}
+.critbar{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:4px solid;font-size:17px}
+.critbar b{flex:1}
+.critnav{border:2px solid var(--ink);background:#fff;border-radius:8px;width:36px;height:36px;font-size:20px;font-weight:800;cursor:pointer;flex:none}
+.critnav:disabled{opacity:.3;cursor:default}
+.critprint{display:none}
+@media print{.critprint{display:block}.critprint .crit-card{box-shadow:none;margin-bottom:12px;break-inside:avoid}.critprint h3{margin:8px 14px}}
 .crit-dot{width:12px;height:12px;border-radius:50%;flex:none;border:2px solid var(--ink)}
 .hoja-card{background:#fff;border:3px solid var(--ink);border-radius:12px;padding:12px 14px;box-shadow:3px 3px 0 var(--ink)}
 .hoja-card .hq{margin:0 0 6px;font-weight:800}
@@ -1605,7 +1617,7 @@ function initHero(){
 
 let V = {name:'home'};
 let cargando = true, errorCarga = false;
-function go(v){ V = v; render(); window.scrollTo(0,0); }
+function go(v){ critClose(); V = v; render(); window.scrollTo(0,0); }
 
 /* ---------- vistas ---------- */
 /* ---------- plan al examen y hojas de repaso ---------- */
@@ -1662,30 +1674,54 @@ function vPlan(){
     '<div class="row"><button class="btn grow ghost" data-act="home">Inicio</button></div></div>';
 }
 let CRIT = null;
+const critBody = c => c.h.replace(/<table>/g, '<div class="tw"><table>').replace(/<\/table>/g, '</table></div>');
 function vCrit(){
   if(!CRIT){
     fetch('datos/criterios.json').then(r => r.json()).then(d => { CRIT = d; if(V.name === 'crit') render(); }).catch(() => { CRIT = []; if(V.name === 'crit') render(); });
     return '<div class="stack"><div class="panel"><p class="label">HOJA DE CRITERIOS</p><p class="sub" style="margin:0">Cargando…</p></div></div>';
   }
-  const a = V.a || 'all', list = CRIT.filter(c => a === 'all' || c.area === a);
+  const a = V.a || 'all', list = CRIT.map((c, i) => [c, i]).filter(([c]) => a === 'all' || c.area === a);
   const chip = (v, n) => '<button class="chip '+(a === v ? 'on' : '')+'" data-act="crita" data-v="'+v+'">'+n+'</button>';
-  return '<div class="stack crit'+(V.rep ? ' rep' : '')+'"><div class="panel"><p class="label">HOJA DE CRITERIOS Y ESCALAS</p>'+
-    '<p class="sub" style="margin:0 0 10px">Todas las escalas de los 5 cursos en tablas, sacadas de tus PPT (con página). <b>+ Complemento</b> = no viene en el PPT. <b>*</b> = dato corregido del PPT. En <b>modo repaso</b> se tapan las respuestas: toca cada celda para verla.</p>'+
+  return '<div class="stack crit'+(V.rep ? ' rep' : '')+'"><div class="panel noprint"><p class="label">HOJA DE CRITERIOS Y ESCALAS</p>'+
+    '<p class="sub" style="margin:0 0 10px">Toca una escala para abrirla en una ventana. <b>+ Complemento</b> = no viene en el PPT. <b>*</b> = dato corregido del PPT. En <b>modo repaso</b> se tapan las respuestas: toca cada celda para verla.</p>'+
     '<div class="chips">'+chip('all','Todos')+AREAS.map(x => chip(x.id, x.n)).join('')+'</div>'+
     '<input id="critq" type="search" placeholder="Buscar: Child, SIRS, Light, Forrest…" style="width:100%;margin-top:10px;padding:10px 12px;border:3px solid var(--ink);border-radius:10px;font:inherit">'+
-    '<div class="row" style="gap:8px;margin-top:10px"><button class="btn small grow '+(V.rep ? 'gold' : '')+'" data-act="critrep">'+(V.rep ? 'Modo repaso: activado' : 'Modo repaso: tapar respuestas')+'</button><button class="btn small grow ghost" data-act="critall">Abrir o cerrar todas</button></div></div>'+
-    '<div class="critgrid">'+list.map(c => { const ar = areaOf(c.area); return '<details class="crit-card" data-txt="'+esc((c.t+' '+c.h.replace(/<[^>]+>/g, ' ')).toLowerCase())+'"><summary><span class="crit-dot" style="background:'+ar.c+'"></span>'+esc(c.t)+'</summary><div class="cb">'+c.h.replace(/<table>/g, '<div class="tw"><table>').replace(/<\/table>/g, '</table></div>')+'</div></details>'; }).join('')+'</div>'+
-    '<p class="src" id="critnone" style="display:none">No encontré esa escala. Prueba con otra palabra.</p>'+
+    '<div class="row" style="gap:8px;margin-top:10px"><button class="btn small grow '+(V.rep ? 'gold' : '')+'" data-act="critrep">'+(V.rep ? 'Modo repaso: activado' : 'Modo repaso: tapar respuestas')+'</button></div></div>'+
+    '<div class="critgrid noprint">'+list.map(([c, i]) => { const ar = areaOf(c.area); return '<button class="crit-tile" data-act="critopen" data-i="'+i+'" data-txt="'+esc((c.t+' '+c.h.replace(/<[^>]+>/g, ' ')).toLowerCase())+'" style="border-left-color:'+ar.c+'"><span class="crit-dot" style="background:'+ar.c+'"></span><span>'+esc(c.t)+'</span></button>'; }).join('')+'</div>'+
+    '<p class="src noprint" id="critnone" style="display:none">No encontré esa escala. Prueba con otra palabra.</p>'+
+    '<div class="critprint">'+list.map(([c]) => '<div class="crit-card"><h3>'+esc(c.t)+'</h3><div class="cb">'+critBody(c)+'</div></div>').join('')+'</div>'+
     '<div class="row noprint"><button class="btn grow" data-act="imprimir">Imprimir o guardar PDF</button><button class="btn grow ghost" data-act="home">Inicio</button></div></div>';
 }
+function critVis(){ return [...document.querySelectorAll('.crit-tile')].filter(t => t.style.display !== 'none').map(t => +t.dataset.i); }
+function critOpen(i){
+  const c = CRIT[i]; if(!c) return; const ar = areaOf(c.area), vis = critVis(), k = vis.indexOf(i);
+  let m = document.getElementById('critmod');
+  if(!m){ m = document.createElement('div'); m.id = 'critmod'; document.body.appendChild(m); document.body.style.overflow = 'hidden'; }
+  m.className = 'critmod'+(V.rep ? ' rep' : '');
+  m.innerHTML = '<div class="crit-card critwin" role="dialog" aria-modal="true"><div class="critbar" style="border-bottom-color:'+ar.c+'"><span class="crit-dot" style="background:'+ar.c+'"></span><b>'+esc(c.t)+'</b>'+
+    '<button class="critnav" data-cm="prev" '+(k <= 0 ? 'disabled' : '')+' aria-label="Anterior">‹</button><button class="critnav" data-cm="next" '+(k < 0 || k >= vis.length - 1 ? 'disabled' : '')+' aria-label="Siguiente">›</button><button class="critnav" data-cm="x" aria-label="Cerrar">✕</button></div>'+
+    '<div class="cb">'+critBody(c)+'</div></div>';
+  m.dataset.i = i; m.querySelector('.cb').scrollTop = 0;
+}
+function critClose(){ const m = document.getElementById('critmod'); if(m){ m.remove(); document.body.style.overflow = ''; } }
+function critStep(d){ const m = document.getElementById('critmod'); if(!m) return; const vis = critVis(), k = vis.indexOf(+m.dataset.i) + d; if(k >= 0 && k < vis.length) critOpen(vis[k]); }
+document.addEventListener('click', e => {
+  const m = document.getElementById('critmod'); if(!m) return;
+  const b = e.target.closest('[data-cm]');
+  if(b){ if(b.dataset.cm === 'x') critClose(); else critStep(b.dataset.cm === 'next' ? 1 : -1); return; }
+  if(e.target === m) critClose();
+});
+document.addEventListener('keydown', e => {
+  if(document.getElementById('critmod')){ if(e.key === 'Escape') critClose(); else if(e.key === 'ArrowRight') critStep(1); else if(e.key === 'ArrowLeft') critStep(-1); return; }
+  if(e.target.id === 'critq' && e.key === 'Enter'){ const v = critVis(); if(v.length) critOpen(v[0]); }
+});
 document.addEventListener('input', e => {
   if(e.target.id !== 'critq') return;
   const q = e.target.value.trim().toLowerCase(); let n = 0;
-  document.querySelectorAll('.crit-card').forEach(d => { const ok = !q || d.dataset.txt.includes(q); d.style.display = ok ? '' : 'none'; if(ok) n++; if(q && ok) d.open = true; });
+  document.querySelectorAll('.crit-tile').forEach(d => { const ok = !q || d.dataset.txt.includes(q); d.style.display = ok ? '' : 'none'; if(ok) n++; });
   const z = document.getElementById('critnone'); if(z) z.style.display = n ? 'none' : '';
 });
-window.addEventListener('beforeprint', () => document.querySelectorAll('.crit-card').forEach(d => d.open = true));
-document.addEventListener('click', e => { const td = e.target.closest('.crit.rep .crit-card td'); if(td) td.classList.toggle('ver'); });
+document.addEventListener('click', e => { const td = e.target.closest('.rep .crit-card td'); if(td) td.classList.toggle('ver'); });
 function vHoja(){
   if(!V.t){
     return '<div class="stack"><div class="panel"><p class="label">HOJAS DE REPASO</p><p class="sub" style="margin:0">Elige un tema. Verás todas sus flashcards juntas.</p></div>'+
@@ -3301,7 +3337,7 @@ const A = {
   crit: () => go({name:'crit', a:'all', rep:false}),
   crita: d => { V.a = d.v; render(); },
   critrep: () => { V.rep = !V.rep; render(); },
-  critall: () => { const ds = [...document.querySelectorAll('.crit-card')].filter(d => d.style.display !== 'none'), op = !ds.every(d => d.open); ds.forEach(d => d.open = op); },
+  critopen: d => critOpen(+d.i),
   imprimir: () => window.print(),
   falladas: () => startRound(shuffle(allQ().filter(isFallada)).map(q => q.id), 'practica'),
   setup: d => go(Object.assign({name:'setup'}, OPT, {area:d.area || 'all', tema:'all'})),
