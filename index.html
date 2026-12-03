@@ -3190,14 +3190,15 @@ const REB = q => q.estilo === 'p2' || q.parcial2 || /^calc-g-/.test(q.id);
 // Fuera: casos que terminan en un dato suelto ("¿estándar de oro?", "¿cuántos criterios?") y los EKG con hallazgos descritos (el EKG va en su propio espacio).
 const SIM_MARCO = { test: e => /marque la (alternativa )?(correcta|incorrecta)|señale|indique cuál|cuál de (los|las) siguientes/i.test(e) || /FALSO|INCORRECTA|NEGATIVO|NO apoya/.test(e) };   // las palabras en mayúsculas, sin /i ("sale negativo" no es un marco)
 const SIM_DATO = /causa más frecuente de .* a nivel|estándar de oro|qué infección causa|qué manifestación extrahepática|deben evitarse|rentabilidad|qué relación broncoarterial|con qué valor|cuántos criterios|qué frecuencia tiene|qué riesgo da|dos veces al día|qué diagnóstico descartas/i;
-// Los 5 cursos copian el Parcial 2 real (3 modelos, 45 preguntas): casos largos con datos (más de 200 caracteres) y alternativas largas de razonamiento.
-const P2_AREAS = /^(neumo|cardio|nefro|gastro|derma)$/;   // los 5 cursos con la estructura del Parcial 2
+// Estructura UNIFICADA de los Parciales 1 y 2 (son la misma), aplicada a los 5 cursos:
+//  marcar: caso clínico (diagnóstico, clasificación, conducta), "En relación con X, marque la CORRECTA/INCORRECTA" o "¿cuál es FALSO?",
+//          imagen (EKG) y alguna directa corta; escritas: gases, cálculo, caso para sustentar y pregunta directa (describa, defina, desarrolle).
+const P2_AREAS = /^(neumo|cardio|nefro|gastro|derma)$/;
 const P2F = q => {
   if(q.img || q.gen || q.ekgx) return false;
-  const e = q.enunciado || '', p2 = P2_AREAS.test(q.area);
-  if(q.parcial2 || /^p2-/.test(q.id)) return true;
-  if(SIM_MARCO.test(e)) return !p2 || q.estilo === 'p2' || (q.opciones || []).reduce((a, o) => a + o.t.length, 0) / Math.max(1, (q.opciones || []).length) >= 60;   // marco con enunciados largos, como "durante un seminario... ¿cuál es correcto?" del Parcial 2
-  return e.length >= (p2 ? 200 : 140) && (SIM_VIV.test(e) || /biopsia|paciente|adulto/i.test(e)) && !SIM_DATO.test(e);
+  const e = q.enunciado || '';
+  if(q.parcial2 || /^p2-/.test(q.id) || SIM_MARCO.test(e)) return true;
+  return e.length >= 140 && (SIM_VIV.test(e) || /biopsia|paciente|adulto/i.test(e)) && !SIM_DATO.test(e);
 };
 const ESC = q => isRC(q) && simKind(q) !== 'gas' && simKind(q) !== 'calculo';
 // Estilo Parcial 1: 15 preguntas (12 de marcar + 3 escritas), en bloques por curso. Escritas: el caso de gases (2 pts) + 2 entre caso y pregunta directa (2 y 1,5 pts). Marcar: por curso 3 casos + 1 "marque la correcta"; 5 valen 1,5 y 7 valen 1.
@@ -3277,8 +3278,8 @@ function simFinal(){
     const QM = new Map(allQ().map(q => [q.id, q])), nt = q => !blk.some(id => QM.get(id).tema === q.tema);   // no repetir tema dentro del curso
     if(area === 'cardio'){ const ek = pick(q => q.ekgx); if(ek){ blk.push(ek.id); om.push(ek.id); nReb = 1; } }
     for(let r = 0; r < nReb; r++){ const p2 = pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q)) || pick(q => q.area === area && !isRC(q) && REB(q)); if(p2){ blk.push(p2.id); om.push(p2.id); } }
-    // Nefro, Gastro y Derma: la segunda de marcar también sale del estilo Parcial 2 (preguntas nuevas con esa estructura) en 6 de cada 10 simulacros
-    if(P2_AREAS.test(area) && blk.filter(id => om.includes(id)).length < nOM && Math.random() < 0.6){ const p2 = pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q) && nt(q)); if(p2){ blk.push(p2.id); om.push(p2.id); } }
+    // la segunda de marcar sale de las preguntas con la estructura de los parciales (rebuscadas y casos nuevos) en 5 de cada 10 simulacros
+    if(P2_AREAS.test(area) && blk.filter(id => om.includes(id)).length < nOM && Math.random() < 0.5){ const p2 = pick(q => q.area === area && !isRC(q) && REB(q) && P2F(q) && nt(q)); if(p2){ blk.push(p2.id); om.push(p2.id); } }
     const c = blk.filter(id => om.includes(id)).length < nOM && Math.random() < 0.4 ? (pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'concepto' && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && !REB(q) && P2F(q) && nt(q))) : null; if(c){ blk.push(c.id); om.push(c.id); }
     while(blk.filter(id => om.includes(id)).length < nOM){ const q = pick(q => q.area === area && !isRC(q) && !REB(q) && simKind(q) === 'caso' && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && P2F(q) && nt(q)) || pick(q => q.area === area && !isRC(q) && P2F(q)) || pick(q => q.area === area && !isRC(q)); if(!q) break; blk.push(q.id); om.push(q.id); }
     out.push(...shuffle(blk));

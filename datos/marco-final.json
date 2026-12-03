@@ -1,0 +1,484 @@
+{
+ "preguntas": [
+  {
+   "id": "m-nf-erc",
+   "area": "nefro",
+   "tema": "Enfermedad renal crónica",
+   "dif": 2,
+   "enunciado": "En relación con la enfermedad renal crónica, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "Se define por alteración renal o TFG <60 por más de 3 meses",
+     "por": "Criterio KDIGO: daño o TFG <60 mL/min/1.73 m² por >3 meses."
+    },
+    {
+     "t": "La causa más frecuente es la glomerulonefritis primaria",
+     "por": "Las más frecuentes son diabetes e hipertensión."
+    },
+    {
+     "t": "La anemia de la ERC suele ser microcítica por déficit de hierro",
+     "por": "Es normocítica por déficit de eritropoyetina."
+    },
+    {
+     "t": "Se clasifica solo por la creatinina sérica",
+     "por": "Se clasifica por TFG y albuminuria."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "ERC: alteración estructural o funcional (albuminuria, sedimento, imagen, biopsia) o TFG <60 por más de 3 meses. Causas principales: diabetes e HTA.",
+   "fuente": "PPT Enfermedad renal crónica (sem. 11)"
+  },
+  {
+   "id": "m-nf-k",
+   "area": "nefro",
+   "tema": "Potasio",
+   "dif": 2,
+   "enunciado": "En relación con los trastornos del potasio, marque la alternativa INCORRECTA:",
+   "opciones": [
+    {
+     "t": "La hipopotasemia produce ondas T picudas en el EKG",
+     "por": "Es falso: las T picudas son de hiperpotasemia; la hipopotasemia da onda U."
+    },
+    {
+     "t": "El gluconato de calcio estabiliza la membrana sin bajar el potasio",
+     "por": "Es correcto."
+    },
+    {
+     "t": "La insulina con dextrosa mete el potasio a la célula",
+     "por": "Es correcto."
+    },
+    {
+     "t": "Los IECA y la espironolactona pueden causar hiperpotasemia",
+     "por": "Es correcto."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Hiperpotasemia: T picudas, PR largo, QRS ancho, onda sinusoidal. Hipopotasemia: T aplanada, descenso del ST, onda U.",
+   "fuente": "PPT Alteraciones del potasio (sem. 9)"
+  },
+  {
+   "id": "m-nf-nefrot",
+   "area": "nefro",
+   "tema": "Síndrome nefrótico",
+   "dif": 2,
+   "enunciado": "En relación con el síndrome nefrótico, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "Proteinuria >3.5 g/24 h, hipoalbuminemia, edema e hiperlipidemia",
+     "por": "Son sus elementos definitorios."
+    },
+    {
+     "t": "La hematuria con cilindros hemáticos es su hallazgo típico",
+     "por": "Eso es del síndrome nefrítico."
+    },
+    {
+     "t": "La causa más frecuente en niños es la nefropatía membranosa",
+     "por": "En niños es la enfermedad de cambios mínimos."
+    },
+    {
+     "t": "Disminuye el riesgo de trombosis por pérdida de factores",
+     "por": "Aumenta el riesgo de trombosis (pérdida de antitrombina III)."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Nefrótico: proteinuria en rango nefrótico, hipoalbuminemia, edema, hiperlipidemia; riesgo de trombosis e infecciones. Niños: cambios mínimos; adultos: membranosa y GEFS.",
+   "fuente": "PPT Síndrome nefrótico (sem. 10)"
+  },
+  {
+   "id": "m-nf-itu",
+   "area": "nefro",
+   "tema": "Infección del tracto urinario",
+   "dif": 2,
+   "enunciado": "En relación con la infección del tracto urinario, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "E. coli es el germen más frecuente en la ITU no complicada",
+     "por": "Es el agente principal."
+    },
+    {
+     "t": "La bacteriuria asintomática se trata en todos los adultos mayores",
+     "por": "Solo en gestantes y antes de procedimientos urológicos."
+    },
+    {
+     "t": "La pielonefritis se trata con nitrofurantoína",
+     "por": "La nitrofurantoína no alcanza niveles en el riñón."
+    },
+    {
+     "t": "La ITU en varones se considera siempre no complicada",
+     "por": "En varones se considera complicada."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "ITU: E. coli es el principal agente. Bacteriuria asintomática solo se trata en gestantes y antes de cirugía urológica.",
+   "fuente": "PPT Infección del tracto urinario (sem. 11)"
+  },
+  {
+   "id": "m-nf-ira",
+   "area": "nefro",
+   "tema": "Injuria renal aguda",
+   "dif": 2,
+   "enunciado": "En relación con la injuria renal aguda, marque la alternativa INCORRECTA:",
+   "opciones": [
+    {
+     "t": "En la IRA prerrenal la FeNa es mayor de 2 %",
+     "por": "Es falso: en la prerrenal la FeNa es <1 %."
+    },
+    {
+     "t": "La necrosis tubular aguda muestra cilindros granulosos pardos",
+     "por": "Es correcto."
+    },
+    {
+     "t": "La hidronefrosis bilateral orienta a causa postrenal",
+     "por": "Es correcto."
+    },
+    {
+     "t": "KDIGO define IRA con aumento de creatinina ≥0.3 mg/dL en 48 h",
+     "por": "Es correcto."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Prerrenal: FeNa <1 %, Na urinario <20. NTA: FeNa >2 %, cilindros granulosos. Postrenal: obstrucción e hidronefrosis.",
+   "fuente": "PPT Injuria renal aguda (sem. 9)"
+  },
+  {
+   "id": "m-gs-erge",
+   "area": "gastro",
+   "tema": "ERGE (reflujo gastroesofágico)",
+   "dif": 2,
+   "enunciado": "En relación con la enfermedad por reflujo gastroesofágico, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La pirosis y la regurgitación son los síntomas típicos",
+     "por": "Son las manifestaciones típicas."
+    },
+    {
+     "t": "La endoscopía es obligatoria en todo paciente con pirosis",
+     "por": "Solo con síntomas de alarma o falta de respuesta."
+    },
+    {
+     "t": "El esófago de Barrett es metaplasia escamosa del esófago distal",
+     "por": "Es metaplasia intestinal (columnar)."
+    },
+    {
+     "t": "Los IBP se toman mejor después de la cena",
+     "por": "Se toman 30-60 minutos antes del desayuno."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "ERGE: pirosis y regurgitación. Endoscopía si hay alarma, edad o refractariedad. IBP antes del desayuno.",
+   "fuente": "PPT Enfermedad por reflujo gastroesofágico (sem. 12)"
+  },
+  {
+   "id": "m-gs-cirr",
+   "area": "gastro",
+   "tema": "Cirrosis hepática",
+   "dif": 2,
+   "enunciado": "En relación con las complicaciones de la cirrosis, marque la alternativa INCORRECTA:",
+   "opciones": [
+    {
+     "t": "La PBE se diagnostica con más de 500 linfocitos/mm³ en el líquido ascítico",
+     "por": "Es falso: se define con PMN ≥250/mm³."
+    },
+    {
+     "t": "La encefalopatía hepática se trata con lactulosa",
+     "por": "Es correcto."
+    },
+    {
+     "t": "El gradiente de albúmina ≥1.1 indica hipertensión portal",
+     "por": "Es correcto."
+    },
+    {
+     "t": "Los betabloqueadores no selectivos previenen el primer sangrado variceal",
+     "por": "Es correcto."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "PBE: PMN ≥250/mm³. GASA ≥1.1 g/dL = hipertensión portal. Encefalopatía: lactulosa y rifaximina. Profilaxis variceal: propranolol, carvedilol o ligadura.",
+   "fuente": "PPT Cirrosis hepática (sem. 13)"
+  },
+  {
+   "id": "m-gs-pan",
+   "area": "gastro",
+   "tema": "Pancreatitis aguda y crónica",
+   "dif": 2,
+   "enunciado": "En relación con la pancreatitis aguda, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "Se diagnostica con 2 de 3: dolor, enzimas ≥3 veces e imagen",
+     "por": "Criterios diagnósticos de Atlanta."
+    },
+    {
+     "t": "La causa más frecuente en el Perú es el alcohol",
+     "por": "Es la litiasis biliar."
+    },
+    {
+     "t": "La TC con contraste se pide en todos al ingreso",
+     "por": "Solo si hay duda diagnóstica o mala evolución (a las 72 h)."
+    },
+    {
+     "t": "La pancreatitis grave tiene falla orgánica menor de 48 horas",
+     "por": "La grave tiene falla persistente >48 h."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Diagnóstico: 2 de 3 criterios. Causa principal: litiasis biliar. TC con contraste si hay duda o mala evolución. Grave: falla orgánica >48 h.",
+   "fuente": "PPT Pancreatitis aguda y crónica (sem. 13)"
+  },
+  {
+   "id": "m-gs-eii",
+   "area": "gastro",
+   "tema": "Enfermedad inflamatoria intestinal",
+   "dif": 2,
+   "enunciado": "En relación con la enfermedad inflamatoria intestinal, marque la alternativa INCORRECTA:",
+   "opciones": [
+    {
+     "t": "La colitis ulcerosa es transmural y discontinua",
+     "por": "Es falso: eso describe la enfermedad de Crohn."
+    },
+    {
+     "t": "La colitis ulcerosa empieza en el recto y avanza de forma continua",
+     "por": "Es correcto."
+    },
+    {
+     "t": "El Crohn puede dar fístulas y estenosis",
+     "por": "Es correcto."
+    },
+    {
+     "t": "El tabaco protege en la colitis ulcerosa y empeora el Crohn",
+     "por": "Es correcto."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "CU: mucosa, continua desde el recto, solo colon. Crohn: transmural, segmentaria, de boca a ano, fístulas, estenosis, granulomas.",
+   "fuente": "PPT Enfermedad inflamatoria intestinal (sem. 12)"
+  },
+  {
+   "id": "m-gs-hda",
+   "area": "gastro",
+   "tema": "Hemorragia digestiva alta y baja",
+   "dif": 2,
+   "enunciado": "En relación con la hemorragia digestiva alta, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La úlcera péptica es su causa más frecuente",
+     "por": "Es la primera causa."
+    },
+    {
+     "t": "Se define por sangrado distal al ángulo de Treitz",
+     "por": "Es proximal al ángulo de Treitz."
+    },
+    {
+     "t": "La endoscopía se hace después de 72 horas",
+     "por": "Se hace en las primeras 24 horas (12 h en variceal)."
+    },
+    {
+     "t": "La hematoquecia nunca se debe a sangrado alto",
+     "por": "Un sangrado alto masivo puede dar hematoquecia."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "HDA: proximal al ángulo de Treitz; causa principal úlcera péptica; endoscopía en <24 h tras estabilizar.",
+   "fuente": "PPT Hemorragia digestiva alta y baja (sem. 13)"
+  },
+  {
+   "id": "m-dm-acne",
+   "area": "derma",
+   "tema": "Acné y rosácea",
+   "dif": 2,
+   "enunciado": "En relación con el acné vulgar, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "La lesión inicial es el microcomedón",
+     "por": "Es la lesión elemental inicial."
+    },
+    {
+     "t": "La rosácea se distingue del acné por tener comedones",
+     "por": "Es al revés: la rosácea no tiene comedones."
+    },
+    {
+     "t": "La isotretinoína es primera línea en el acné comedoniano",
+     "por": "El comedoniano se trata con retinoide tópico."
+    },
+    {
+     "t": "El antibiótico tópico se usa solo, sin peróxido de benzoilo",
+     "por": "Se asocia a peróxido de benzoilo para evitar resistencia."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Acné: microcomedón como lesión inicial. Comedoniano: retinoide tópico. Inflamatorio: retinoide + peróxido de benzoilo ± antibiótico. Nodular: isotretinoína.",
+   "fuente": "PPT Acné y rosácea (sem. 14)"
+  },
+  {
+   "id": "m-dm-mic",
+   "area": "derma",
+   "tema": "Micosis en dermatología",
+   "dif": 2,
+   "enunciado": "En relación con las micosis superficiales, marque la alternativa INCORRECTA:",
+   "opciones": [
+    {
+     "t": "La tiña capitis se trata solo con antifúngico tópico",
+     "por": "Es falso: requiere tratamiento oral."
+    },
+    {
+     "t": "La pitiriasis versicolor la causa Malassezia",
+     "por": "Es correcto."
+    },
+    {
+     "t": "El examen directo con KOH muestra hifas en las tiñas",
+     "por": "Es correcto."
+    },
+    {
+     "t": "La esporotricosis se adquiere por inoculación con material vegetal",
+     "por": "Es correcto."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Tiña capitis y onicomicosis: tratamiento sistémico. Pitiriasis versicolor: Malassezia. KOH: hifas. Esporotricosis: inoculación (espinas), nódulos en trayecto linfático.",
+   "fuente": "PPT Micosis en dermatología (sem. 15)"
+  },
+  {
+   "id": "m-dm-urt",
+   "area": "derma",
+   "tema": "Urticaria aguda y crónica",
+   "dif": 2,
+   "enunciado": "En relación con la urticaria, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "El habón desaparece en menos de 24 horas sin dejar lesión residual",
+     "por": "Es la característica del habón."
+    },
+    {
+     "t": "Se llama crónica cuando dura más de 2 semanas",
+     "por": "Crónica es más de 6 semanas."
+    },
+    {
+     "t": "Los antihistamínicos de primera generación son de elección",
+     "por": "Se prefieren los de segunda generación."
+    },
+    {
+     "t": "El angioedema compromete solo la epidermis",
+     "por": "Compromete dermis profunda y tejido subcutáneo."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Urticaria: habones evanescentes (<24 h). Aguda <6 semanas, crónica >6 semanas. Primera línea: antihistamínico H1 de segunda generación.",
+   "fuente": "PPT Urticaria aguda y crónica (sem. 14)"
+  },
+  {
+   "id": "m-dm-amp",
+   "area": "derma",
+   "tema": "Enfermedades ampollares",
+   "dif": 2,
+   "enunciado": "En relación con las enfermedades ampollares autoinmunes, marque la alternativa INCORRECTA:",
+   "opciones": [
+    {
+     "t": "El penfigoide da ampollas flácidas con Nikolsky +",
+     "por": "Es falso: da ampollas tensas con Nikolsky negativo."
+    },
+    {
+     "t": "El pénfigo vulgar afecta las mucosas",
+     "por": "Es correcto."
+    },
+    {
+     "t": "La dermatitis herpetiforme se asocia a enfermedad celíaca",
+     "por": "Es correcto."
+    },
+    {
+     "t": "En el pénfigo vulgar hay acantólisis",
+     "por": "Es correcto."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Pénfigo: intraepidérmico, flácido, Nikolsky +, mucosas. Penfigoide: subepidérmico, tenso, Nikolsky −, ancianos. Dermatitis herpetiforme: IgA, celiaquía.",
+   "fuente": "PPT Enfermedades ampollares (sem. 15)"
+  },
+  {
+   "id": "m-dm-viral",
+   "area": "derma",
+   "tema": "Enfermedades virales de la piel",
+   "dif": 2,
+   "enunciado": "En relación con las infecciones virales de la piel, marque la alternativa CORRECTA:",
+   "opciones": [
+    {
+     "t": "El molusco contagioso da pápulas umbilicadas",
+     "por": "Es su lesión típica."
+    },
+    {
+     "t": "El herpes zóster cruza la línea media con frecuencia",
+     "por": "Respeta la línea media (un dermatoma)."
+    },
+    {
+     "t": "Las verrugas son causadas por el virus herpes simple",
+     "por": "Las causa el VPH."
+    },
+    {
+     "t": "La prueba de Tzanck muestra amastigotes",
+     "por": "Muestra células gigantes multinucleadas."
+    },
+    {
+     "t": "Ninguna de las anteriores",
+     "por": "Hay una alternativa correcta."
+    }
+   ],
+   "correcta": 0,
+   "explicacion": "Molusco: poxvirus, pápulas umbilicadas. Zóster: dermatoma, no cruza la línea media. Verrugas: VPH. Tzanck: células gigantes multinucleadas en herpes.",
+   "fuente": "PPT Enfermedades virales de la piel (sem. 15)"
+  }
+ ]
+}
