@@ -702,16 +702,16 @@
    "enunciado": "Mujer de 32 años, sin comorbilidades ni gestación, con fiebre de 39 °C, escalofríos, dolor lumbar derecho, náuseas y disuria de 2 días. Puño-percusión derecha positiva. PA 115/75, FC 104, tolera la vía oral y está lúcida. Orina con piuria y nitritos positivos; creatinina normal. Ecografía sin obstrucción. ¿Cuál es el manejo más adecuado?",
    "opciones": [
     {
-     "t": "Pielonefritis no complicada; urocultivo y antibiótico oral ambulatorio",
-     "por": "Sin sepsis grave, tolera vía oral y sin obstrucción: manejo ambulatorio."
+     "t": "ITU complicada (pielonefritis); urocultivo y antibiótico oral ambulatorio",
+     "por": "Toda infección por encima de la vejiga es ITU complicada; como está estable, tolera la vía oral y no tiene obstrucción, puede tratarse en casa."
     },
     {
-     "t": "Cistitis aguda no complicada; nitrofurantoína por 5 días sin urocultivo",
+     "t": "Cistitis no complicada; nitrofurantoína por 5 días sin urocultivo",
      "por": "La fiebre y el dolor lumbar indican pielonefritis; la nitrofurantoína no llega al riñón."
     },
     {
-     "t": "Pielonefritis complicada; hospitalización y carbapenémico de inicio",
-     "por": "No tiene criterios de complicada ni de gravedad."
+     "t": "ITU complicada; hospitalización y carbapenémico de inicio",
+     "por": "Es complicada, pero sin sepsis, con vía oral tolerada y sin riesgo de resistencia no necesita hospitalización ni carbapenémico."
     },
     {
      "t": "Bacteriuria asintomática; no requiere tratamiento antibiótico",
@@ -723,8 +723,8 @@
     }
    ],
    "correcta": 0,
-   "explicacion": "Pielonefritis aguda no complicada: fiebre, dolor lumbar, puño-percusión positiva. Se pide urocultivo y se trata 7-14 días; ambulatorio si no hay sepsis, tolera la vía oral y no hay obstrucción.",
-   "fuente": "PPT Infección del tracto urinario (sem. 11)"
+   "explicacion": "Según el PPT, la ITU se clasifica por su extensión: no complicada = cistitis confinada a la vejiga; complicada = signos de infección por encima de la vejiga (fiebre, escalofríos, dolor en flanco o ángulo costovertebral). La pielonefritis siempre es ITU complicada. Complicada no significa hospitalizar: si está estable, tolera la vía oral y no hay obstrucción, se trata ambulatoria con urocultivo previo.",
+   "fuente": "PPT Infección del tracto urinario (sem. 10), pág. 10 y 15; IDSA 2025 (ITU complicada)"
   },
   {
    "id": "e-nf-anemia",

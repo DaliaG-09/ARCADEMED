@@ -116,8 +116,8 @@
      "por": "La nitrofurantoína no alcanza niveles en el riñón."
     },
     {
-     "t": "La ITU en varones se considera siempre no complicada",
-     "por": "En varones se considera complicada."
+     "t": "La pielonefritis es una ITU no complicada",
+     "por": "Según el PPT, toda infección por encima de la vejiga es complicada."
     },
     {
      "t": "Ninguna de las anteriores",
@@ -125,8 +125,8 @@
     }
    ],
    "correcta": 0,
-   "explicacion": "ITU: E. coli es el principal agente. Bacteriuria asintomática solo se trata en gestantes y antes de cirugía urológica.",
-   "fuente": "PPT Infección del tracto urinario (sem. 11)"
+   "explicacion": "ITU: E. coli es el principal agente. No complicada = cistitis (solo vejiga); complicada = por encima de la vejiga (pielonefritis). Bacteriuria asintomática: se trata solo en gestantes y antes de procedimientos urológicos.",
+   "fuente": "PPT Infección del tracto urinario (sem. 10), pág. 10"
   },
   {
    "id": "m-nf-ira",

@@ -1,4 +1,4 @@
-const CACHE = 'arcademed-v107';
+const CACHE = 'arcademed-v108';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 // los EKG se guardan al instalar, para que se vean aunque falle el internet
 const EKG = ["img/ekg/bav1.jpg", "img/ekg/bav3.jpg", "img/ekg/brd.jpg", "img/ekg/brd2.jpg", "img/ekg/bri.jpg", "img/ekg/bri2.jpg", "img/ekg/bri3.jpg", "img/ekg/fa.jpg", "img/ekg/flutter.jpg", "img/ekg/flutter2.jpg", "img/ekg/fv.jpg", "img/ekg/hba.jpg", "img/ekg/hbp.jpg", "img/ekg/hvi.jpg", "img/ekg/iamcsti.jpg", "img/ekg/mobitz1.jpg", "img/ekg/mobitz2.jpg", "img/ekg/pericarditis.jpg", "img/ekg/tsinusal.jpg"];
