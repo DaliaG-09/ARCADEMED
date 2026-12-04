@@ -115,6 +115,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:4px soli
 .combo:empty{display:none}
 .ctx{background:#fff3a8;border:3px solid var(--ink);border-radius:10px;padding:9px 12px;font-size:14px;margin-bottom:12px;font-weight:500}
 .q{font-size:19px;font-weight:700;margin:6px 0 14px;text-wrap:pretty}
+.qimg-err{padding:14px;border:3px dashed var(--ink);border-radius:12px;margin-bottom:12px;font-weight:700}
 .qimg{max-width:100%;border-radius:12px;border:3px solid var(--ink);margin-bottom:12px}
 .ekgwrap{overflow-x:auto;border:3px solid var(--ink);border-radius:12px;margin-bottom:12px;background:#fff5f6;-webkit-overflow-scrolling:touch}.ekgwrap svg{display:block}
 .opts{display:flex;flex-direction:column;gap:12px}
@@ -1849,7 +1850,7 @@ function vPlay(){
     '<div class="panel">'+
       '<div class="row" style="margin-bottom:10px"><span class="pill" style="color:'+a.c+'">'+esc(a.n)+'</span><span class="src grow">'+esc(q.tema)+'</span>'+(isrc ? '<span class="tagrc">'+({caso:'CASO', concepto:'CONCEPTO', escala:'ESCALA', lista:'LISTA'}[q.sub] || 'RESPUESTA CORTA')+'</span>' : '')+(q.demo ? '<span class="demo">DEMO</span>' : '')+'</div>'+
       (q.contexto ? '<div class="ctx">'+nl(q.contexto)+'</div>' : '')+
-      (q.img ? '<img class="qimg" alt="Imagen de la pregunta" src="'+esc(q.img)+'">' : '')+
+      (q.img ? '<img class="qimg" alt="Electrocardiograma" src="'+esc(q.img)+'" onerror="if(!this.dataset.r){this.dataset.r=1;this.src=this.src.split(\'?\')[0]+\'?r=\'+Date.now();}else{this.outerHTML=\'<div class=qimg-err>No cargó la imagen. Revisa tu conexión y vuelve a abrir la pregunta.</div>\';}">' : '')+
       (q.svg ? '<div class="ekgwrap">'+q.svg+'</div><p class="src" style="margin:-6px 0 10px">Cuadrito = 0.04 s · cuadrado grande = 0.20 s · desliza si no entra entero</p>' : '')+
       (isrc || V.modo === 'sim' ? '<div class="row" style="margin-bottom:6px"><span class="src">Vale '+fmt(ptsOf(q))+(ptsOf(q) === 1 ? ' punto' : ' puntos')+'</span></div>' : '')+
       (q.enunciado.includes('\n\n') ? '<p class="case">'+nl(q.enunciado.split('\n\n').slice(0,-1).join('\n\n'))+'</p>' : '')+'<p class="q">'+nl(q.enunciado.split('\n\n').pop())+'</p>'+
